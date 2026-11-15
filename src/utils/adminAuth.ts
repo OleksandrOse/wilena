@@ -1,12 +1,4 @@
-// src/utils/adminAuth.ts
-// Спільна логіка сесії адміна: заголовки, вихід, і головне — authFetch,
-// який на 401 намагається мовчки оновити accessToken через ваш
-// POST /refresh (він читає refreshToken з httpOnly-куки, яку виставляє
-// sendAuthentication), і лише якщо це теж не вдалось — виганяє на /wilena.
-// Завдяки цьому користувач лишається залогіненим довше, ніж живе один
-// access token, а не тільки на час його короткого життя.
-
-const API_URL = "http://localhost:8080";
+const API_URL = process.env.REACT_APP_API_URL ?? "http://localhost:8080";
 
 type SessionUser = { id: string; role: string; [key: string]: unknown };
 
@@ -38,8 +30,6 @@ function goToLogin() {
   window.location.hash = "#/wilena";
 }
 
-// Одна паралельна спроба оновлення на всіх — якщо кілька запитів
-// одночасно ловлять 401, не б'ємо /refresh кілька разів підряд.
 let refreshPromise: Promise<string | null> | null = null;
 
 async function refreshAccessToken(): Promise<string | null> {
@@ -48,7 +38,7 @@ async function refreshAccessToken(): Promise<string | null> {
       try {
         const res = await fetch(`${API_URL}/refresh`, {
           method: "POST",
-          credentials: "include", // важливо: саме тут читається refreshToken-кука
+          credentials: "include",
         });
 
         if (!res.ok) return null;
@@ -69,9 +59,6 @@ async function refreshAccessToken(): Promise<string | null> {
   return refreshPromise;
 }
 
-// Обгортка над fetch для захищених /admin-запитів: додає Bearer-токен,
-// а на 401 спершу пробує /refresh і повторює запит з новим токеном;
-// лише якщо оновити не вдалось — чистить сесію і веде на /wilena.
 export async function authFetch(url: string, options: RequestInit = {}) {
   const res = await fetch(url, {
     ...options,

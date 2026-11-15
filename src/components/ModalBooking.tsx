@@ -8,8 +8,8 @@ import { buildNightlyPrices, fetchRoomPricing, fmtDate, groupPriceSegments, Pric
 import { ServerRoom } from "../services/serverRoomService";
 import { createBooking, NewBooking } from "../services/bookingService";
 
-const PET_FEE = 20; // € одноразово за бронювання, якщо є домашня тварина
-const NR_DISCOUNT_RATE = 0.1; // Non-Refundable: −10 % від ціни за ночі
+const PET_FEE = 20;
+const NR_DISCOUNT_RATE = 0.1;
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 const eur = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2));

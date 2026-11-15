@@ -93,9 +93,6 @@ export function computeDiscountAmount(
   return 0;
 }
 
-// ── Пакети (Packages) ────────────────────────────────────────────────────────
-// Пакети не змінюють ціну — це бонуси (Prosecco, термальний вхід тощо),
-// які включаються до бронювання за певних умов.
 export function checkPackageEligibility(pkg: Package, nights: number): DiscountEligibility {
   if (nights <= 0) {
     return { eligible: false, reason: "Bitte zuerst Reisedaten wählen." };

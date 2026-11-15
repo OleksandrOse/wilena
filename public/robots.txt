@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://oleksandrose.github.io/wilena/sitemap.xml

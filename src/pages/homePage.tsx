@@ -198,7 +198,7 @@ export const HomePage: FC = () => {
             <img
               className="home-intro__img home-intro__img--accent"
               src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/2.jpg`}
-              alt="Piran"
+              alt="Villach"
             />
             <img
               className="home-intro__img home-intro__img--third"
@@ -208,7 +208,7 @@ export const HomePage: FC = () => {
             <img
               className="home-intro__img home-intro__img--fourth"
               src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/5.jpg`}
-              alt="Piran"
+              alt="Villach"
             />
           </motion.div>
         </div>

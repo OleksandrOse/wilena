@@ -4,8 +4,6 @@ import { getBookings } from '../services/bookingService';
 
 export type NightPrice = { date: string; price: number };
 
-// "YYYY-MM-DD" з ЛОКАЛЬНИХ компонентів дати (не toISOString() — той переводить
-// в UTC і для Europe/Berlin, UTC+2, зсуває дату на день назад біля півночі).
 export function isoDate(d: Date): string {
   const y = d.getFullYear();
   const m = String(d.getMonth() + 1).padStart(2, '0');

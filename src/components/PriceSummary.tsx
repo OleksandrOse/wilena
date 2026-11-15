@@ -1,0 +1,53 @@
+import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
+import { useOfferText } from "../data/useOfferText";
+import { eur } from "../data/roomPageConstans";
+import type { RoomBooking } from "../data/useRoomBooking";
+
+export default function PriceSummary({ b }: { b: RoomBooking }) {
+  const { t } = useTranslation();
+  const offerText = useOfferText();
+
+  return (
+    <motion.div className="rp-card__summary"
+      initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={{ opacity: 0, height: 0 }}
+    >
+      <div className="rp-card__summary-row">
+        <span>€{b.effectiveRoom.pricePerNight} × {t("modalBooking.nights", { count: b.nights })}</span>
+        <span>€{b.totalPrice}</span>
+      </div>
+      <div className="rp-card__summary-row">
+        <span>{t("roomPage.taxRow", { persons: b.kurtaxPayers, nightsText: t("modalBooking.nights", { count: b.nights }) })}</span>
+        <span>€{b.kurtaxTotal}</span>
+      </div>
+      {b.guests.hasDog && (
+        <div className="rp-card__summary-row">
+          <span>🐕 {t("modalBooking.pet")}</span>
+          <span>€{b.petFee}</span>
+        </div>
+      )}
+      {b.isNonRefundable && b.rateDiscount > 0 && (
+        <div className="rp-card__summary-row">
+          <span>{t("modalBooking.nrDiscount")}</span>
+          <span>–€{eur(b.rateDiscount)}</span>
+        </div>
+      )}
+      {b.selectedDiscount && b.discountEligibility?.eligible && (
+        <div className="rp-card__summary-row">
+          <span>{b.selectedDiscount.icon} {offerText.discount(b.selectedDiscount).title}</span>
+          <span>{b.discountAmount > 0 ? `–€${b.discountAmount}` : t("roomPage.underReview")}</span>
+        </div>
+      )}
+      {b.selectedPackage && (
+        <div className="rp-card__summary-row">
+          <span>{offerText.pkg(b.selectedPackage).tag}</span>
+          <span>{t("roomPage.included")}</span>
+        </div>
+      )}
+      <div className="rp-card__summary-total">
+        <span>{t("modalBooking.total")}</span>
+        <strong>€{eur(b.grandTotal)}</strong>
+      </div>
+    </motion.div>
+  );
+}

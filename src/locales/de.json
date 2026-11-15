@@ -104,8 +104,8 @@
     "firstName": "Ihr Vorname",
     "lastName": "Ihr Nachname",
     "sending": "Wird gesendet…",
-    "submit": "Submit",
-    "errSave": "Не вдалося зберегти відгук. Спробуйте ще раз."
+    "submit": "Bewertung absenden",
+    "errSave": "Die Bewertung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
   },
   "thankYou": {
     "title": "Vielen Dank für Ihre Buchungsanfrage!",
