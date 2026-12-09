@@ -7,6 +7,8 @@ type Props = {
   setIsOpen: Dispatch<SetStateAction<boolean>>;
 };
 
+const AUTO_CLOSE_MS = 3000;
+
 const ModalThankYou: React.FC<Props> = ({ isOpen, setIsOpen }) => {
   const { t } = useTranslation();
 
@@ -16,6 +18,13 @@ const ModalThankYou: React.FC<Props> = ({ isOpen, setIsOpen }) => {
       document.body.style.overflow = "";
     };
   }, [isOpen]);
+
+  // Schließt sich automatisch nach 3 Sekunden
+  useEffect(() => {
+    if (!isOpen) return;
+    const timer = window.setTimeout(() => setIsOpen(false), AUTO_CLOSE_MS);
+    return () => window.clearTimeout(timer);
+  }, [isOpen, setIsOpen]);
 
   if (!isOpen) return null;
 
