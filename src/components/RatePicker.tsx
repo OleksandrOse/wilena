@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { RateType } from "../data/roomPageConstans";
+import { RateType } from "../data/roomPageConstants";
 
 export default function RatePicker({ value, onChange }: { value: RateType; onChange: (r: RateType) => void }) {
   const { t } = useTranslation();
@@ -18,7 +18,7 @@ export default function RatePicker({ value, onChange }: { value: RateType; onCha
         >
           <span className="rp-rate__radio" />
           <span className="rp-rate__text">
-            <span className="rp-rate__title">Flexible Rate</span>
+            <span className="rp-rate__title">{t("roomPage.rateFlexible")}</span>
             <span className="rp-rate__sub">{t("roomPage.flexSub")}</span>
           </span>
         </button>
@@ -33,7 +33,7 @@ export default function RatePicker({ value, onChange }: { value: RateType; onCha
           <span className="rp-rate__radio" />
           <span className="rp-rate__text">
             <span className="rp-rate__title">
-              Non-Refundable Rate
+              {t("roomPage.rateNonRefundable")}
               <span className="rp-rate__badge">–10 %</span>
             </span>
             <span className="rp-rate__sub">{t("roomPage.nrSub")}</span>

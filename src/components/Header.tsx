@@ -47,7 +47,7 @@ export default function Header() {
 
         {/* Desktop nav */}
         <nav className="header-place__nav">
-          <a href="tel:+436647378488" className="icon icon--phone">
+          <a href="tel:+436647374888" className="icon icon--phone">
             <div className="icon__tooltip">+43 664 737 48 88</div>
           </a>
 

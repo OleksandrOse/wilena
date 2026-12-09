@@ -31,7 +31,7 @@ const CHECK_TIMES: LegalSection = {
 const GUEST_COUNT: LegalSection = {
   heading: 'Gästezahl',
   blocks: [
-    { type: 'p', text: 'Das Apartment darf nur von der bei der Buchung angegebenen Anzahl an Personen genutzt werden. Zusätzliche Übernachtungsgäste sind nur nach vorheriger Absprache gestattet.' },
+    { type: 'p', text: 'Das Apartment ist für die bei der Buchung angegebene Anzahl von Gästen vorgesehen. Zusätzliche Übernachtungsgäste sind nur nach vorheriger Absprache gestattet.' },
   ],
 };
 
@@ -40,24 +40,24 @@ export const stornoDoc: LegalDoc = {
   title: 'Buchungs- & Stornobedingungen',
   sections: [
     {
-      heading: 'Flexible Rate',
+      heading: 'Flexibler Tarif',
       blocks: [{ type: 'p', text: 'Für Gäste, die flexibel bleiben möchten.' }],
     },
     {
       heading: 'Stornobedingungen',
       blocks: [
         { type: 'list', items: [
-          'Eine kostenfreie Stornierung ist bis 30 Tage vor Anreise möglich.',
+          'Bei einer Stornierung mindestens 30 Tage vor Anreise fallen keine Stornogebühren an.',
           'Bei einer Stornierung 29 bis 14 Tage vor Anreise werden 50 % des Gesamtpreises berechnet.',
           'Bei einer Stornierung 13 bis 7 Tage vor Anreise werden 70 % des Gesamtpreises berechnet.',
-          'Bei einer Stornierung innerhalb von 6 Tagen vor Anreise sowie bei Nichtanreise (No-Show) werden 100 % des Gesamtpreises berechnet.',
+          'Bei einer Stornierung ab sechs Tagen vor Anreise oder bei Nichtanreise werden 100 % des Gesamtpreises berechnet.',
           'Bei vorzeitiger Abreise erfolgt keine Rückerstattung für nicht in Anspruch genommene Übernachtungen.',
         ] },
       ],
     },
     {
       heading: 'Änderungen der Buchung',
-      blocks: [{ type: 'p', text: 'Änderungen des Reisezeitraums oder der Aufenthaltsdauer sind nach Verfügbarkeit und vorheriger Absprache möglich. Eventuelle Preisänderungen werden entsprechend berücksichtigt.' }],
+      blocks: [{ type: 'p', text: 'Änderungen der Reisedaten oder der Aufenthaltsdauer sind nach vorheriger Absprache und je nach Verfügbarkeit möglich. Der Preis kann sich dadurch ändern.' }],
     },
     CHECK_TIMES,
     GUEST_COUNT,
@@ -70,15 +70,15 @@ export const stornoDoc: LegalDoc = {
       blocks: [{ type: 'p', text: 'Rabatte und Sonderangebote sind nicht miteinander kombinierbar. Es gilt jeweils der für den Gast günstigste anwendbare Tarif, sofern beim jeweiligen Angebot nichts anderes angegeben ist.' }],
     },
     {
-      heading: 'Non-Refundable Rate – 10 % günstiger',
+      heading: 'Nicht erstattbarer Tarif: 10 % sparen',
       blocks: [
-        { type: 'p', text: 'Sicher planen & sparen. Buchen Sie zum günstigeren Non-Refundable-Tarif und sparen Sie 10 % auf den regulären Übernachtungspreis.' },
+        { type: 'p', text: 'Sicher planen & sparen. Buchen Sie zum günstigeren nicht erstattbaren Tarif und sparen Sie 10 % auf den regulären Übernachtungspreis.' },
         { type: 'list', items: [
           '10 % Preisvorteil',
           'Zahlung bei Buchung',
           'Nicht stornierbar und nicht erstattungsfähig',
         ] },
-        { type: 'p', text: 'Der Gesamtbetrag ist bei Buchung fällig. Bei Stornierung, Änderung oder Nichtanreise erfolgt keine Rückerstattung. Der Non-Refundable-Tarif ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar.' },
+        { type: 'p', text: 'Der Gesamtbetrag ist bei der Buchung fällig. Bei Stornierung, Änderung oder Nichtanreise erfolgt keine Rückerstattung. Der nicht erstattbare Tarif ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar.' },
       ],
     },
   ],
@@ -87,7 +87,7 @@ export const stornoDoc: LegalDoc = {
 export const hausordnungDoc: LegalDoc = {
   slug: 'hausordnung',
   title: 'Hausordnung',
-  intro: 'Herzlich willkommen in den Wilena Apartments. Damit sich unsere Gäste und Bewohner wohlfühlen und einen angenehmen Aufenthalt genießen können, bitten wir um die Beachtung unserer Hausordnung.',
+  intro: 'Willkommen in den Wilena Apartments. Bitte beachten Sie unsere Hausordnung, damit sich alle Gäste und Hausbewohner wohlfühlen.',
   sections: [
     CHECK_TIMES,
     { heading: 'Ruhezeiten', blocks: [{ type: 'p', text: 'Bitte nehmen Sie Rücksicht auf andere Gäste und Bewohner. Die Nachtruhe gilt von 22:00 bis 07:00 Uhr. Während dieser Zeit bitten wir darum, Lärm in den Apartments sowie in den Gemeinschaftsbereichen zu vermeiden.' }] },
@@ -95,10 +95,13 @@ export const hausordnungDoc: LegalDoc = {
     { heading: 'Partys & Veranstaltungen', blocks: [{ type: 'p', text: 'Partys, Veranstaltungen und größere Zusammenkünfte sind in den Apartments nicht gestattet.' }] },
     GUEST_COUNT,
     { heading: 'Haustiere', blocks: [{ type: 'p', text: 'Haustiere sind ausschließlich nach vorheriger Anfrage und Bestätigung gestattet. Eventuelle Zusatzkosten werden vor der Anreise vereinbart.' }] },
-    { heading: 'Sauberkeit & Müll', blocks: [{ type: 'p', text: 'Bitte hinterlassen Sie das Apartment in einem angemessenen und ordentlichen Zustand. Bitte trennen Sie den Müll entsprechend den vorgesehenen Müllbehältern. Die Abfälle sind in den dafür vorgesehenen Behältern zu entsorgen.' }] },
-    { heading: 'Inventar & Schäden', blocks: [{ type: 'p', text: 'Bitte behandeln Sie das Apartment, die Einrichtung und die Ausstattung sorgfältig. Sollte während Ihres Aufenthalts etwas beschädigt werden oder ein Defekt auftreten, bitten wir Sie, uns möglichst umgehend zu informieren.' }] },
-    { heading: 'Schlüssel', blocks: [{ type: 'p', text: 'Bitte gehen Sie sorgfältig mit den übergebenen Schlüsseln um. Bei der Abreise ist der Schlüssel wieder in die dafür vorgesehene Schlüsselbox zurückzulegen. Bitte verwenden Sie hierfür die Ihnen mitgeteilte Schlüsselbox. Bei Verlust eines Schlüssels können die tatsächlich entstehenden Kosten für Ersatz bzw. erforderliche Sicherheitsmaßnahmen berechnet werden.' }] },
-    { heading: 'Sicherheit', blocks: [{ type: 'p', text: 'Beim Verlassen des Apartments bitten wir Sie, Fenster und Türen zu schließen sowie Herd, Klimaanlagen und nicht benötigte elektrische Geräte auszuschalten. Bitte achten Sie besonders darauf, dass Kochfelder und Klimaanlagen beim Verlassen des Apartments ausgeschaltet sind.' }] },
+    { heading: 'Sauberkeit & Müll', blocks: [{ type: 'p', text: 'Bitte hinterlassen Sie das Apartment ordentlich und entsorgen Sie Ihren Abfall getrennt in den dafür vorgesehenen Behältern.' }] },
+    { heading: 'Inventar & Schäden', blocks: [{ type: 'p', text: 'Bitte geben Sie uns so bald wie möglich Bescheid, wenn während Ihres Aufenthalts etwas beschädigt wird oder nicht funktioniert.' }] },
+    { heading: 'Schlüssel', blocks: [
+      { type: 'p', text: 'Bitte legen Sie den Schlüssel bei der Abreise in die Schlüsselbox zurück, die wir Ihnen mitgeteilt haben.' },
+      { type: 'p', text: 'Bei Verlust eines Schlüssels können die tatsächlich entstehenden Kosten für Ersatz bzw. erforderliche Sicherheitsmaßnahmen berechnet werden.' },
+    ] },
+    { heading: 'Sicherheit', blocks: [{ type: 'p', text: 'Bitte schließen Sie beim Verlassen des Apartments Fenster und Türen. Schalten Sie Herd, Klimaanlage und alle nicht benötigten Elektrogeräte aus.' }] },
   ],
   outro: 'Vielen Dank für Ihre Rücksichtnahme und Ihr Verständnis. Wir wünschen Ihnen einen angenehmen Aufenthalt in den Wilena Apartments.',
 };
@@ -128,7 +131,7 @@ export const datenschutzDoc: LegalDoc = {
   title: 'Datenschutzerklärung',
   sections: [
     {
-      heading: 'Verantwortlicher',
+      heading: 'Verantwortliche für die Datenverarbeitung',
       blocks: [
         { type: 'lines', items: [
           'Wilena Apartments',
@@ -143,7 +146,7 @@ export const datenschutzDoc: LegalDoc = {
     { heading: 'Schutz Ihrer persönlichen Daten', blocks: [{ type: 'p', text: 'Der Schutz Ihrer persönlichen Daten ist uns wichtig. Personenbezogene Daten, die Sie uns im Rahmen einer Anfrage, Kontaktaufnahme oder Buchung übermitteln, werden vertraulich und entsprechend den geltenden datenschutzrechtlichen Bestimmungen behandelt.' }] },
     { heading: 'Kontaktaufnahme', blocks: [{ type: 'p', text: 'Wenn Sie uns per Kontaktformular, E-Mail oder Telefon kontaktieren, verarbeiten wir die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung Ihrer Anfrage und zur weiteren Kommunikation mit Ihnen.' }] },
     { heading: 'Buchungsdaten', blocks: [
-      { type: 'p', text: 'Im Rahmen einer Buchungsanfrage oder Buchung verarbeiten wir die hierfür erforderlichen personenbezogenen Daten, insbesondere Name, Kontaktdaten sowie die für die Durchführung des Aufenthalts erforderlichen Buchungsinformationen.' },
+      { type: 'p', text: 'Bei einer Buchungsanfrage oder Buchung verarbeiten wir die dafür erforderlichen personenbezogenen Daten, insbesondere Ihren Namen, Ihre Kontaktdaten und die Angaben zu Ihrem Aufenthalt.' },
       { type: 'p', text: 'Ihre personenbezogenen Daten werden ausschließlich für die Bearbeitung Ihrer Anfrage, die Abwicklung Ihrer Buchung und die Durchführung Ihres Aufenthalts sowie zur Erfüllung gesetzlicher Verpflichtungen verwendet.' },
     ] },
     { heading: 'Weitergabe von Daten', blocks: [{ type: 'p', text: 'Eine Weitergabe personenbezogener Daten an Dritte erfolgt nur, soweit dies zur Abwicklung der Buchung oder zur Erfüllung gesetzlicher Verpflichtungen erforderlich ist oder eine entsprechende Einwilligung vorliegt.' }] },
@@ -157,13 +160,13 @@ export const datenschutzDoc: LegalDoc = {
       blocks: [
         { type: 'p', text: 'Diese Website verwendet ausschließlich technisch notwendige Speichermechanismen (z. B. Cookies oder die lokale Speicherung im Browser), die für den Betrieb der Website erforderlich sind. Dazu zählt insbesondere die Anmeldung im internen Verwaltungsbereich.' },
         { type: 'p', text: 'Diese Daten werden nicht für Tracking-, Analyse- oder Werbezwecke verwendet. Es werden keine Analyse- oder Marketing-Cookies eingesetzt. Für technisch notwendige Speicherungen ist keine Einwilligung erforderlich.' },
-        { type: 'p', text: 'Sie können Cookies und lokal gespeicherte Daten jederzeit in den Einstellungen Ihres Browsers löschen oder blockieren. Dadurch können einzelne Funktionen der Website eingeschränkt sein.' },
+        { type: 'p', text: 'Sie können Cookies und lokal gespeicherte Daten in Ihren Browsereinstellungen löschen oder blockieren. Dadurch können einzelne Funktionen der Website eingeschränkt sein.' },
       ],
     },
     {
       heading: 'Externe Links',
       blocks: [
-        { type: 'p', text: 'Unsere Website enthält Links zu externen Diensten (z. B. Google Maps, Instagram, Facebook, WhatsApp, Telegram). Beim Anklicken verlassen Sie unsere Website. Für die Datenverarbeitung auf diesen Seiten gelten die Datenschutzbestimmungen des jeweiligen Anbieters.' },
+        { type: 'p', text: 'Wenn Sie einem externen Link folgen, gelten auf der verlinkten Website die Datenschutzbestimmungen des jeweiligen Anbieters.' },
       ],
     },
   ],
@@ -172,11 +175,11 @@ export const datenschutzDoc: LegalDoc = {
 export const cookiesDoc: LegalDoc = {
   slug: 'cookies',
   title: 'Cookies',
-  intro: 'Hier informieren wir Sie darüber, wie diese Website Cookies und vergleichbare Technologien verwendet.',
+  intro: 'Hier erfahren Sie, wie unsere Website Cookies und ähnliche Technologien verwendet.',
   sections: [
     {
       heading: 'Was sind Cookies?',
-      blocks: [{ type: 'p', text: 'Cookies sind kleine Textdateien, die auf Ihrem Endgerät gespeichert werden. Ähnliche Funktionen erfüllt die lokale Speicherung im Browser (Local Storage).' }],
+      blocks: [{ type: 'p', text: 'Cookies sind kleine Textdateien, die auf Ihrem Endgerät gespeichert werden. Die lokale Speicherung im Browser (Local Storage) erfüllt eine ähnliche Funktion.' }],
     },
     {
       heading: 'Technisch notwendige Speicherung',
@@ -190,14 +193,17 @@ export const cookiesDoc: LegalDoc = {
         { type: 'list', items: [
           'Keine Analyse- oder Tracking-Dienste',
           'Keine Marketing- oder Werbe-Cookies',
-          'Keine eingebetteten Karten oder Inhalte von Drittanbietern',
           'Schriften werden lokal bereitgestellt',
         ] },
       ],
     },
     {
+      heading: 'Eingebettete Karte',
+      blocks: [{ type: 'p', text: 'Auf der Kontaktseite ist eine Karte von Google Maps eingebettet. Beim Laden der Karte kann Ihre IP-Adresse an Google übermittelt werden. Es werden keine weiteren Inhalte von Drittanbietern eingebunden.' }],
+    },
+    {
       heading: 'Verwaltung von Cookies',
-      blocks: [{ type: 'p', text: 'Sie können Cookies und lokal gespeicherte Daten jederzeit in den Einstellungen Ihres Browsers löschen oder blockieren. Dadurch können einzelne Funktionen der Website eingeschränkt sein.' }],
+      blocks: [{ type: 'p', text: 'Sie können Cookies und lokal gespeicherte Daten in Ihren Browsereinstellungen löschen oder blockieren. Dadurch können einzelne Funktionen der Website eingeschränkt sein.' }],
     },
     {
       heading: 'Weitere Informationen',

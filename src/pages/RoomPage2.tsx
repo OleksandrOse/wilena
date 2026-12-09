@@ -11,7 +11,7 @@ import RoomHero from "../components/RoomHero";
 import RoomIntro from "../components/RoomIntro";
 import RoomCarousel from "../components/RoomCarousel";
 import BookingCard from "../components/BookingCard";
-import { RoomAmenities, RoomGoodToKnow, RoomFloorPlan } from "../components/RoomIntroSection";
+import { RoomAmenities, RoomGoodToKnow, RoomFloorPlan } from "../components/RoomInfoSections";
 import { useRoomBooking } from "../data/useRoomBooking";
 import "../styles/RoomPage2.scss";
 
@@ -34,14 +34,14 @@ const RoomPage2: React.FC<RoomPage2Props> = ({ apartmentId }) => {
       <RoomHero room={room} />
 
       <div className="rp-content">
-        <RoomIntro room={room} />
+        <RoomIntro room={room} roomKey={id} />
 
         <div className="rp-middle">
           <RoomCarousel room={room} roomKey={id} />
           <BookingCard b={booking} />
         </div>{/* end rp-middle */}
 
-        <RoomAmenities room={room} />
+        <RoomAmenities roomKey={id} />
         <RoomGoodToKnow />
         <RoomFloorPlan roomKey={id} />
         <Contact title={t("roomPage.contactTitle")} />

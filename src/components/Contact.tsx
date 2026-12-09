@@ -20,7 +20,7 @@ const Contact: React.FC<Props> = ({ title }) => {
       <h3 className="service-cta__title">{t("contactCta.title", { title })}</h3>
       <p className="service-cta__text">{t("contactCta.text")}</p>
       <div className="service-cta__actions">
-        <a href="tel:+436647378488" className="service-cta__btn service-cta__btn--primary">
+        <a href="tel:+436647374888" className="service-cta__btn service-cta__btn--primary">
           📞 +43 664 737 48 88
         </a>
         <a href="mailto:wilena@speed.at" className="service-cta__btn service-cta__btn--outline">

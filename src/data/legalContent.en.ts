@@ -5,7 +5,7 @@ export interface LegalDocEn extends LegalDoc {
   note?: string;
 }
 
-const NOTE = 'Convenience translation. Only the German version is legally binding.';
+const NOTE = 'This English translation is provided for reference. Only the German version is legally binding.';
 
 const CHECK_TIMES: LegalSection = {
   heading: 'Check-in & Check-out',
@@ -21,7 +21,7 @@ const CHECK_TIMES: LegalSection = {
 const GUEST_COUNT: LegalSection = {
   heading: 'Number of guests',
   blocks: [
-    { type: 'p', text: 'The apartment may only be used by the number of people stated at the time of booking. Additional overnight guests are only permitted after prior agreement.' },
+    { type: 'p', text: 'The apartment is for the number of guests listed in your booking. Please arrange any additional overnight guests with us in advance.' },
   ],
 };
 
@@ -31,24 +31,24 @@ export const stornoDocEn: LegalDocEn = {
   note: NOTE,
   sections: [
     {
-      heading: 'Flexible Rate',
+      heading: 'Flexible rate',
       blocks: [{ type: 'p', text: 'For guests who want to stay flexible.' }],
     },
     {
       heading: 'Cancellation terms',
       blocks: [
         { type: 'list', items: [
-          'Free cancellation is possible up to 30 days before arrival.',
-          'For cancellations 29 to 14 days before arrival, 50 % of the total price will be charged.',
-          'For cancellations 13 to 7 days before arrival, 70 % of the total price will be charged.',
-          'For cancellations within 6 days before arrival and in case of no-show, 100 % of the total price will be charged.',
+          'You can cancel free of charge 30 days or more before arrival.',
+          'If you cancel 14–29 days before arrival, you will be charged 50% of the total price.',
+          'If you cancel 7–13 days before arrival, you will be charged 70% of the total price.',
+          'If you cancel six days or fewer before arrival, or if you fail to arrive, you will be charged 100% of the total price.',
           'In case of early departure, there is no refund for nights not used.',
         ] },
       ],
     },
     {
       heading: 'Changes to the booking',
-      blocks: [{ type: 'p', text: 'Changes to the travel period or length of stay are possible subject to availability and prior agreement. Any price changes will be taken into account accordingly.' }],
+      blocks: [{ type: 'p', text: 'You can request changes to your dates or length of stay. Changes are subject to availability and prior agreement, and the price may change.' }],
     },
     CHECK_TIMES,
     GUEST_COUNT,
@@ -61,15 +61,15 @@ export const stornoDocEn: LegalDocEn = {
       blocks: [{ type: 'p', text: 'Discounts and special offers cannot be combined with one another. The rate most favourable to the guest applies in each case, unless stated otherwise for the respective offer.' }],
     },
     {
-      heading: 'Non-Refundable Rate – 10 % cheaper',
+      heading: 'Non-refundable rate: save 10%',
       blocks: [
-        { type: 'p', text: 'Plan safely & save. Book at the lower Non-Refundable rate and save 10 % on the regular nightly price.' },
+        { type: 'p', text: 'Plan safely & save. Book at the lower non-refundable rate and save 10% on the regular nightly price.' },
         { type: 'list', items: [
           '10 % price advantage',
           'Payment at booking',
           'Non-cancellable and non-refundable',
         ] },
-        { type: 'p', text: 'The total amount is due at booking. In the event of cancellation, change or no-show, no refund will be given. The Non-Refundable rate cannot be combined with other discounts or special offers.' },
+        { type: 'p', text: 'Full payment is due at the time of booking. No refund is available if you cancel, change your booking or fail to arrive. The non-refundable rate cannot be combined with other discounts or special offers.' },
       ],
     },
   ],
@@ -79,7 +79,7 @@ export const hausordnungDocEn: LegalDocEn = {
   slug: 'hausordnung',
   title: 'House Rules',
   note: NOTE,
-  intro: 'Welcome to Wilena Apartments. So that our guests and residents feel comfortable and can enjoy a pleasant stay, we kindly ask you to observe our house rules.',
+  intro: 'Welcome to Wilena Apartments. Please follow these house rules so that everyone in the building can enjoy their stay.',
   sections: [
     CHECK_TIMES,
     { heading: 'Quiet hours', blocks: [{ type: 'p', text: 'Please be considerate of other guests and residents. Quiet hours apply from 22:00 to 07:00. During this time, please avoid noise in the apartments and in the common areas.' }] },
@@ -87,17 +87,20 @@ export const hausordnungDocEn: LegalDocEn = {
     { heading: 'Parties & events', blocks: [{ type: 'p', text: 'Parties, events and larger gatherings are not permitted in the apartments.' }] },
     GUEST_COUNT,
     { heading: 'Pets', blocks: [{ type: 'p', text: 'Pets are only permitted upon prior request and confirmation. Any additional costs will be agreed before arrival.' }] },
-    { heading: 'Cleanliness & waste', blocks: [{ type: 'p', text: 'Please leave the apartment in a reasonable and tidy condition. Please separate waste according to the designated bins. Waste must be disposed of in the containers provided.' }] },
-    { heading: 'Inventory & damage', blocks: [{ type: 'p', text: 'Please treat the apartment, furnishings and equipment with care. If anything is damaged or a defect occurs during your stay, please let us know as soon as possible.' }] },
-    { heading: 'Keys', blocks: [{ type: 'p', text: 'Please handle the keys you are given with care. On departure, the key must be returned to the designated key box. Please use the key box that was communicated to you. If a key is lost, the actual costs for replacement or necessary security measures may be charged.' }] },
-    { heading: 'Safety', blocks: [{ type: 'p', text: 'When leaving the apartment, please close windows and doors and switch off the stove, air conditioning and any electrical appliances that are not needed. Please pay particular attention to making sure that hobs and air conditioning units are switched off when you leave the apartment.' }] },
+    { heading: 'Cleanliness & waste', blocks: [{ type: 'p', text: 'Please leave the apartment tidy and sort your waste into the bins provided.' }] },
+    { heading: 'Inventory & damage', blocks: [{ type: 'p', text: 'Please let us know as soon as possible if anything is damaged or stops working during your stay.' }] },
+    { heading: 'Keys', blocks: [
+      { type: 'p', text: 'When you check out, please return the key to the key box specified in your check-in instructions.' },
+      { type: 'p', text: 'If a key is lost, the actual costs for replacement or necessary security measures may be charged.' },
+    ] },
+    { heading: 'Safety', blocks: [{ type: 'p', text: 'When you leave the apartment, please close the windows and doors and switch off the hob, air conditioning and any electrical appliances you’re not using.' }] },
   ],
   outro: 'Thank you for your consideration and understanding. We wish you a pleasant stay at Wilena Apartments.',
 };
 
 export const impressumDocEn: LegalDocEn = {
   slug: 'impressum',
-  title: 'Legal Notice (Impressum)',
+  title: 'Legal Notice',
   note: NOTE,
   sections: [
     {
@@ -109,7 +112,7 @@ export const impressumDocEn: LegalDocEn = {
           '9504 Villach',
           'Austria',
         ] },
-        { type: 'lines', items: ['Phone: +43 664 737 48 88', 'E-mail: wilena@speed.at'] },
+        { type: 'lines', items: ['Phone: +43 664 737 48 88', 'Email: wilena@speed.at'] },
       ],
     },
   ],
@@ -121,7 +124,7 @@ export const datenschutzDocEn: LegalDocEn = {
   note: NOTE,
   sections: [
     {
-      heading: 'Controller',
+      heading: 'Data controller',
       blocks: [
         { type: 'lines', items: [
           'Wilena Apartments',
@@ -130,13 +133,13 @@ export const datenschutzDocEn: LegalDocEn = {
           '9504 Villach',
           'Austria',
         ] },
-        { type: 'lines', items: ['E-mail: wilena@speed.at', 'Phone: +43 664 737 48 88'] },
+        { type: 'lines', items: ['Email: wilena@speed.at', 'Phone: +43 664 737 48 88'] },
       ],
     },
     { heading: 'Protection of your personal data', blocks: [{ type: 'p', text: 'The protection of your personal data is important to us. Personal data that you send us in the course of an enquiry, contact or booking is treated confidentially and in accordance with the applicable data protection regulations.' }] },
     { heading: 'Contacting us', blocks: [{ type: 'p', text: 'If you contact us via the contact form, e-mail or telephone, we process the data you provide solely to handle your enquiry and for further communication with you.' }] },
     { heading: 'Booking data', blocks: [
-      { type: 'p', text: 'As part of a booking request or booking, we process the personal data required for this, in particular your name, contact details and the booking information required to carry out the stay.' },
+      { type: 'p', text: 'When you enquire about or make a booking, we process the personal data needed to handle it, including your name, contact details and information about your stay.' },
       { type: 'p', text: 'Your personal data is used solely to process your enquiry, handle your booking and carry out your stay, and to comply with legal obligations.' },
     ] },
     { heading: 'Disclosure of data', blocks: [{ type: 'p', text: 'Personal data is only passed on to third parties where this is necessary to process the booking or to comply with legal obligations, or where you have given your consent.' }] },
@@ -150,13 +153,13 @@ export const datenschutzDocEn: LegalDocEn = {
       blocks: [
         { type: 'p', text: 'This website uses only technically necessary storage mechanisms (e.g. cookies or local storage in the browser) that are required for the operation of the website. This includes in particular logging in to the internal administration area.' },
         { type: 'p', text: 'This data is not used for tracking, analysis or advertising purposes. No analytics or marketing cookies are used. No consent is required for technically necessary storage.' },
-        { type: 'p', text: 'You can delete or block cookies and locally stored data at any time in your browser settings. This may restrict certain functions of the website.' },
+        { type: 'p', text: 'You can delete or block cookies and locally stored data in your browser settings. This may affect how some parts of the website work.' },
       ],
     },
     {
       heading: 'External links',
       blocks: [
-        { type: 'p', text: 'Our website contains links to external services (e.g. Google Maps, Instagram, Facebook, WhatsApp, Telegram). When you click on them, you leave our website. The privacy policies of the respective provider apply to data processing on those sites.' },
+        { type: 'p', text: 'If you follow an external link, the provider’s privacy policy applies to data processing on that website.' },
       ],
     },
   ],
@@ -166,11 +169,11 @@ export const cookiesDocEn: LegalDocEn = {
   slug: 'cookies',
   title: 'Cookies',
   note: NOTE,
-  intro: 'Here we inform you how this website uses cookies and comparable technologies.',
+  intro: 'This page explains how our website uses cookies and similar technologies.',
   sections: [
     {
       heading: 'What are cookies?',
-      blocks: [{ type: 'p', text: 'Cookies are small text files that are stored on your device. Local storage in the browser (Local Storage) serves similar functions.' }],
+      blocks: [{ type: 'p', text: 'Cookies are small text files stored on your device. Your browser’s local storage can serve a similar purpose.' }],
     },
     {
       heading: 'Technically necessary storage',
@@ -184,14 +187,17 @@ export const cookiesDocEn: LegalDocEn = {
         { type: 'list', items: [
           'No analytics or tracking services',
           'No marketing or advertising cookies',
-          'No embedded maps or third-party content',
           'Fonts are provided locally',
         ] },
       ],
     },
     {
+      heading: 'Embedded map',
+      blocks: [{ type: 'p', text: 'The contact page includes an embedded Google Maps map. When the map loads, your IP address may be transmitted to Google. No other third-party content is embedded.' }],
+    },
+    {
       heading: 'Managing cookies',
-      blocks: [{ type: 'p', text: 'You can delete or block cookies and locally stored data at any time in your browser settings. This may restrict certain functions of the website.' }],
+      blocks: [{ type: 'p', text: 'You can delete or block cookies and locally stored data in your browser settings. This may affect how some parts of the website work.' }],
     },
     {
       heading: 'Further information',

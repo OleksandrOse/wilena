@@ -6,7 +6,7 @@ import { fmtDate } from "../utils/pricing";
 import CalendarPopup from "./CalendarPopup";
 import GuestPicker from "./GuestPicker";
 import RatePicker from "./RatePicker";
-import WishesField from "./WischesField";
+import WishesField from "./WishesField";
 import PriceSummary from "./PriceSummary";
 import type { RoomBooking } from "../data/useRoomBooking";
 

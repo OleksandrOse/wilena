@@ -3,7 +3,7 @@ import { useMemo, useState, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { CalProps } from "../types/Calprops";
 import { isoDate, addDays } from "../utils/pricing";
-import { buildMatrix } from "../data/roomPageConstans";
+import { buildMatrix } from "../data/roomPageConstants";
 
 export default function CalendarPopup({ room, from, to, onSelect, onClose, selectingFrom }: CalProps) {
   const { t } = useTranslation();

@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { useOfferText } from "../data/useOfferText";
-import { eur } from "../data/roomPageConstans";
+import { eur } from "../data/roomPageConstants";
 import type { RoomBooking } from "../data/useRoomBooking";
 
 export default function PriceSummary({ b }: { b: RoomBooking }) {
@@ -18,7 +18,7 @@ export default function PriceSummary({ b }: { b: RoomBooking }) {
       </div>
       <div className="rp-card__summary-row">
         <span>{t("roomPage.taxRow", { persons: b.kurtaxPayers, nightsText: t("modalBooking.nights", { count: b.nights }) })}</span>
-        <span>€{b.kurtaxTotal}</span>
+        <span>€{eur(b.kurtaxTotal)}</span>
       </div>
       {b.guests.hasDog && (
         <div className="rp-card__summary-row">
@@ -48,6 +48,7 @@ export default function PriceSummary({ b }: { b: RoomBooking }) {
         <span>{t("modalBooking.total")}</span>
         <strong>€{eur(b.grandTotal)}</strong>
       </div>
+      <p className="rp-card__note">{t("roomPage.taxNote")}</p>
     </motion.div>
   );
 }

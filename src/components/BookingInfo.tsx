@@ -29,7 +29,7 @@ const BookingInfo: React.FC<Props> = ({ booking: b }) => {
         {b.hasDog ? ` · 🐕 Hund (+€${PET_FEE})` : ""}
       </p>
       <p className="admin-list__review-text">
-        Kurtaxe: €{b.kurtaxTotal}
+        Aufenthaltsabgabe: €{b.kurtaxTotal}
         {b.nights > 0 ? ` (€${kurtaxPerNight.toFixed(2)}/Nacht)` : ""}
       </p>
       <p className="admin-list__review-text">

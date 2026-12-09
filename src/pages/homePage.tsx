@@ -45,11 +45,12 @@ const features = [
 
 // ─── page ─────────────────────────────────────────────────────────────────────
 export const HomePage: FC = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isEn = !!i18n.resolvedLanguage?.startsWith('en');
   const stats: Stat[] = [
     { value: "24/7", label: t('home.stats.support') },
-    { value: "9,2/10", label: "Booking.com" },
-    { value: "5,0/5", label: "Airbnb", icon: `${process.env.PUBLIC_URL}/superhost-badge.png` },
+    { value: isEn ? "9.2/10" : "9,2/10", label: "Booking.com" },
+    { value: isEn ? "5.0/5" : "5,0/5", label: "Airbnb", icon: `${process.env.PUBLIC_URL}/superhost-badge.png` },
   ];
   const [isOpen, setIsOpen] = useState(false);
   const heroRef = useRef<HTMLElement>(null);
@@ -77,7 +78,7 @@ export const HomePage: FC = () => {
             </motion.p>
             <motion.h1 className="home-hero__title" variants={fadeUp}>
               Wilena<br />
-              <span>apartments</span>
+              <span>Apartments</span>
             </motion.h1>
             <motion.p className="home-hero__sub-title" variants={fadeUp}>
               {t('home.tagline')}

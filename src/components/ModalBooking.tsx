@@ -8,8 +8,8 @@ import { buildNightlyPrices, fetchRoomPricing, fmtDate, groupPriceSegments, Pric
 import { ServerRoom } from "../services/serverRoomService";
 import { createBooking, NewBooking } from "../services/bookingService";
 
-const PET_FEE = 20;
-const NR_DISCOUNT_RATE = 0.1;
+const PET_FEE = 20; // € одноразово за бронювання, якщо є домашня тварина
+const NR_DISCOUNT_RATE = 0.1; // Non-Refundable: −10 % від ціни за ночі
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 const eur = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
@@ -51,7 +51,7 @@ function errorMessage(e: unknown, fallback: string): string {
 }
 
 const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }) => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const offerText = useOfferText();
   const [firstName, setFirstName] = useState("");
   const [lastName, setLastName] = useState("");
@@ -204,7 +204,9 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
     };
 
     try {
-      await createBooking(payload);
+      // Sprache der Seite → Gästemails (Bestätigung, Zahlung, Absage) kommen in DE oder EN
+      const lang = i18n.resolvedLanguage?.startsWith("en") ? "en" : "de";
+      await createBooking({ ...payload, lang } as NewBooking);
       resetForm();
       setIsOpen(false);
       onSuccess?.();
@@ -272,7 +274,7 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
               </div>
               <div className="modal__summary-row">
                 <span>{t("modalBooking.tax")}</span>
-                <span>€{summary.kurtaxTotal}</span>
+                <span>€{Number.isInteger(summary.kurtaxTotal) ? summary.kurtaxTotal : summary.kurtaxTotal.toFixed(2)}</span>
               </div>
               {summary.guests.hasDog && (
                 <div className="modal__summary-row">

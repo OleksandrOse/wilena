@@ -8,14 +8,43 @@ import { fadeUp, stagger } from "../utils/animations";
 import { contacts, MAP_SEARCH_URL, MAP_EMBED_URL } from "../data/contacts";
 import "../styles/ContactPage.scss";
 
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:8080";
+
 export const ContactPage: React.FC = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
+  const [website, setWebsite] = useState(""); // Honeypot gegen Spam-Bots
 
-  const handleSubmit = (e: React.FormEvent) => {
+  // "Nachricht gesendet" erscheint erst, wenn der Server den Versand bestätigt hat.
+  // Bei einem Fehler bleiben alle Eingaben erhalten.
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSent(true);
+    if (sending) return;
+    setSending(true);
+    setError("");
+    try {
+      const res = await fetch(`${API_URL}/contact`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...form,
+          website,
+          lang: i18n.resolvedLanguage?.startsWith("en") ? "en" : "de",
+        }),
+      });
+      if (res.ok) {
+        setSent(true);
+      } else {
+        setError(t(res.status === 429 ? "contactPage.errRate" : "contactPage.errSend"));
+      }
+    } catch {
+      setError(t("contactPage.errSend"));
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -103,7 +132,7 @@ export const ContactPage: React.FC = () => {
                   <div className="contact-success__icon">✓</div>
                   <h3>{t("contactPage.sentTitle")}</h3>
                   <p>{t("contactPage.sentText")}</p>
-                  <button onClick={() => { setSent(false); setForm({ name: "", email: "", phone: "", message: "" }); }}>
+                  <button onClick={() => { setSent(false); setError(""); setForm({ name: "", email: "", phone: "", message: "" }); }}>
                     {t("contactPage.newMessage")}
                   </button>
                 </motion.div>
@@ -150,13 +179,29 @@ export const ContactPage: React.FC = () => {
                       required
                     />
                   </label>
+                  <input
+                    type="text"
+                    name="website"
+                    value={website}
+                    onChange={e => setWebsite(e.target.value)}
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }}
+                  />
+                  {error && (
+                    <p className="contact-form__error" role="alert" style={{ color: "#b3261e", margin: "0 0 12px", fontSize: 14 }}>
+                      {error}
+                    </p>
+                  )}
                   <motion.button
                     type="submit"
                     className="contact-form__submit"
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
+                    disabled={sending}
+                    whileHover={{ scale: sending ? 1 : 1.02 }}
+                    whileTap={{ scale: sending ? 1 : 0.98 }}
                   >
-                    {t("contactPage.send")}
+                    {sending ? t("contactPage.sending") : t("contactPage.send")}
                   </motion.button>
                 </form>
               )}

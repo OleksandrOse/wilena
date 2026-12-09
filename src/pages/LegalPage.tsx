@@ -21,7 +21,7 @@ const renderBlock = (b: LegalBlock, i: number) => {
   }
   return (
     <p key={i} className="legal__p legal__p--lines">
-      {b.items.map((it) => <span key={it}>{it}</span>)}
+      {b.items.map((it) => <span key={it} style={{ display: 'block' }}>{it}</span>)}
     </p>
   );
 };

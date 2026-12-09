@@ -59,8 +59,8 @@
     "admin": "Admin"
   },
   "contactCta": {
-    "title": "Questions about {{title}}?",
-    "text": "We are happy to give you personal tips and recommendations for your stay. Just get in touch – we are glad to help."
+    "title": "Have a question?",
+    "text": "Get in touch. We’ll be happy to share tips for your stay."
   },
   "contactService": {
     "title": "Would you like an additional {{title}}?",
@@ -68,7 +68,7 @@
   },
   "discountPicker": {
     "label": "Discounts & packages",
-    "none": "Nothing selected",
+    "none": "None selected",
     "discounts": "Discounts",
     "packages": "Packages",
     "allOffers": "View all offers →"
@@ -79,7 +79,7 @@
     "nights_other": "{{count}} nights",
     "loadingPrices": "Loading prices…",
     "rate": "Rate",
-    "tax": "Tourist tax",
+    "tax": "Tourist levy incl. mobility contribution",
     "pet": "Pet",
     "nrDiscount": "Non-Refundable rate · –10 %",
     "discount": "Discount",
@@ -113,12 +113,12 @@
     "text2": "Your booking is not yet confirmed at this stage. Once we have checked availability, you will receive a booking confirmation from us with all further information on payment."
   },
   "nrOffer": {
-    "eyebrow": "FLEXIBLE OR CHEAPER",
-    "title": "Non-cancellable – <hl>save 10 %</hl>",
+    "eyebrow": "DIRECT BOOKING RATES",
+    "title": "Non-refundable rate: <hl>save 10%</hl>",
     "text": "Already know your travel dates? Book at the lower Non-Refundable rate and save 10 % on the regular nightly price.",
     "benefit1": "10 % price advantage",
     "benefit2": "Payment at booking",
-    "benefit3": "Non-cancellable and non-refundable",
+    "benefit3": "No refund if you cancel, change or fail to arrive",
     "note": "This offer cannot be combined with other discounts or special offers."
   },
   "quickBooking": {
@@ -181,10 +181,10 @@
   },
   "freizeit": {
     "therme": {
-      "title": "Kärntner Therme",
+      "title": "KärntenTherme",
       "walk": {
         "name": "Within easy walking distance",
-        "desc": "Just a few minutes' walk away. The KärntenTherme is easily reached on foot from Wilena Apartments – you are there in about 5 minutes."
+        "desc": "The KärntenTherme is about a five-minute walk from Wilena Apartments."
       },
       "fun": {
         "name": "Bathing fun & wellness",
@@ -192,7 +192,7 @@
       },
       "towels": {
         "name": "Towels included",
-        "desc": "Bath bag & towels included: for your visit to the KärntenTherme we provide a bath bag and additional towels free of charge."
+        "desc": "We provide a bag and extra towels for your visit to the KärntenTherme."
       }
     },
     "bike": {
@@ -205,7 +205,7 @@
     "lakes": {
       "title": "Lakes & swimming",
       "faaker": {
-        "name": "Faakersee",
+        "name": "Lake Faak",
         "desc": "Turquoise water and an impressive mountain backdrop – ideal for swimming and relaxing."
       },
       "ossiacher": {
@@ -214,7 +214,7 @@
       },
       "woerthersee": {
         "name": "Wörthersee",
-        "desc": "One of Carinthia's best-known lakes – with lido beaches, boat trips and a Mediterranean holiday feel."
+        "desc": "One of Carinthia's best-known lakes – with lakeside swimming areas, boat trips and a Mediterranean holiday feel."
       }
     },
     "ski": {
@@ -239,7 +239,7 @@
         "desc": "Familywald Ossiacher See: adventure, exercise and fun in nature for the whole family."
       },
       "affenberg": {
-        "name": "Adventure Affenberg (Monkey Mountain)",
+        "name": "Affenberg Monkey Mountain",
         "desc": "Experience free-living Japanese macaques up close – a special experience for young and old."
       },
       "kletterwald": {
@@ -252,7 +252,7 @@
       },
       "rosegg": {
         "name": "Rosegg Wildlife Park",
-        "desc": "A near-natural wildlife park with native and exotic animals – a lovely excursion for the whole family."
+        "desc": "A wildlife park with native and exotic animals – a lovely excursion for the whole family."
       },
       "minimundus": {
         "name": "Minimundus Klagenfurt",
@@ -264,9 +264,9 @@
       }
     },
     "rain": {
-      "title": "Bad weather? No problem!",
+      "title": "Rainy-day activities",
       "therme": {
-        "name": "Kärnten Therme",
+        "name": "KärntenTherme",
         "desc": "Thermal water, wellness and bathing fun – perfect for relaxing hours in any weather."
       },
       "reptilien": {
@@ -298,7 +298,7 @@
         "desc": "Karting fun and action – regardless of weather and season."
       },
       "kletterhalle": {
-        "name": "Villach climbing hall",
+        "name": "Villach Indoor Climbing Centre",
         "desc": "Climbing and bouldering for beginners and advanced climbers – weather-independent and for the whole family."
       }
     }
@@ -307,7 +307,7 @@
     "discounts": {
       "early": {
         "title": "Early-bird discount",
-        "desc": "When booking at least 30 days before arrival.",
+        "desc": "Book at least 30 days before arrival and save 10%.",
         "badge": "–10%"
       },
       "winter7": {
@@ -323,17 +323,17 @@
       },
       "stopover": {
         "title": "Stopover on the way there and back",
-        "desc": "Book 2 nights each on your outbound and return journey and receive a 15 % discount plus a bottle of Prosecco as a welcome gift.",
+        "desc": "Book two nights on your outbound journey and two on your return journey to receive a 15% discount and a welcome bottle of Prosecco.",
         "badge": "–15% + 🍾"
       },
       "long10": {
-        "title": "Long stay – 10 to 15 nights",
-        "desc": "For a stay of 10 to 14 nights you receive a 20 % discount.",
+        "title": "Long stay – 10 to 14 nights",
+        "desc": "10–14 nights: 20% off.",
         "badge": "–20%"
       },
       "long15": {
-        "title": "Long stay – from 15 nights",
-        "desc": "For a stay of 15 nights or more you receive a 30 % discount.",
+        "title": "Long stay – 15 nights or more",
+        "desc": "15 nights or more: 30% off.",
         "badge": "–30%"
       }
     },
@@ -341,7 +341,7 @@
       "romantik": {
         "tag": "💑 Romance package",
         "title": "Romance package",
-        "desc": "Bookable from 2 nights.",
+        "desc": "Available for stays of two nights or more.",
         "includes": [
           "Bottle of Prosecco",
           "Fruit basket",
@@ -355,10 +355,10 @@
         "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut and the Mölltal Glacier – several of Carinthia's most beautiful ski areas are easily reached from Wilena Apartments. For stays of 6 nights or more you also receive 3 hours of free admission to the KärntenTherme and a free interim cleaning.",
         "includes": [
           "3 hours' admission to the KärntenTherme included",
-          "Free interim cleaning",
+          "Complimentary mid-stay clean",
           "Offer for 2 adults + max. 3 children or up to 4 adults"
         ],
-        "badge": "from 6 days"
+        "badge": "from 6 nights"
       },
       "birthday": {
         "tag": "🎂 Birthday package",
@@ -388,18 +388,21 @@
   "contactPage": {
     "subtitle": "We look forward to hearing from you and are happy to help.",
     "formTitle": "Send a message",
-    "formDesc": "Fill in the form — we will reply within 24 hours.",
+    "formDesc": "Send us a message using the form below. We’ll reply within 24 hours.",
     "sentTitle": "Message sent!",
     "sentText": "We will get back to you as soon as possible.",
     "newMessage": "New message",
-    "name": "First & last name *",
+    "name": "Full name *",
     "namePh": "John Smith",
-    "email": "E-mail *",
-    "phone": "Phone",
+    "email": "Email *",
+    "phone": "Phone number",
     "message": "Message *",
     "messagePh": "Your message...",
     "send": "Send message",
-    "locations": "Our locations"
+    "locations": "Find us",
+    "sending": "Sending…",
+    "errSend": "Your message could not be sent. Your entries have been kept – please try again or email us directly at wilena@speed.at.",
+    "errRate": "Too many requests. Please try again in a few minutes."
   },
   "freizeitPage": {
     "title": "Leisure & relaxation",
@@ -415,47 +418,47 @@
     "route3Name": "Carinthian Lakes Loop",
     "route3Desc": "A varied circular tour that links numerous Carinthian lakes.",
     "route4Name": "Lake Millstatt Cycle Path",
-    "route4Desc": "A scenically especially beautiful loop around Lake Millstatt.",
+    "route4Desc": "A scenic cycle route around Lake Millstatt.",
     "bikeOutro": "If you prefer something sportier, cycle along the Drau to Villach or further towards the Alpe-Adria cycle path — a classic for everyone who wants to experience Carinthia actively.",
     "contactTitle": "excursions & activities"
   },
   "home": {
     "eyebrow": "WELCOME!",
     "tagline": "Arrive. Breathe. Feel at home.",
-    "heroSub": "Your home away from home – between thermal spas, lakes and mountains, in the heart of the three-country region of Austria – Italy – Slovenia.",
+    "heroSub": "Your home away from home in Warmbad Villach, close to thermal spas, lakes and mountains. Explore Carinthia and take day trips to Italy and Slovenia.",
     "stats": {
-      "support": "Guest support"
+      "support": "24-hour guest support"
     },
     "aboutTag": "About us",
     "introTitle": "Welcome<br />home!",
     "intro": {
       "p1": "Welcome to Wilena Apartments – your retreat for relaxation, comfort and special holiday moments.",
-      "p2": "Wilena Apartments combine modern comfort with a quiet location in the heart of nature – a place to arrive, switch off and enjoy.",
+      "p2": "Welcome to Warmbad Villach. Our two holiday apartments offer modern comforts in a quiet part of Warmbad Villach.",
       "p3": "Our apartments are located in the spa town of Warmbad Villach, nestled in Carinthia's beautiful landscape of mountains and lakes. The special location close to the border triangle of Austria, Italy and Slovenia makes Warmbad Villach an ideal starting point for a varied holiday in any season.",
       "p4": "The KärntenTherme with its thermal bath, aqua park and spacious sauna world is within easy walking distance.",
-      "p5": "A very special nature experience begins right on the doorstep: in the neighbouring forest there are natural thermal springs that have been known since Roman times. Here you can bathe in warm thermal water in the middle of nature – an extraordinary experience that makes Warmbad Villach so special.",
-      "p6": "The well-known Carinthian lakes as well as the Villacher Alpe and the Gerlitzen are also quickly reached. In summer, swimming, hiking, cycling and numerous excursions await you. In winter, ski areas, snow-covered mountain landscapes and relaxing hours in the thermal spa are the draw.",
+      "p5": "You can discover natural thermal springs in the woodland near the apartments.",
+      "p6": "In summer, swim in Carinthia’s lakes, go hiking or explore by bike. In winter, head to the ski slopes or relax at the KärntenTherme.",
       "p7": "Wilena Apartments are ideal for families with children, couples, active holidaymakers and wellness lovers. And anyone who simply wants peace and quiet will find the right place here too.",
       "p8": "Thanks to the good motorway connections, our apartments are also a comfortable choice for guests on their way to Italy, Slovenia, Croatia or further south – perhaps for one night, perhaps for a few days more.",
-      "p9": "And of course, Carinthia is also about enjoyment. The regional cuisine combines Austrian tradition with Mediterranean influences from Italy and Slovenia – varied, authentic and surprisingly diverse.",
+      "p9": "Carinthian cooking brings together Austrian traditions and flavours from Italy and Slovenia.",
       "p10": "Nature, mountains, lakes and thermal water. Three countries within easy reach. And in the middle, a place where you simply feel at home.",
       "p11": "We look forward to welcoming you to Wilena Apartments."
     },
-    "apartmentsTag": "Our apartments",
+    "apartmentsTag": "Our holiday apartments",
     "apartmentsTitle": "Two unique apartments",
     "apartments": {
       "1": {
-        "desc": "This cosy, modern apartment in warm tones has a balcony overlooking the green garden – ideal for relaxed evenings. It offers air conditioning, central heating, internet and everything you need for a comfortable stay or a short stopover in the south. The apartment consists of a living room with a sofa bed and a separate bedroom with a double bed and a single sofa bed. The kitchen is small but fully equipped with everything you need for a comfortable stay. This includes a coffee machine, kettle, microwave, oven, dishwasher, toaster, tableware, coffee, tea, oil, salt, sugar, ice in the freezer and all necessary cleaning products. The bathroom is equipped with a shower, washing machine and all the essentials, including a hairdryer, detergent, clothes pegs, tumble dryer, air freshener, shower gel, shower cap, toiletries and several towels. Toys and board games are available for children, and the apartment also has a TV. For your visit to the thermal spas in Carinthia we provide a beach bag and towels. A safe for your personal belongings is also available."
+        "desc": "A cosy apartment with a balcony overlooking the garden. A separate bedroom, a living room with a sofa bed and a fully equipped kitchen make it a comfortable choice for couples and families."
       },
       "2": {
-        "desc": "Spacious apartment with a natural wood floor and stylish mountain-themed décor, a balcony and air conditioning. The apartment has central heating, internet and everything you need for a comfortable stay or a short stopover on the way south. It consists of a living room with a sofa bed for 2 people and an additional single sofa bed, as well as a separate bedroom with a double bed and a single sofa bed. If required, an extra bed can be provided. The kitchen is fully equipped with a coffee machine, kettle, microwave, oven, dishwasher, toaster, tableware, as well as coffee, tea, oil, salt, sugar, ice in the freezer and the necessary cleaning products. The bathroom is equipped with a shower, washing machine and all necessary bathroom items, including a hairdryer, detergent, clothes pegs, air freshener, shower gel, shower cap, toiletries and several sets of towels. For longer stays we provide a vacuum cleaner and cleaning products. Toys and board games for children are available, and the apartment has a TV and a DVD player. We also provide a beach bag and towels for your visit to the Carinthian thermal spas. The apartment also has a safe for storing your personal belongings."
+        "desc": "A spacious apartment with natural wood flooring, a balcony and air conditioning. A separate bedroom and extra sleeping space in the living room make it a good choice for families and guests travelling together."
       }
     },
-    "discover": "Discover →",
-    "featuresTitle": "Everything for a lovely break:",
+    "discover": "View apartment →",
+    "featuresTitle": "What to expect during your stay",
     "features": {
       "comfort": {
-        "title": "Comfort & well-being",
+        "title": "Apartment amenities",
         "desc": "Modern amenities, balcony, fully equipped kitchen and air conditioning – for a relaxing stay in every season."
       },
       "lakes": {
@@ -479,30 +482,30 @@
         "desc": "A spa centre, rehabilitation facilities and medical services are in the immediate vicinity – ideal for combining relaxation and health."
       },
       "shopping": {
-        "title": "Enjoyment & shopping",
-        "desc": "The ATRIO shopping centre and restaurants serving regional and international cuisine are quickly reached."
+        "title": "Dining & shopping",
+        "desc": "The ATRIO Shopping Centre and restaurants serving regional and international cuisine are quickly reached."
       }
     },
-    "ctaTitle": "Your home in Carinthia is waiting for you!",
-    "ctaText": "Book directly and enjoy your stay at Wilena Apartments at the best price."
+    "ctaTitle": "Make yourself at home in Carinthia",
+    "ctaText": "Book your stay directly with Wilena Apartments."
   },
   "contacts": {
     "address": {
       "title": "Villach",
       "line0": "Warmbader Allee 53",
       "line1": "9504 Villach, Austria",
-      "linkLabel": "Open on map"
+      "linkLabel": "View on map"
     },
     "phone": {
       "title": "Phone",
-      "subtitle": "Viber, Whatsapp, Telegram",
+      "subtitle": "Viber, WhatsApp, Telegram",
       "line0": "+43 664 737 48 88",
-      "linkLabel": "Call"
+      "linkLabel": "Call us"
     },
     "email": {
-      "title": "E-mail",
+      "title": "Email",
       "line0": "wilena@speed.at",
-      "linkLabel": "Send e-mail"
+      "linkLabel": "Send an email"
     }
   },
   "notFound": {
@@ -528,20 +531,20 @@
     "rate": "RATE",
     "chooseRate": "Choose rate",
     "flexSub": "For guests who want to stay flexible.",
-    "nrSub": "Plan safely & save",
+    "nrSub": "Save 10% when you pay in advance",
     "flexTermsTitle": "Cancellation terms",
-    "flexTermsText": "Free cancellation up to 30 days before arrival. After that, the applicable cancellation fees apply.",
+    "flexTermsText": "You can cancel free of charge 30 days or more before arrival.",
     "flexTermsLink": "View booking & cancellation terms →",
     "nrTermsTitle": "Non-cancellable rate",
-    "nrTermsText": "This booking is non-cancellable and non-refundable.",
+    "nrTermsText": "Full payment is due at the time of booking. No refund is available if you cancel, change your booking or fail to arrive.",
     "nrTermsLink": "View rate conditions →",
     "wishesAdd": "Add special requests <em>(optional)</em>",
     "wishesLabel": "SPECIAL REQUESTS <em>(optional)</em>",
     "wishesPlaceholder": "e.g. late check-in, baby cot, quiet location …",
     "wishesNote": "Please do not provide any sensitive health data.",
     "area": "Area",
-    "upTo": "up to",
-    "guestsCot": "guests + cot",
+    "upTo": "Up to",
+    "guestsCot": "guests · Cot available",
     "rooms": "Rooms",
     "parking": "Parking included",
     "about": "About this apartment",
@@ -549,7 +552,7 @@
     "perNightSlash": "/ night",
     "priceError": "The current price could not be loaded — an indicative price is shown.",
     "nrNoDiscount": "The Non-Refundable rate cannot be combined with other discounts or special offers.",
-    "taxRow": "Tourist tax · {{persons}} pers. × {{nightsText}}",
+    "taxRow": "Tourist levy incl. mobility contribution · {{persons}} pers. × {{nightsText}}",
     "underReview": "under review",
     "included": "included",
     "errInvalid": "Please select valid dates.",
@@ -564,7 +567,10 @@
     "know5": "Check-in & check-out depending on season",
     "houseRulesLink": "View house rules →",
     "floorplan": "Floor plan",
-    "contactTitle": "this apartment"
+    "contactTitle": "this apartment",
+    "rateFlexible": "Flexible rate",
+    "rateNonRefundable": "Non-refundable rate",
+    "taxNote": "Tourist levy including mobility contribution: €4.50 per guest per night, unless exempt."
   },
   "service": {
     "flex": {
@@ -582,14 +588,14 @@
       "title": "Transfer",
       "airport": {
         "name": "Airport transfers",
-        "desc": "Transfer from and to Klagenfurt or Ljubljana airport on request."
+        "desc": "Transfers to and from Klagenfurt or Ljubljana Airport are available on request."
       },
       "station": {
         "name": "Railway station transfers",
-        "desc": "Pick-up from Villach main station or Villach Warmbad station on request."
+        "desc": "On request, we can collect you from Villach Central Station or Villach Warmbad station."
       },
       "pickup": {
-        "name": "Individual pick-up",
+        "name": "Private pick-up",
         "desc": "Personal pick-up by arrangement and at your preferred time."
       }
     },
@@ -644,7 +650,7 @@
         "desc": "On request we provide a basic selection of groceries before your arrival."
       },
       "drinks": {
-        "name": "Drinks service",
+        "name": "Drinks on arrival",
         "desc": "On request we place drinks of your choice in the apartment before your arrival."
       }
     },
@@ -665,7 +671,7 @@
     "organisation": {
       "title": "Appointments & personal arrangements",
       "doctor": {
-        "name": "Doctor & rehabilitation",
+        "name": "Medical appointments & rehabilitation",
         "desc": "On request we help you organise doctor's appointments as well as medical and rehabilitation treatments in the area."
       },
       "beauty": {
@@ -673,18 +679,18 @@
         "desc": "We are happy to help you choose and book beauty, wellness and cosmetic treatments."
       },
       "garage": {
-        "name": "Car workshop",
+        "name": "Local garages",
         "desc": "If needed, we help you find a suitable workshop in the area."
       }
     }
   },
   "servicePage": {
     "title": "Guest services on request",
-    "subtitle": "Additional guest services on request – we are happy to organise additional services for an even more comfortable stay. Some services are available for an additional charge and subject to availability.",
+    "subtitle": "We’re happy to arrange extra services for your stay. Some are subject to availability and may incur an additional charge.",
     "contactTitle": "service"
   },
   "umgebungPage": {
-    "subtitle": "Shopping, dining, excursion destinations and logistics around Warmbad Villach",
+    "subtitle": "Shopping, dining, day trips and transport around Warmbad Villach",
     "contactTitle": "the surroundings"
   },
   "seo": {
@@ -729,8 +735,8 @@
     "shopping": {
       "title": "Shopping",
       "billa": {
-        "name": "Billa",
-        "desc": "Villacher Schächtestraße 33 — supermarket within walking distance."
+        "name": "BILLA",
+        "desc": "Villacher Schächtestraße 33. Supermarket within walking distance."
       },
       "atrio": {
         "name": "ATRIO Shopping Centre",
@@ -738,7 +744,7 @@
       }
     },
     "food": {
-      "title": "Dining",
+      "title": "Cafés and restaurants",
       "atrioFood": {
         "name": "ATRIO Villach",
         "desc": "A variety of food courts in the shopping centre."
@@ -775,12 +781,12 @@
     "trips": {
       "title": "Excursions",
       "villach": {
-        "name": "Villach city",
-        "desc": "Historic old town with the Drau riverside promenade."
+        "name": "Villach",
+        "desc": "Historic old town and a riverside promenade along the Drau."
       },
       "klagenfurt": {
-        "name": "Klagenfurt city",
-        "desc": "Carinthia's state capital on Lake Wörthersee."
+        "name": "Klagenfurt",
+        "desc": "The capital of Carinthia, on Lake Wörthersee."
       },
       "velden": {
         "name": "Velden am Wörthersee",
@@ -816,17 +822,17 @@
       }
     },
     "transport": {
-      "title": "Transport",
+      "title": "Getting here & getting around",
       "klu": {
         "name": "Klagenfurt Airport",
         "desc": "Nearest airport, about 30 minutes by car."
       },
       "lju": {
         "name": "Ljubljana International Airport",
-        "desc": "Alternative route of arrival via Slovenia, 85 km, about 1 hour away."
+        "desc": "An alternative airport in Slovenia, 85 km away and about an hour by car."
       },
       "hbf": {
-        "name": "Villach Main Station",
+        "name": "Villach Central Station (Villach Hauptbahnhof)",
         "desc": "Central station with national and international connections."
       },
       "warmbad": {
@@ -837,6 +843,31 @@
         "name": "Bus stop Villach Jesenfeldrein",
         "desc": "Nearest bus stop for local public transport."
       }
+    }
+  },
+  "roomData": {
+    "apartments": {
+      "1": {
+        "description": "This cosy, modern apartment is decorated in warm tones and has a balcony overlooking the garden. It has a separate bedroom with a double bed and a single sofa bed, plus a living room with a sofa bed and a TV. The apartment has air conditioning, central heating, Wi-Fi and a safe. The compact kitchen is fully equipped with a coffee machine, kettle, microwave, oven, dishwasher, toaster, crockery and kitchen utensils. Coffee, tea, oil, salt and sugar are provided. The bathroom has a shower and a washing machine. Towels, a hairdryer, shower gel, toiletries and laundry detergent are provided. Toys and board games are available for children. We also provide a bag and extra towels for your visit to the KärntenTherme."
+      },
+      "2": {
+        "description": "This spacious apartment has natural wood flooring, mountain-inspired décor and a private balcony. The separate bedroom has a double bed and a single sofa bed. The living room has a double sofa bed and another single sofa bed. An extra bed can be provided on request. The apartment has air conditioning, central heating, Wi-Fi, a safe, a TV and a DVD player. The fully equipped kitchen includes a coffee machine, kettle, microwave, oven, dishwasher, toaster, crockery and kitchen utensils. Coffee, tea, oil, salt and sugar are provided. The bathroom has a shower and a washing machine. Towels, a hairdryer, shower gel, toiletries and laundry detergent are provided. A vacuum cleaner and cleaning supplies are available for longer stays. Toys and board games are available for children. We also provide a bag and extra towels for your visit to the KärntenTherme."
+      }
+    },
+    "tagline": "Just a five-minute walk from the KärntenTherme.",
+    "amenities": {
+      "ac": "Air conditioning",
+      "safe": "Safe",
+      "heating": "Central heating",
+      "kitchen": "Fully equipped kitchen",
+      "wifi": "Free Wi-Fi",
+      "parking": "Free underground parking",
+      "balcony": "Balcony",
+      "cot": "Cot",
+      "iron": "Iron",
+      "hairdryer": "Hairdryer",
+      "therme": "Five-minute walk to the KärntenTherme",
+      "gardenView": "Garden view"
     }
   }
 }
