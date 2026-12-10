@@ -21,7 +21,6 @@ import {
 
 type Room = (typeof ROOMS)[string];
 
-/** Gesamte Buchungslogik der Zimmerseite (Preise, Verfügbarkeit, Rabatte, Kurtaxe). */
 export function useRoomBooking(id: string, room: Room) {
   const [searchParams] = useSearchParams();
 
@@ -107,12 +106,10 @@ export function useRoomBooking(id: string, room: Room) {
   const petFee = guests.hasDog ? PET_FEE : 0;
 
   const isNonRefundable = rateType === "nonrefundable";
-  // −10 % nur auf den Übernachtungspreis (ohne Kurtaxe und Haustier-Gebühr)
   const rateDiscount = isNonRefundable ? round2(totalPrice * NR_DISCOUNT_RATE) : 0;
 
   const grandTotal = round2(totalPrice + kurtaxTotal + petFee - discountAmount - rateDiscount);
 
-  // Non-Refundable ist nicht mit anderen Rabatten/Sonderangeboten kombinierbar
   const handleRateChange = (r: RateType) => {
     setRateType(r);
     if (r === "nonrefundable") {
@@ -217,18 +214,13 @@ export function useRoomBooking(id: string, room: Room) {
   }, []);
 
   return {
-    // Preise vom Server
     effectiveRoom, priceLoading, priceError,
-    // Eingaben
     from, to, guests, setGuests, wishes, setWishes,
     rateType, isNonRefundable, handleRateChange,
     selectedDiscount, setSelectedDiscount, selectedPackage, setSelectedPackage,
-    // Kalender
     calOpen, selectingFrom, openCal, closeCal, handleCalSelect,
-    // Berechnung
     nights, totalPrice, kurtaxPayers, kurtaxTotal, petFee, rateDiscount,
     discountEligibility, discountAmount, packageEligibility, grandTotal,
-    // Buchung
     status, handleBookClick, bookingSummary,
     bookingOpen, setBookingOpen, thankYouOpen, setThankYouOpen,
   };

@@ -2,8 +2,6 @@ import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import { categories } from "./umgebungCategories";
 
-// Категорії «Umgebung» з текстами обраної мови; німецький оригінал — запасний.
-// mapQuery не перекладається (пошук у Google Maps).
 export function useUmgebungCategories() {
   const { t, i18n } = useTranslation();
 

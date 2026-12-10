@@ -11,9 +11,6 @@ type AnyPackage = {
   includes: string[];
 };
 
-// Повертає тексти знижок/пакетів обраною мовою ДЛЯ ВІДОБРАЖЕННЯ.
-// Оригінальні об'єкти (і їхній німецький title) не змінюються: за title
-// знижка визначається в URL, розрахунках та листах.
 export function useOfferText() {
   const { t } = useTranslation();
 

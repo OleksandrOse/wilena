@@ -2,8 +2,6 @@ import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import { categories } from "./categories";
 
-// Повертає ті ж категорії, але з текстами обраної мови.
-// Німецький текст у serviceCategories.ts залишається запасним.
 export function useCategories() {
   const { t, i18n } = useTranslation();
 

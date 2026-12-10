@@ -1,4 +1,3 @@
-// Дані «Umgebung». Німецькі тексти — оригінал без змін; id — ключі для перекладу.
 export const categories = [
   {
     id: "shopping",

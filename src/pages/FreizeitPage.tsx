@@ -58,7 +58,7 @@ export const FreizeitPage: React.FC = () => {
                   <section className="service-highlight">
                     <div className="service-highlight__media">
                       <img
-                        src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/1.jpg`}
+                        src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/1.webp`}
                         alt={t("freizeitPage.bikeAlt")}
                         className="service-highlight__img"
                       />

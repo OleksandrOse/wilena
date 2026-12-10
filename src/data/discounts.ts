@@ -1,7 +1,6 @@
 import { Discount } from "../types/Discount";
 import { Package } from "../types/Package";
 
-// id потрібен лише для перекладів; title лишається німецьким ідентифікатором
 export type DiscountItem = Discount & { id: string };
 export type PackageItem = Package & { id: string };
 

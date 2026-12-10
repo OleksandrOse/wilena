@@ -2,7 +2,6 @@ import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import { categories } from "./serviceCategories";
 
-// Категорії сервісів з текстами обраної мови; німецький оригінал — запасний.
 export function useServiceCategories() {
   const { t, i18n } = useTranslation();
 

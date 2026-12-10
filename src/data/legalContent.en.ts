@@ -1,6 +1,5 @@
 import { LegalDoc, LegalSection } from './legalContent';
 
-// Англійські версії юридичних документів. Німецькі тексти (legalContent.ts) не змінюються.
 export interface LegalDocEn extends LegalDoc {
   note?: string;
 }
@@ -213,4 +212,3 @@ export const legalDocsEn: Record<string, LegalDocEn> = {
   datenschutz: datenschutzDocEn,
   cookies: cookiesDocEn,
 };
-
