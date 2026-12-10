@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
+import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import type { ROOMS } from "../data/rooms";
 import "../styles/RoomLightbox.scss";
@@ -65,7 +66,16 @@ export default function RoomCarousel({ room, roomKey }: { room: Room; roomKey: s
           aria-label={t("roomPage.fullscreen", { defaultValue: "Vollbild" })}
           title={t("roomPage.fullscreen", { defaultValue: "Vollbild" })}
         >
-          ⛶
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <path
+              d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
         </button>
         {activeImg > 0 && (
           <button className="rp-carousel__arr rp-carousel__arr--l" onClick={prev}>‹</button>
@@ -87,7 +97,7 @@ export default function RoomCarousel({ room, roomKey }: { room: Room; roomKey: s
         </div>
       </div>
 
-      {fullscreen && (
+      {fullscreen && createPortal(
         <div
           className="rp-lightbox"
           role="dialog"
@@ -102,7 +112,9 @@ export default function RoomCarousel({ room, roomKey }: { room: Room; roomKey: s
             onClick={() => setFullscreen(false)}
             aria-label={t("common.close")}
           >
-            ×
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+              <path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            </svg>
           </button>
 
           <img
@@ -134,7 +146,8 @@ export default function RoomCarousel({ room, roomKey }: { room: Room; roomKey: s
             </button>
           )}
           <div className="rp-lightbox__counter">{activeImg + 1} / {total}</div>
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   );
