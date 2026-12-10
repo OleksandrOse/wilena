@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/wilena/static/css/main.c46d0cb0.css",
-    "main.js": "/wilena/static/js/main.a8c05e10.js",
+    "main.css": "/wilena/static/css/main.00343257.css",
+    "main.js": "/wilena/static/js/main.61d31176.js",
     "static/media/NanumBrushScript-Regular.ttf": "/wilena/static/media/NanumBrushScript-Regular.8f807e660f1af7da3aa7.ttf",
     "static/media/Roboto-VariableFont_wdthwght.ttf": "/wilena/static/media/Roboto-VariableFont_wdthwght.3c9d0f6513f7cfe91016.ttf",
     "static/media/AlexBrush-Regular.ttf": "/wilena/static/media/AlexBrush-Regular.c8f6ee8046b4517ab6d7.ttf",
@@ -10,11 +10,11 @@
     "static/media/10.webp": "/wilena/static/media/10.98151a7117d543753056.webp",
     "index.html": "/wilena/index.html",
     "static/media/phone.svg": "/wilena/static/media/phone.fd056294959adc9cfbb0.svg",
-    "main.c46d0cb0.css.map": "/wilena/static/css/main.c46d0cb0.css.map",
-    "main.a8c05e10.js.map": "/wilena/static/js/main.a8c05e10.js.map"
+    "main.00343257.css.map": "/wilena/static/css/main.00343257.css.map",
+    "main.61d31176.js.map": "/wilena/static/js/main.61d31176.js.map"
   },
   "entrypoints": [
-    "static/css/main.c46d0cb0.css",
-    "static/js/main.a8c05e10.js"
+    "static/css/main.00343257.css",
+    "static/js/main.61d31176.js"
   ]
 }
