@@ -19,7 +19,7 @@ const apartments = [
     id: '1',
     title: 'Apartment 166',
     tag: 'Villach Warmbad',
-    img: `${process.env.PUBLIC_URL}/Wilena/Apartment1/image00013.jpeg`,
+    img: `${process.env.PUBLIC_URL}/Wilena/Apartment1/image00013.webp`,
     path: '/apartment-166',
     accent: '#6a9b6e',
   },
@@ -27,7 +27,7 @@ const apartments = [
     id: '2',
     title: 'Apartment 172',
     tag: 'Villach Warmbad',
-    img: `${process.env.PUBLIC_URL}/Wilena/Apartment2/21.jpeg`,
+    img: `${process.env.PUBLIC_URL}/Wilena/Apartment2/21.webp`,
     path: '/apartment-172',
     accent: '#c9a24d',
   },
@@ -193,22 +193,22 @@ export const HomePage: FC = () => {
           >
             <img
               className="home-intro__img home-intro__img--main"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/image.avif`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/image.webp`}
               alt="Villach"
             />
             <img
               className="home-intro__img home-intro__img--accent"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/2.jpg`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/2.webp`}
               alt="Villach"
             />
             <img
               className="home-intro__img home-intro__img--third"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/3.jpg`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/3.webp`}
               alt="Villach"
             />
             <img
               className="home-intro__img home-intro__img--fourth"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/5.jpg`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/5.webp`}
               alt="Villach"
             />
           </motion.div>
@@ -316,7 +316,6 @@ export const HomePage: FC = () => {
       >
         <div className="home-cta__inner">
           <h2 className="home-cta__title">
-            {/* Bereit für Ihren Traumurlaub? */}
             {t('home.ctaTitle')}
           </h2>
           <p className="home-cta__text">{t('home.ctaText')}</p>
