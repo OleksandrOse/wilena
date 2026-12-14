@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/wilena/static/css/main.4b19766f.css",
-    "main.js": "/wilena/static/js/main.ab558eae.js",
+    "main.js": "/wilena/static/js/main.895c6bf0.js",
     "static/media/NanumBrushScript-Regular.ttf": "/wilena/static/media/NanumBrushScript-Regular.8f807e660f1af7da3aa7.ttf",
     "static/media/Roboto-VariableFont_wdthwght.ttf": "/wilena/static/media/Roboto-VariableFont_wdthwght.3c9d0f6513f7cfe91016.ttf",
     "static/media/AlexBrush-Regular.ttf": "/wilena/static/media/AlexBrush-Regular.c8f6ee8046b4517ab6d7.ttf",
@@ -11,10 +11,10 @@
     "index.html": "/wilena/index.html",
     "static/media/phone.svg": "/wilena/static/media/phone.fd056294959adc9cfbb0.svg",
     "main.4b19766f.css.map": "/wilena/static/css/main.4b19766f.css.map",
-    "main.ab558eae.js.map": "/wilena/static/js/main.ab558eae.js.map"
+    "main.895c6bf0.js.map": "/wilena/static/js/main.895c6bf0.js.map"
   },
   "entrypoints": [
     "static/css/main.4b19766f.css",
-    "static/js/main.ab558eae.js"
+    "static/js/main.895c6bf0.js"
   ]
 }
