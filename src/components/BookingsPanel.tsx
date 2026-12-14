@@ -16,6 +16,8 @@ import BookingRow from "./BookingRow";
 import { BookingUpdate } from "./BookingEditForm";
 import { ConfirmValues } from "./BookingConfirmForm";
 import { DeclineValues } from "./BookingDeclineForm";
+import ManualBookingForm from "./ManualBookingForm";
+import BlockRow from "./BlockRow";
 
 const BookingsPanel: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -187,6 +189,14 @@ const BookingsPanel: React.FC = () => {
       {error && <p className="admin-panel__error">{error}</p>}
       {success && <p className="admin-panel__success">{success}</p>}
 
+      <ManualBookingForm
+        onCreated={(message) => {
+          setError(null);
+          setSuccess(message);
+          loadBookings();
+        }}
+      />
+
       <h3 className="admin-panel__subtitle">Alle Buchungen</h3>
 
       {loading ? (
@@ -195,7 +205,10 @@ const BookingsPanel: React.FC = () => {
         <p className="admin-panel__note">Es gibt noch keine Buchungen.</p>
       ) : (
         <div className="admin-list">
-          {sortedBookings.map((b) => (
+          {sortedBookings.map((b) =>
+            (b.status as string) === "blocked" ? (
+              <BlockRow key={b.id} booking={b} onDelete={() => handleDelete(b.id)} />
+            ) : (
             <BookingRow
               key={b.id}
               booking={b}
@@ -209,7 +222,8 @@ const BookingsPanel: React.FC = () => {
               onPaymentConfirmed={() => handlePaymentConfirmed(b)}
               onDelete={() => handleDelete(b.id)}
             />
-          ))}
+            )
+          )}
         </div>
       )}
     </div>

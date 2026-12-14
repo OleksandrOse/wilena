@@ -1,0 +1,112 @@
+.mbook__open {
+  margin: 4px 0 20px;
+  padding: 10px 18px;
+  border: 1px solid #1a1612;
+  border-radius: 6px;
+  background: transparent;
+  color: #1a1612;
+  font: inherit;
+  cursor: pointer;
+
+  &:hover { background: #1a1612; color: #fff; }
+}
+
+.mbook {
+  max-width: 720px;
+  margin: 4px 0 24px;
+  padding: 16px;
+  border: 1px solid #e6dfd4;
+  border-radius: 8px;
+  background: #fffdfa;
+
+  &__title { margin: 0 0 6px; }
+
+  &__hint {
+    margin: 0 0 14px;
+    color: #6b6258;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+
+    input,
+    select {
+      box-sizing: border-box;
+      width: 100%;
+      min-height: 40px;
+      padding: 8px 10px;
+      border: 1px solid #cfc7bb;
+      border-radius: 6px;
+      font: inherit;
+      background: #fff;
+    }
+  }
+
+  &__error { margin: 12px 0 0; color: #b3261e; }
+
+  &__buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+
+  &__btn {
+    min-height: 40px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 6px;
+    background: #1a1612;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+
+    &:disabled { opacity: 0.6; cursor: default; }
+    &--ghost { background: transparent; color: #1a1612; border: 1px solid #cfc7bb; }
+  }
+}
+
+.block-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border: 1px solid #e6dfd4;
+  border-left: 4px solid #8b6f47;
+  border-radius: 8px;
+  background: #faf6ef;
+
+  &__top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+  &__badge {
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #8b6f47;
+    color: #fff;
+    font-size: 12px;
+  }
+
+  &__dates { margin-top: 4px; }
+  &__note { margin-top: 2px; font-size: 13px; color: #6b6258; }
+
+  &__del {
+    flex: none;
+    padding: 6px 12px;
+    border: 1px solid #b3261e;
+    border-radius: 6px;
+    background: transparent;
+    color: #b3261e;
+    font: inherit;
+    cursor: pointer;
+
+    &:hover { background: #b3261e; color: #fff; }
+  }
+}
