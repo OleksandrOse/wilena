@@ -62,7 +62,6 @@ const BookingsPanel: React.FC = () => {
 
   const closePanel = () => setActive(null);
 
-  // Посилання з листа: /#/admin?confirm=<id> одразу відкриває панель підтвердження
   useEffect(() => {
     const id = searchParams.get("confirm");
     if (!id || bookings.length === 0) return;
@@ -79,10 +78,6 @@ const BookingsPanel: React.FC = () => {
   }, [bookings]);
 
   const sendDecline = async (b: Booking, v: DeclineValues) => {
-    const text = v.alternative.trim()
-      ? `Absage mit Alternativvorschlag an ${b.email} senden?`
-      : `Absage (keine Verfügbarkeit) an ${b.email} senden?`;
-    if (!window.confirm(text)) return;
     setBusyId(b.id);
     setError(null);
     setSuccess(null);
@@ -132,7 +127,6 @@ const BookingsPanel: React.FC = () => {
   };
 
   const handlePaymentConfirmed = async (b: Booking) => {
-    if (!window.confirm(`Zahlungseingang von €${b.grandTotal} bestätigen und E-Mail an ${b.email} senden?`)) return;
     setBusyId(b.id);
     setError(null);
     setSuccess(null);
