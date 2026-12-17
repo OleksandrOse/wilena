@@ -29,7 +29,7 @@ const renderBlock = (b: LegalBlock, i: number) => {
 const LegalPage: FC<{ doc: LegalDoc }> = ({ doc: deDoc }) => {
   const { i18n } = useTranslation();
   const isEn = i18n.resolvedLanguage?.startsWith('en');
-  // Англійська версія, якщо є; інакше (і для німецької) — оригінал без змін
+
   const doc: LegalDocEn = (isEn && legalDocsEn[deDoc.slug]) || deDoc;
 
   return (

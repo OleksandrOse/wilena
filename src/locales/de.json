@@ -81,14 +81,14 @@
     "rate": "Tarif",
     "tax": "Aufenthaltsabgabe inkl. Mobilitätsbeitrag",
     "pet": "Haustier",
-    "nrDiscount": "Non-Refundable-Tarif · –10 %",
+    "nrDiscount": "Nicht erstattbarer Tarif · –10 %",
     "discount": "Rabatt",
     "underReview": "(wird geprüft)",
     "wishes": "Besondere Wünsche",
     "total": "Gesamt",
     "firstName": "Vorname",
     "lastName": "Nachname",
-    "email": "E-mail",
+    "email": "E-Mail",
     "phone": "Telefonnummer",
     "consent": "Ich habe die <terms>Buchungs- & Stornobedingungen</terms> sowie die <rules>Hausordnung</rules> gelesen und akzeptiere diese.",
     "privacy": "Ihre persönlichen Daten werden vertraulich behandelt und ausschließlich zur Bearbeitung Ihrer Anfrage und Buchung verwendet. Weitere Informationen finden Sie in unserer <privacy>Datenschutzerklärung</privacy>.",
@@ -115,7 +115,7 @@
   "nrOffer": {
     "eyebrow": "UNSERE DIREKTBUCHUNGSTARIFE",
     "title": "Nicht erstattbarer Tarif: <hl>10 % sparen</hl>",
-    "text": "Sie kennen Ihre Reisedaten bereits? Buchen Sie zum günstigeren Non-Refundable-Tarif und sparen Sie 10 % auf den regulären Übernachtungspreis.",
+    "text": "Sie kennen Ihre Reisedaten bereits? Buchen Sie zum günstigeren nicht erstattbaren Tarif und sparen Sie 10 % auf den regulären Übernachtungspreis.",
     "benefit1": "10 % Preisvorteil",
     "benefit2": "Zahlung bei Buchung",
     "benefit3": "Keine Rückerstattung bei Stornierung, Änderung oder Nichtanreise",
@@ -175,7 +175,7 @@
     "prev": "Vorherige Bewertung",
     "next": "Nächste Bewertung",
     "more": "Mehr lesen",
-    "less": "Verstecken",
+    "less": "Weniger anzeigen",
     "starsLabel_one": "{{count}} von 5 Sternen",
     "starsLabel_other": "{{count}} von 5 Sternen"
   },
@@ -188,7 +188,7 @@
       },
       "fun": {
         "name": "Badespaß & Wellness",
-        "desc": "Wasserrutschen und Erlebnisbereiche für die ganze Familie, wohltuendes Thermalwasser und eine großzügige Saunalandschaft - hier verbinden sich Aktivurlaub und Entspannung."
+        "desc": "Wasserrutschen und Erlebnisbereiche für die ganze Familie, wohltuendes Thermalwasser und eine großzügige Saunalandschaft – hier verbinden sich Aktivurlaub und Entspannung."
       },
       "towels": {
         "name": "Handtücher inklusive",
@@ -199,14 +199,14 @@
       "title": "Radfahren",
       "region": {
         "name": "Die Region mit dem Rad entdecken",
-        "desc": "Kärnten ist ein tolles Ziel zum Radfahren. Es gibt viele flache Wege an Seen und Flüssen. Auch schöne Berge für E-Bikes sind da. Die Kärnten Seen-Schleife zeigt Ihnen viele Gewässer auf einmal. In Kärnten beginnt die Radsaison ein bisschen früher. Schon ab Ende März sieht man Mountainbiker, Rennradfahrer, E-Biker und Genussradfahrer auf zahlreichen Trails, Radwegen und Routen ihre Runden drehen. Denn drei Dinge sind beim Radfahren in Kärnten immer mit dabei: das herrliche Berg-Seepanorama, die Alpen-Adria-Küche und die Möglichkeit, sich in einem der zahlreichen Kärntner Seen zu erfrischen. Kärnten – ein Land für Radbegeisterte, die das Radangebot, die Natur, das Essen und das Wetter zu schätzen wissen. Bekannte Radwege:"
+        "desc": "Kärnten ist ein tolles Ziel zum Radfahren. Es gibt viele flache Wege an Seen und Flüssen. Auch schöne Berge für E-Bikes sind da. Die Kärnten Seen-Schleife zeigt Ihnen viele Gewässer auf einmal. In Kärnten beginnt die Radsaison ein bisschen früher. Schon ab Ende März sieht man Mountainbiker, Rennradfahrer, E-Biker und Genussradfahrer auf zahlreichen Trails, Radwegen und Routen ihre Runden drehen. Denn drei Dinge sind beim Radfahren in Kärnten immer mit dabei: das herrliche Berg- und Seepanorama, die Alpen-Adria-Küche und die Möglichkeit, sich in einem der zahlreichen Kärntner Seen zu erfrischen. Kärnten – ein Land für Radbegeisterte, die das Radangebot, die Natur, das Essen und das Wetter zu schätzen wissen. Bekannte Radwege:"
       }
     },
     "lakes": {
       "title": "Seen & Baden",
       "faaker": {
         "name": "Faaker See",
-        "desc": "Türkisblaues Wasser und beeindruckende Bergkulisse - ideal zum Baden und Entspannen."
+        "desc": "Türkisblaues Wasser und beeindruckende Bergkulisse – ideal zum Baden und Entspannen."
       },
       "ossiacher": {
         "name": "Ossiacher See",
@@ -214,7 +214,7 @@
       },
       "woerthersee": {
         "name": "Wörthersee",
-        "desc": "Einer der bekanntesten Seen Kärntens - mit Strandbädern, Schifffahrt und mediterranem Urlaubsgefühl."
+        "desc": "Einer der bekanntesten Seen Kärntens – mit Strandbädern, Schifffahrt und mediterranem Urlaubsgefühl."
       }
     },
     "ski": {
@@ -229,30 +229,30 @@
       },
       "alpenarena": {
         "name": "Alpenarena Villach",
-        "desc": "Langlauf, Skispringen und Winteraktivitäten direkt in Villach - ideal für alle, die nordischen Wintersport erleben möchten."
+        "desc": "Langlauf, Skispringen und Winteraktivitäten direkt in Villach – ideal für alle, die nordischen Wintersport erleben möchten."
       }
     },
     "parks": {
       "title": "Freizeitparks für die ganze Familie",
       "familypark": {
         "name": "Familypark Ossiacher See",
-        "desc": "Familywald Ossiacher See Abenteuer, Bewegung und Spaß in der Natur für die ganze Familie."
+        "desc": "Familywald Ossiacher See: Abenteuer, Bewegung und Spaß in der Natur für die ganze Familie."
       },
       "affenberg": {
         "name": "Abenteuer Affenberg",
-        "desc": "Freilebende Japanmakaken aus nächster Nähe erleben - ein besonderes Erlebnis für Groß und Klein."
+        "desc": "Freilebende Japanmakaken aus nächster Nähe erleben – ein besonderes Erlebnis für Groß und Klein."
       },
       "kletterwald": {
         "name": "Kletterwald Ossiacher See",
-        "desc": "Abwechslungsreiche Kletterparcours für Kinder und Erwachsene - mit herrlichem Blick auf den Ossiacher See."
+        "desc": "Abwechslungsreiche Kletterparcours für Kinder und Erwachsene – mit herrlichem Blick auf den Ossiacher See."
       },
       "adler": {
         "name": "Adlerarena Burg Landskron",
-        "desc": "Beeindruckende Greifvögel hautnah erleben - vor der historischen Kulisse der Burg Landskron."
+        "desc": "Beeindruckende Greifvögel hautnah erleben – vor der historischen Kulisse der Burg Landskron."
       },
       "rosegg": {
         "name": "Tierpark Rosegg",
-        "desc": "Ein naturnaher Tierpark mit heimischen und exotischen Tieren - ein schönes Ausflugsziel für die ganze Familie."
+        "desc": "Ein naturnaher Tierpark mit heimischen und exotischen Tieren – ein schönes Ausflugsziel für die ganze Familie."
       },
       "minimundus": {
         "name": "Minimundus Klagenfurt",
@@ -267,7 +267,7 @@
       "title": "Ausflugsziele bei Regen",
       "therme": {
         "name": "KärntenTherme",
-        "desc": "Thermalwasser, Wellness und Badespaß - perfekt für entspannte Stunden bei jedem Wetter."
+        "desc": "Thermalwasser, Wellness und Badespaß – perfekt für entspannte Stunden bei jedem Wetter."
       },
       "reptilien": {
         "name": "Reptilienzoo Happ Klagenfurt",
@@ -287,7 +287,7 @@
       },
       "granatium": {
         "name": "Granatium Radenthein",
-        "desc": "Die faszinierende Welt des Kärntner Granats entdecken - inklusive Erlebnisbereich rund um den Edelstein."
+        "desc": "Die faszinierende Welt des Kärntner Granats entdecken – inklusive Erlebnisbereich rund um den Edelstein."
       },
       "obir": {
         "name": "Tropfsteinhöhlen Obir",
@@ -295,11 +295,11 @@
       },
       "kart": {
         "name": "Indoor Kartbahn Rosental",
-        "desc": "Kartspaß und Action - unabhängig von Wetter und Jahreszeit."
+        "desc": "Kartspaß und Action – unabhängig von Wetter und Jahreszeit."
       },
       "kletterhalle": {
         "name": "Kletterhalle Villach",
-        "desc": "Klettern und Bouldern für Anfänger und Fortgeschrittene - wetterunabhängig und für die ganze Familie."
+        "desc": "Klettern und Bouldern für Anfänger und Fortgeschrittene – wetterunabhängig und für die ganze Familie."
       }
     }
   },
@@ -311,13 +311,13 @@
         "badge": "–10%"
       },
       "winter7": {
-        "title": "Winterurlaub - 7 Nächte zum Preis von 6",
+        "title": "Winterurlaub – 7 Nächte zum Preis von 6",
         "desc": "Buchen Sie 7 Nächte und bezahlen Sie nur 6. Gültig vom 1. November bis 31. März, ausgenommen Weihnachts- und Osterferien.",
         "badge": "7 Nächte zum Preis von 6",
         "note": "Ausgenommen: 24. Dezember bis 6. Januar sowie 20. März bis 29. März."
       },
       "twoApartments": {
-        "title": "Gemeinsam reisen - zwei Apartments buchen",
+        "title": "Gemeinsam reisen – zwei Apartments buchen",
         "desc": "Bei gleichzeitiger Buchung von zwei Apartments erhalten Sie 15 % Rabatt.",
         "badge": "–15%"
       },
@@ -327,12 +327,12 @@
         "badge": "–15% + 🍾"
       },
       "long10": {
-        "title": "Langzeitaufenthalt - 10 bis 14 Nächte",
+        "title": "Langzeitaufenthalt – 10 bis 14 Nächte",
         "desc": "10 bis 14 Nächte: 20 % Rabatt.",
         "badge": "–20%"
       },
       "long15": {
-        "title": "Langzeitaufenthalt - ab 15 Nächten",
+        "title": "Langzeitaufenthalt – ab 15 Nächten",
         "desc": "Ab 15 Nächten: 30 % Rabatt.",
         "badge": "–30%"
       }
@@ -345,14 +345,14 @@
         "includes": [
           "Flasche Prosecco",
           "Obstkorb",
-          "zusätzliche Handtücher",
+          "Zusätzliche Handtücher",
           "Saunapeeling"
         ]
       },
       "ski": {
         "tag": "⛷️ Ski-Paket",
         "title": "Skiurlaub im Herzen Kärntens",
-        "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher - mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten erhalten Sie zusätzlich 3 Stunden freien Eintritt in die KärntenTherme sowie eine kostenlose Zwischenreinigung.",
+        "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher – mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten erhalten Sie zusätzlich 3 Stunden freien Eintritt in die KärntenTherme sowie eine kostenlose Zwischenreinigung.",
         "badge": "ab 6 Nächten",
         "includes": [
           "3 Stunden Eintritt in die KärntenTherme inklusive",
@@ -363,7 +363,7 @@
       "birthday": {
         "tag": "🎂 Geburtstags-Paket",
         "title": "Geburtstag bei Wilena",
-        "desc": "Feiern Sie Ihren besonderen Tag bei uns - wir sorgen für kleine Extras, die Ihren Aufenthalt noch schöner machen.",
+        "desc": "Feiern Sie Ihren besonderen Tag bei uns – wir sorgen für kleine Extras, die Ihren Aufenthalt noch schöner machen.",
         "includes": [
           "Eine Flasche Prosecco oder alkoholfreier Sekt",
           "Kleine Geburtstagsüberraschung",
@@ -382,7 +382,7 @@
     "request": "Jetzt anfragen",
     "contactTitle": " unseren Angeboten",
     "emptyTitle": "Aktuell keine Sonderangebote",
-    "emptyText": "Im Moment haben wir keine aktiven Angebote. Schauen Sie bald wieder vorbei — wir arbeiten an exklusiven Deals für Ihren nächsten Urlaub in Villach.",
+    "emptyText": "Im Moment haben wir keine aktiven Angebote. Schauen Sie bald wieder vorbei – wir arbeiten an exklusiven Deals für Ihren nächsten Urlaub in Villach.",
     "emptyTip": "Für exklusive Frühbucher-Deals kontaktieren Sie uns direkt:"
   },
   "contactPage": {
@@ -409,17 +409,17 @@
     "subtitle": "Therme, Seen, Berge und vielfältige Freizeitmöglichkeiten rund um Warmbad Villach",
     "bikeAlt": "Fahrradverleih vor Ort",
     "bikeTitle": "Die Region mit dem Rad entdecken",
-    "bikeDesc": "Kärnten ist wie geschaffen für Urlaub auf zwei Rädern. Gemütliche Radwege entlang von Seen und Flüssen, sportliche Mountainbike-Strecken und abwechslungsreiche Touren für E-Bikes bieten für jeden das Richtige. Besonders schön: Unterwegs begleiten Sie immer wieder beeindruckende Berg- und Seepanoramen - und an warmen Tagen lädt einer der zahlreichen Kärntner Seen zu einer erfrischenden Pause ein.",
+    "bikeDesc": "Kärnten ist wie geschaffen für Urlaub auf zwei Rädern. Gemütliche Radwege entlang von Seen und Flüssen, sportliche Mountainbike-Strecken und abwechslungsreiche Touren für E-Bikes bieten für jeden das Richtige. Besonders schön: Unterwegs begleiten Sie immer wieder beeindruckende Berg- und Seepanoramen – und an warmen Tagen lädt einer der zahlreichen Kärntner Seen zu einer erfrischenden Pause ein.",
     "routesTitle": "Beliebte Radwege:",
     "route1Name": "Drauradweg",
-    "route1Desc": "Entspannt entlang der Drau - ideal für Genussradler und Familien.",
+    "route1Desc": "Gemütlich an der Drau entlangradeln – ideal für Familien und Genussradler.",
     "route2Name": "Alpe-Adria-Radweg",
-    "route2Desc": "Eine der schönsten Radrouten der Region - von den Alpen Richtung Italien.",
+    "route2Desc": "Eine der schönsten Radrouten der Region – von den Alpen Richtung Italien.",
     "route3Name": "Kärnten Seen-Schleife",
     "route3Desc": "Eine abwechslungsreiche Rundtour, die zahlreiche Kärntner Seen miteinander verbindet.",
     "route4Name": "Millstätter See Radweg",
     "route4Desc": "Radweg rund um den Millstätter See.",
-    "bikeOutro": "Wer es sportlicher mag, radelt entlang der Drau bis nach Villach oder weiter Richtung Alpe-Adria-Radweg — ein Klassiker für alle, die Kärnten aktiv erleben möchten.",
+    "bikeOutro": "Wer es sportlicher mag, radelt entlang der Drau bis nach Villach oder weiter Richtung Alpe-Adria-Radweg – ein Klassiker für alle, die Kärnten aktiv erleben möchten.",
     "contactTitle": " Ausflügen & Aktivitäten"
   },
   "home": {
@@ -432,14 +432,14 @@
     "aboutTag": "Über uns",
     "introTitle": "Herzlich willkommen<br />zu Hause!",
     "intro": {
-      "p1": "Willkommen in den Wilena Apartments Ihr Rückzugsort für Erholung, Komfort und besondere Urlaubsmomente.",
+      "p1": "Willkommen in den Wilena Apartments – Ihrem Rückzugsort für Erholung, Komfort und besondere Urlaubsmomente.",
       "p2": "Willkommen in Warmbad Villach. Unsere beiden Ferienwohnungen bieten modernen Komfort und eine ruhige Lage in Warmbad Villach.",
       "p3": "Unsere Apartments befinden sich im Kurort Warmbad Villach, eingebettet in die wunderschöne Berg- und Seenlandschaft Kärntens. Die besondere Lage nahe dem Dreiländereck Österreich, Italien und Slowenien macht Warmbad Villach zu einem idealen Ausgangspunkt für einen abwechslungsreichen Urlaub zu jeder Jahreszeit.",
       "p4": "Die KärntenTherme mit Thermalbad, Aquapark und großzügiger Saunalandschaft ist bequem zu Fuß erreichbar.",
       "p5": "Im Wald nahe den Apartments können Sie natürliche Thermalquellen entdecken.",
-      "p6": "Im Sommer können Sie in den Kärntner Seen baden, wandern oder Rad fahren. Im Winter locken die Skigebiete und die KärntenTherme.",
+      "p6": "Im Sommer können Sie in den Kärntner Seen baden und die Region zu Fuß oder mit dem Rad erkunden. Im Winter locken die Skigebiete und die KärntenTherme.",
       "p7": "Die Wilena Apartments sind ideal für Familien mit Kindern, Paare, Aktivurlauber und Wellness-Liebhaber. Und wer einfach Ruhe sucht, findet hier ebenso den richtigen Ort.",
-      "p8": "Dank der guten Autobahnanbindung sind unsere Apartments außerdem eine komfortable Wahl für Gäste auf dem Weg nach Italien, Slowenien, Kroatien oder weiter Richtung Süden - vielleicht für eine Nacht, vielleicht aber auch für ein paar Tage mehr.",
+      "p8": "Dank der guten Autobahnanbindung sind unsere Apartments außerdem eine komfortable Wahl für Gäste auf dem Weg nach Italien, Slowenien, Kroatien oder weiter Richtung Süden – vielleicht für eine Nacht, vielleicht aber auch für ein paar Tage mehr.",
       "p9": "In Kärnten trifft österreichische Küche auf Einflüsse aus Italien und Slowenien.",
       "p10": "Natur, Berge, Seen und Thermalwasser. Drei Länder zum Greifen nah. Und mittendrin ein Ort, an dem man sich einfach wohlfühlt.",
       "p11": "Wir freuen uns darauf, Sie in den Wilena Apartments willkommen zu heißen."
@@ -459,11 +459,11 @@
     "features": {
       "comfort": {
         "title": "Ausstattung & Komfort",
-        "desc": "Moderne Ausstattung, Balkon, voll ausgestattete Küche und Klimaanlage - für einen entspannten Aufenthalt zu jeder Jahreszeit."
+        "desc": "Moderne Ausstattung, Balkon, voll ausgestattete Küche und Klimaanlage – für einen entspannten Aufenthalt zu jeder Jahreszeit."
       },
       "lakes": {
         "title": "Seen & Berge",
-        "desc": "Kärntner Seen und beeindruckende Berglandschaften liegen ganz in der Nähe - ideal für Natur, Ausflüge und aktive Urlaubstage."
+        "desc": "Kärntner Seen und beeindruckende Berglandschaften liegen ganz in der Nähe – ideal für Natur, Ausflüge und aktive Urlaubstage."
       },
       "thermal": {
         "title": "Thermalbad & Entspannung",
@@ -475,11 +475,11 @@
       },
       "winter": {
         "title": "Winter & Berge",
-        "desc": "Skigebiete und Langlaufmöglichkeiten sind schnell erreichbar - perfekt für aktive Wintertage in Kärnten."
+        "desc": "Skigebiete und Langlaufmöglichkeiten sind schnell erreichbar – perfekt für aktive Wintertage in Kärnten."
       },
       "wellness": {
         "title": "Wellness & Gesundheit",
-        "desc": "Kurzentrum, Reha-Angebote und medizinische Einrichtungen befinden sich in unmittelbarer Umgebung - ideal, um Erholung und Gesundheit miteinander zu verbinden."
+        "desc": "Kurzentrum, Reha-Angebote und medizinische Einrichtungen befinden sich in unmittelbarer Umgebung – ideal, um Erholung und Gesundheit miteinander zu verbinden."
       },
       "shopping": {
         "title": "Genuss & Shopping",
@@ -535,7 +535,7 @@
     "flexTermsTitle": "Stornobedingungen",
     "flexTermsText": "Bei einer Stornierung mindestens 30 Tage vor Anreise fallen keine Stornogebühren an.",
     "flexTermsLink": "Buchungs- & Stornobedingungen anzeigen →",
-    "nrTermsTitle": "Nicht stornierbarer Tarif",
+    "nrTermsTitle": "Nicht erstattbarer Tarif",
     "nrTermsText": "Der Gesamtbetrag ist bei der Buchung fällig. Bei Stornierung, Änderung oder Nichtanreise erfolgt keine Rückerstattung.",
     "nrTermsLink": "Tarifbedingungen anzeigen →",
     "wishesAdd": "Besondere Wünsche hinzufügen <em>(optional)</em>",
@@ -550,8 +550,8 @@
     "about": "Über dieses Apartment",
     "fromPrice": "ab €{{price}}",
     "perNightSlash": "/ Nacht",
-    "priceError": "Aktueller Preis konnte nicht geladen werden — es wird ein Richtpreis angezeigt.",
-    "nrNoDiscount": "Der Non-Refundable-Tarif ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar.",
+    "priceError": "Aktueller Preis konnte nicht geladen werden – es wird ein Richtpreis angezeigt.",
+    "nrNoDiscount": "Der nicht erstattbare Tarif ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar.",
     "taxRow": "Aufenthaltsabgabe inkl. Mobilitätsbeitrag · {{persons}} Pers. × {{nightsText}}",
     "underReview": "wird geprüft",
     "included": "inklusive",
@@ -685,7 +685,7 @@
     }
   },
   "servicePage": {
-    "title": "Gästeservice nach Anfrage",
+    "title": "Gästeservice auf Anfrage",
     "subtitle": "Gerne organisieren wir auf Anfrage zusätzliche Leistungen für Ihren Aufenthalt. Einige Angebote sind kostenpflichtig und richten sich nach der Verfügbarkeit.",
     "contactTitle": "Service"
   },
@@ -711,7 +711,7 @@
       "description": "Frühbucherrabatt, Winterurlaub 7 Nächte zum Preis von 6, Langzeitrabatte und Urlaubspakete für Ihren Aufenthalt in Warmbad Villach."
     },
     "service": {
-      "title": "Gästeservice nach Anfrage | Wilena Apartments Villach",
+      "title": "Gästeservice auf Anfrage | Wilena Apartments Villach",
       "description": "Transfer, Ausflüge, Wäscheservice, Einkaufsservice, Fahrradverleih und mehr – zusätzliche Services für Ihren Aufenthalt in Warmbad Villach."
     },
     "freizeit": {
@@ -720,7 +720,7 @@
     },
     "umgebung": {
       "title": "Umgebung von Warmbad Villach | Wilena Apartments",
-      "description": "Einkaufen, Essen, Ausflugsziele und Logistik rund um die Wilena Apartments in Warmbad Villach."
+      "description": "Einkaufen, Essen, Ausflugsziele und Anreise rund um die Wilena Apartments in Warmbad Villach."
     },
     "contact": {
       "title": "Kontakt | Wilena Apartments Villach",
@@ -829,7 +829,7 @@
       },
       "lju": {
         "name": "Internationaler Flughafen Ljubljana",
-        "desc": "Alternative Anreise über Slowenien, 85 km, etwa eine Autostunde entfernt."
+        "desc": "Der Flughafen Ljubljana ist etwa 85 km entfernt. Die Fahrt dauert rund eine Stunde."
       },
       "hbf": {
         "name": "Hauptbahnhof Villach",
@@ -848,10 +848,10 @@
   "roomData": {
     "apartments": {
       "1": {
-        "description": "Dieses gemütliche, moderne Apartment in warmen Farbtönen bietet einen Balkon mit Blick auf den grünen Garten – ideal für entspannte Abende. Es verfügt über Klimaanlage, Zentralheizung, Internet und alles, was Sie für einen komfortablen Aufenthalt oder einen kurzen Zwischenstopp im Süden benötigen. Das Apartment besteht aus einem Wohnzimmer mit Schlafcouch und einem separaten Schlafzimmer mit Doppelbett und Einzelschlafcouch. Die Küche ist klein, aber komplett ausgestattet mit allem, was Sie für einen komfortablen Aufenthalt brauchen. Dazu gehören Kaffeemaschine, Wasserkocher, Mikrowelle, Backofen, Geschirrspüler, Toaster, Geschirr, Kaffee, Tee, Öl, Salz, Zucker, Eis im Gefrierfach und alle notwendigen Reinigungsmittel. Das Badezimmer ist mit Dusche, Waschmaschine und allem Notwendigen ausgestattet, darunter Föhn, Waschmittel, Wäscheklammern, Wäschetrockner, Lufterfrischer, Duschgel, Duschhaube, Toilettenartikel und mehrere Handtücher. Spielzeug und Brettspiele stehen für Kinder bereit, und das Apartment verfügt außerdem über einen Fernseher. Für Ihren Besuch der Thermen in Kärnten stellen wir Ihnen eine Strandtasche und Handtücher zur Verfügung. Ein Safe für Ihre persönlichen Gegenstände ist ebenfalls vorhanden."
+        "description": "Dieses gemütliche, moderne Apartment in warmen Farbtönen bietet einen Balkon mit Blick auf den grünen Garten – ideal für entspannte Abende. Es verfügt über Klimaanlage, Zentralheizung, Internet und alles, was Sie für einen komfortablen Aufenthalt oder einen kurzen Zwischenstopp auf dem Weg in den Süden benötigen. Das Apartment besteht aus einem Wohnzimmer mit Schlafcouch und einem separaten Schlafzimmer mit Doppelbett und Einzelschlafcouch. Die Küche ist klein, aber komplett ausgestattet mit allem, was Sie für einen komfortablen Aufenthalt brauchen. Dazu gehören Kaffeemaschine, Wasserkocher, Mikrowelle, Backofen, Geschirrspüler, Toaster, Geschirr, Kaffee, Tee, Öl, Salz, Zucker, Eis im Gefrierfach und alle notwendigen Reinigungsmittel. Das Bad verfügt über eine Dusche, eine Waschmaschine und einen Wäschetrockner. Zur Ausstattung gehören ein Föhn, Waschmittel, Wäscheklammern, ein Lufterfrischer, Duschgel, eine Duschhaube, weitere Pflegeprodukte und mehrere Handtücher. Spielzeug und Brettspiele stehen für Kinder bereit, und das Apartment verfügt außerdem über einen Fernseher. Für Ihren Besuch der Thermen in Kärnten stellen wir Ihnen eine Strandtasche und Handtücher zur Verfügung. Ein Safe für Ihre persönlichen Gegenstände ist ebenfalls vorhanden."
       },
       "2": {
-        "description": "Geräumiges Apartment mit Naturholzboden und Deko mit stilvollen Bergmotiven, Balkon und Klimaanlage. Das Apartment verfügt über Zentralheizung, Internet und alles, was Sie für einen komfortablen Aufenthalt oder einen kurzen Zwischenstopp auf dem Weg in den Süden benötigen. Es besteht aus einem Wohnzimmer mit einem Schlafsofa für zwei Personen und einem zusätzlichen Einzelschlafsofa sowie einem separaten Schlafzimmer mit einem Doppelbett und einem Einzelschlafsofa. Bei Bedarf kann noch ein Zustellbett bereitgestellt werden. Die Küche ist komplett ausgestattet mit Kaffeemaschine, Wasserkocher, Mikrowelle, Backofen, Geschirrspüler, Toaster, Geschirr sowie Kaffee, Tee, Öl, Salz, Zucker, Eis im Gefrierschrank und den notwendigen Reinigungsmitteln. Das Badezimmer ist mit Dusche, Waschmaschine und allen notwendigen Badartikeln ausgestattet, darunter Föhn, Waschmittel, Wäscheklammern, Lufterfrischer, Duschgel, Duschhaube, Toilettenartikel und mehrere Handtuchsets. Für längere Aufenthalte stellen wir einen Staubsauger und Reinigungsmittel zur Verfügung. Spielzeug und Brettspiele für Kinder sind vorhanden, und das Apartment verfügt über einen Fernseher und einen DVD-Player. Wir stellen Ihnen außerdem eine Strandtasche und Handtücher für Ihren Besuch der Kärntner Thermen zur Verfügung. Die Wohnung verfügt zudem über einen Safe zur Aufbewahrung Ihrer persönlichen Gegenstände."
+        "description": "Das geräumige Apartment bietet einen Naturholzboden, einen Balkon und eine Klimaanlage. Stilvolle Bergmotive schmücken die Einrichtung. Das Apartment verfügt über Zentralheizung, Internet und alles, was Sie für einen komfortablen Aufenthalt oder einen kurzen Zwischenstopp auf dem Weg in den Süden benötigen. Es besteht aus einem Wohnzimmer mit einem Schlafsofa für zwei Personen und einem zusätzlichen Einzelschlafsofa sowie einem separaten Schlafzimmer mit einem Doppelbett und einem Einzelschlafsofa. Bei Bedarf kann noch ein Zustellbett bereitgestellt werden. Die Küche ist komplett ausgestattet mit Kaffeemaschine, Wasserkocher, Mikrowelle, Backofen, Geschirrspüler, Toaster, Geschirr sowie Kaffee, Tee, Öl, Salz, Zucker, Eis im Gefrierschrank und den notwendigen Reinigungsmitteln. Das Bad verfügt über eine Dusche und eine Waschmaschine. Zur Ausstattung gehören ein Föhn, Waschmittel, Wäscheklammern, ein Lufterfrischer, Duschgel, eine Duschhaube, weitere Pflegeprodukte und mehrere Handtuchsets. Für längere Aufenthalte stellen wir einen Staubsauger und Reinigungsmittel zur Verfügung. Spielzeug und Brettspiele für Kinder sind vorhanden, und das Apartment verfügt über einen Fernseher und einen DVD-Player. Wir stellen Ihnen außerdem eine Strandtasche und Handtücher für Ihren Besuch der Kärntner Thermen zur Verfügung. Die Wohnung verfügt zudem über einen Safe zur Aufbewahrung Ihrer persönlichen Gegenstände."
       }
     },
     "tagline": "Nur fünf Gehminuten von der KärntenTherme entfernt.",

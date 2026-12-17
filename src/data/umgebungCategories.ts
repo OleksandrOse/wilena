@@ -4,7 +4,7 @@ export const categories = [
     title: "Einkaufsmöglichkeiten",
     icon: "🛒",
     services: [
-      { id: "billa", name: "Billa", desc: "Villacher Schächtestraße 33 — Supermarkt in Gehnähe.", mapQuery: "Billa Villacher Schächtestraße 33, Villach" },
+      { id: "billa", name: "BILLA", desc: "Villacher Schächtestraße 33. Supermarkt in Gehweite.", mapQuery: "Billa Villacher Schächtestraße 33, Villach" },
       { id: "atrio", name: "Einkaufszentrum ATRIO", desc: "Großes Einkaufszentrum mit zahlreichen Geschäften und Food Courts.", mapQuery: "Einkaufszentrum ATRIO, Villach" },
     ],
   },
@@ -28,7 +28,7 @@ export const categories = [
     title: "Ausflugsziele",
     icon: "🗺️",
     services: [
-      { id: "villach", name: "Villach Stadt", desc: "Historische Altstadt mit Draufuß-Promenade.", mapQuery: "Villach Altstadt" },
+      { id: "villach", name: "Villach Stadt", desc: "Historische Altstadt mit Promenade an der Drau.", mapQuery: "Villach Altstadt" },
       { id: "klagenfurt", name: "Klagenfurt Stadt", desc: "Landeshauptstadt Kärntens am Wörthersee.", mapQuery: "Klagenfurt" },
       { id: "velden", name: "Velden am Wörthersee", desc: "Bekannter Seeort mit mondänem Flair.", mapQuery: "Velden am Wörthersee" },
       { id: "poertschach", name: "Pörtschach am Wörthersee", desc: "Elegante Seepromenade und Badestrände.", mapQuery: "Pörtschach am Wörthersee" },
@@ -42,11 +42,11 @@ export const categories = [
   },
   {
     id: "transport",
-    title: "Transportmittel",
+    title: "Anreise & Verkehr",
     icon: "🚆",
     services: [
       { id: "klu", name: "Flughafen Klagenfurt", desc: "Nächstgelegener Flughafen, ca. 30 Autominuten entfernt.", mapQuery: "Flughafen Klagenfurt" },
-      { id: "lju", name: "Internationaler Flughafen Ljubljana", desc: "Alternative Anreise aus Slowenien, 85 km , ca 1 Stunde entfernt.", mapQuery: "Flughafen Ljubljana" },
+      { id: "lju", name: "Internationaler Flughafen Ljubljana", desc: "Der Flughafen Ljubljana ist etwa 85 km entfernt. Die Fahrt dauert rund eine Stunde.", mapQuery: "Flughafen Ljubljana" },
       { id: "hbf", name: "Hauptbahnhof Villach", desc: "Zentraler Bahnhof mit nationalen und internationalen Verbindungen.", mapQuery: "Hauptbahnhof Villach" },
       { id: "warmbad", name: "Bahnhof Villach Warmbad", desc: "Lokaler Bahnhof in unmittelbarer Nähe der Apartments.", mapQuery: "Bahnhof Villach Warmbad" },
       { id: "bus", name: "Bushaltestelle Villach Jesenfeldrein", desc: "Nächstgelegene Bushaltestelle für den lokalen Nahverkehr.", mapQuery: "Bushaltestelle Villach Jesenfeldrein" },

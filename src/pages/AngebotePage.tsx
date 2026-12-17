@@ -48,7 +48,6 @@ export const AngebotePage: React.FC = () => {
 
       <section className="angebote-body">
         <div className="angebote-body__container">
-          {/* Non-Refundable-Tarif: immer sichtbar, auch ohne Sonderangebote */}
           <NonRefundableOffer />
 
           {HAS_OFFERS ? (
@@ -141,7 +140,7 @@ export const AngebotePage: React.FC = () => {
               </motion.div>
             </>
           ) : (
-            /* ─── EMPTY STATE ───────────────────────────── */
+
             <motion.div
               className="angebote-empty"
               initial={{ opacity: 0, y: 30 }}

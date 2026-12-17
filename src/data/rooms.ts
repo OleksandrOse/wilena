@@ -3,7 +3,7 @@ import { Room } from "../types/Room";
 export const ROOMS: Record<string, Room> = {
   "1": {
     id: "1", name: "Apartment 166",
-    tagline: `Modern wohnen, entspannen und genießen - nur 5 Gehminuten von der KärntenTherme entfernt.`,
+    tagline: `Modern wohnen, entspannen und genießen – nur 5 Gehminuten von der KärntenTherme entfernt.`,
     images: [
       `${process.env.PUBLIC_URL}/Wilena/Apartment1/image00013.webp`,
       `${process.env.PUBLIC_URL}/Wilena/Apartment1/image00010.webp`,
@@ -81,7 +81,7 @@ Die kompakte Küche ist vollständig ausgestattet und bietet alles, was Sie für
 Das Badezimmer verfügt über eine Dusche und eine eigene Waschmaschine. Handtücher, Föhn, Duschgel, Toilettenartikel und Waschmittel sowie weitere praktische Dinge für Ihren Aufenthalt sind bereits vorhanden.
 Auch an unsere kleinen Gäste haben wir gedacht: Spielzeug und Brettspiele für Kinder stehen im Apartment zur Verfügung.
 Für einen entspannten Besuch in der KärntenTherme stellen wir Ihnen außerdem eine Badetasche und zusätzliche Handtücher zur Verfügung.
-Bei uns müssen Sie nicht an jedes kleine Detail denken - einfach ankommen, auspacken und sich wohlfühlen.`,
+Bei uns müssen Sie nicht an jedes kleine Detail denken – einfach ankommen, auspacken und sich wohlfühlen.`,
     size: 59, capacity: 5, bedrooms: 2, pricePerNight: 190,
     dayPrices: [
       { date: "2026-08-01", price: 140 }, { date: "2026-08-02", price: 140 },
@@ -93,13 +93,13 @@ Bei uns müssen Sie nicht an jedes kleine Detail denken - einfach ankommen, ausp
       { icon: "🔒", label: "Safe" },
       { icon: "🔥", label: "Zentralheizung" },
       { icon: "🍳", label: "Voll ausgestattete Küche" },
-      { icon: "📶", label: "Gratis WLAN" },
-      { icon: "🅿️", label: "kostenlose Tiefgarage" },
+      { icon: "📶", label: "Kostenloses WLAN" },
+      { icon: "🅿️", label: "Kostenlose Tiefgarage" },
       { icon: "🏗️", label: "Balkon" },
       { icon: "🛏️", label: "Gitterbett" },
       { icon: "👕", label: "Bügeleisen" },
       { icon: "💨", label: "Föhn" },
-      { icon: "♨️", label: "Therme 5 min" },
+      { icon: "♨️", label: "Therme in 5 Min." },
       // { icon: "🚴", label: "Fahrradverleih" },
       // { icon: "🌿", label: "Terrasse" },
     ],
@@ -107,7 +107,7 @@ Bei uns müssen Sie nicht an jedes kleine Detail denken - einfach ankommen, ausp
   },
   "2": {
     id: "2", name: "Apartment 172",
-    tagline: `Modern wohnen, entspannen und genießen - nur 5 Gehminuten von der KärntenTherme entfernt.`,
+    tagline: `Modern wohnen, entspannen und genießen – nur 5 Gehminuten von der KärntenTherme entfernt.`,
     images: [
       `${process.env.PUBLIC_URL}/Wilena/Apartment2/12.webp`,
       `${process.env.PUBLIC_URL}/Wilena/Apartment2/1.webp`,
@@ -143,14 +143,14 @@ Bei uns müssen Sie nicht an jedes kleine Detail denken - einfach ankommen, ausp
       `${process.env.PUBLIC_URL}/Wilena/Apartment2/31.webp`,
       `${process.env.PUBLIC_URL}/Wilena/Apartment2/32.webp`,
     ],
-    description: `Dieses großzügige und gemütlich eingerichtete Apartment verbindet natürlichen Charme mit modernem Komfort. Ein schöner Naturholzboden, stilvolle Details mit Bergmotiven und ein eigener Balkon schaffen eine warme Atmosphäre - passend zur Kärntner Bergwelt direkt vor der Tür.
-Das Apartment bietet besonders viel Platz und eignet sich ideal für Familien, größere Familien oder gemeinsam reisende Gäste. Es verfügt über ein separates Schlafzimmer mit Doppelbett und zusätzlicher Einzelschlafcouch. Im großzügigen Wohnzimmer stehen ein Schlafsofa für zwei Personen sowie eine weitere Einzelschlafcouch zur Verfügung. Bei Bedarf kann zusätzlich ein Zustellbett bereitgestellt werden.
+    description: `Dieses großzügige und gemütlich eingerichtete Apartment verbindet natürlichen Charme mit modernem Komfort. Ein schöner Naturholzboden, stilvolle Details mit Bergmotiven und ein eigener Balkon schaffen eine warme Atmosphäre – passend zur Kärntner Bergwelt direkt vor der Tür.
+Das Apartment bietet besonders viel Platz und eignet sich ideal für Familien – auch größere – sowie für gemeinsam reisende Gäste. Es verfügt über ein separates Schlafzimmer mit Doppelbett und zusätzlicher Einzelschlafcouch. Im großzügigen Wohnzimmer stehen ein Schlafsofa für zwei Personen sowie eine weitere Einzelschlafcouch zur Verfügung. Bei Bedarf kann zusätzlich ein Zustellbett bereitgestellt werden.
 Klimaanlage, Zentralheizung, WLAN und ein Safe für Ihre persönlichen Wertgegenstände sorgen zu jeder Jahreszeit für einen komfortablen Aufenthalt. TV und DVD-Player stehen ebenfalls zur Verfügung.
 Die Küche ist vollständig ausgestattet und bietet alles, was Sie für die Selbstversorgung benötigen: Kaffeemaschine, Wasserkocher, Mikrowelle, Backofen, Geschirrspüler, Toaster, Geschirr und alle wichtigen Küchenutensilien. Kaffee, Tee, Öl, Salz und Zucker stehen für Sie ebenfalls bereit.
 Das Badezimmer verfügt über eine Dusche und eine eigene Waschmaschine. Handtücher, Föhn, Duschgel, Toilettenartikel, Waschmittel sowie weitere praktische Dinge für Ihren Aufenthalt sind bereits vorhanden. Für längere Aufenthalte stehen Ihnen zusätzlich ein Staubsauger und Reinigungsmittel zur Verfügung.
 Auch an Familien mit Kindern haben wir gedacht: Spielzeug und Brettspiele sorgen für Unterhaltung bei unseren kleinen Gästen.
 Für Ihren Besuch in der KärntenTherme stellen wir Ihnen außerdem eine Badetasche und zusätzliche Handtücher zur Verfügung.
-Viel Platz zum Ankommen, Entspannen und gemeinsamen Wohlfühlen - fast wie zu Hause, nur mitten im Urlaub.`,
+Viel Platz zum Ankommen, Entspannen und gemeinsamen Wohlfühlen – fast wie zu Hause, nur mitten im Urlaub.`,
     size: 59, capacity: 5, bedrooms: 2, pricePerNight: 160,
     dayPrices: [
       { date: "2026-08-01", price: 180 }, { date: "2026-08-02", price: 180 },
@@ -161,13 +161,13 @@ Viel Platz zum Ankommen, Entspannen und gemeinsamen Wohlfühlen - fast wie zu Ha
       { icon: "🔒", label: "Safe" },
       { icon: "🔥", label: "Zentralheizung" },
       { icon: "🍳", label: "Voll ausgestattete Küche" },
-      { icon: "📶", label: "Gratis WLAN" },
-      { icon: "🅿️", label: "kostenlose Tiefgarage" },
+      { icon: "📶", label: "Kostenloses WLAN" },
+      { icon: "🅿️", label: "Kostenlose Tiefgarage" },
       { icon: "🏗️", label: "Balkon" },
       { icon: "🛏️", label: "Gitterbett" },
       { icon: "👕", label: "Bügeleisen" },
       { icon: "💨", label: "Föhn" },
-      { icon: "♨️", label: "Therme 5 min" },
+      { icon: "♨️", label: "Therme in 5 Min." },
     ],
     bookedRanges: [{ from: "2026-07-15", to: "2026-07-22" }, { from: "2026-08-05", to: "2026-08-12" }],
   },

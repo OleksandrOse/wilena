@@ -5,27 +5,27 @@ type ServiceItem = Service & { id: string };
 export const categories: { id: string; title: string; icon: string; services: ServiceItem[] }[] = [
   {
     id: "therme",
-    title: "Kärntner Therme",
+    title: "KärntenTherme",
     icon: "♨️",
     services: [
       {
         id: "walk",
         name: "Bequem zu Fuß erreichbar",
-        desc: "Nur wenige Gehminuten entfernt. Die KärntenTherme ist von den Wilena Apartments bequem zu Fuß erreichbar - in nur etwa 5 Minuten sind Sie dort.",
+        desc: "Nur wenige Gehminuten entfernt. Die KärntenTherme ist von den Wilena Apartments bequem zu Fuß erreichbar – in nur etwa 5 Minuten sind Sie dort.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/5.webp`,
         link: "https://www.kaerntentherme.com",
       },
       {
         id: "fun",
         name: "Badespaß & Wellness",
-        desc: "Wasserrutschen und Erlebnisbereiche für die ganze Familie, wohltuendes Thermalwasser und eine großzügige Saunalandschaft - hier verbinden sich Aktivurlaub und Entspannung.",
+        desc: "Wasserrutschen und Erlebnisbereiche für die ganze Familie, wohltuendes Thermalwasser und eine großzügige Saunalandschaft – hier verbinden sich Aktivurlaub und Entspannung.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/3.webp`,
         link: "https://www.kaerntentherme.com",
       },
       {
         id: "towels",
         name: "Handtücher inklusive",
-        desc: "Badetasche & Handtücher inklusive für Ihren Besuch in der KärntenTherme stellen wir Ihnen eine Badetasche und zusätzliche Handtücher kostenfrei zur Verfügung.",
+        desc: "Für Ihren Besuch in der KärntenTherme stellen wir Ihnen kostenlos eine Badetasche und zusätzliche Handtücher zur Verfügung.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/2.webp`,
         link: "https://www.kaerntentherme.com",
       },
@@ -39,7 +39,7 @@ export const categories: { id: string; title: string; icon: string; services: Se
       {
         id: "region",
         name: "Die Region mit dem Rad entdecken",
-        desc: "Kärnten ist ein tolles Ziel zum Radfahren. Es gibt viele flache Wege an Seen und Flüssen. Auch schöne Berge für E-Bikes sind da. Die Kärnten Seen-Schleife zeigt Ihnen viele Gewässer auf einmal. In Kärnten beginnt die Radsaison ein bisschen früher. Schon ab Ende März sieht man Mountainbiker, Rennradfahrer, E-Biker und Genussradfahrer auf zahlreichen Trails, Radwegen und Routen ihre Runden drehen. Denn drei Dinge sind beim Radfahren in Kärnten immer mit dabei: das herrliche Berg-Seepanorama, die Alpen-Adria-Küche und die Möglichkeit, sich in einem der zahlreichen Kärntner Seen zu erfrischen. Kärnten – ein Land für Radbegeisterte, die das Radangebot, die Natur, das Essen und das Wetter zu schätzen wissen. Bekannte Radwege:",
+        desc: "Kärnten ist ein tolles Ziel zum Radfahren. Es gibt viele flache Wege an Seen und Flüssen. Auch schöne Berge für E-Bikes sind da. Die Kärnten Seen-Schleife zeigt Ihnen viele Gewässer auf einmal. In Kärnten beginnt die Radsaison ein bisschen früher. Schon ab Ende März sieht man Mountainbiker, Rennradfahrer, E-Biker und Genussradfahrer auf zahlreichen Trails, Radwegen und Routen ihre Runden drehen. Denn drei Dinge sind beim Radfahren in Kärnten immer mit dabei: das herrliche Berg- und Seepanorama, die Alpen-Adria-Küche und die Möglichkeit, sich in einem der zahlreichen Kärntner Seen zu erfrischen. Kärnten – ein Land für Radbegeisterte, die das Radangebot, die Natur, das Essen und das Wetter zu schätzen wissen. Bekannte Radwege:",
         image: `${process.env.PUBLIC_URL}/Wilena/Rezidenz/1.webp`,
         link: "https://www.kaerntentherme.com",
       },
@@ -52,8 +52,8 @@ export const categories: { id: string; title: string; icon: string; services: Se
     services: [
       {
         id: "faaker",
-        name: "Faakersee",
-        desc: "Türkisblaues Wasser und beeindruckende Bergkulisse - ideal zum Baden und Entspannen.",
+        name: "Faaker See",
+        desc: "Türkisblaues Wasser und beeindruckende Bergkulisse – ideal zum Baden und Entspannen.",
         image: `${process.env.PUBLIC_URL}/Wilena/Rezidenz/Faakersee.webp`,
         link: "https://www.visitvillach.at/de/faaker-see.html",
       },
@@ -67,7 +67,7 @@ export const categories: { id: string; title: string; icon: string; services: Se
       {
         id: "woerthersee",
         name: "Wörthersee",
-        desc: "Einer der bekanntesten Seen Kärntens - mit Strandbädern, Schifffahrt und mediterranem Urlaubsgefühl.",
+        desc: "Einer der bekanntesten Seen Kärntens – mit Strandbädern, Schifffahrt und mediterranem Urlaubsgefühl.",
         image: `${process.env.PUBLIC_URL}/Wilena/Rezidenz/Wörtersee.webp`,
         link: "https://www.woerthersee.com",
       },
@@ -95,7 +95,7 @@ export const categories: { id: string; title: string; icon: string; services: Se
       {
         id: "alpenarena",
         name: "Alpenarena Villach",
-        desc: "Langlauf, Skispringen und Winteraktivitäten direkt in Villach - ideal für alle, die nordischen Wintersport erleben möchten.",
+        desc: "Langlauf, Skispringen und Winteraktivitäten direkt in Villach – ideal für alle, die nordischen Wintersport erleben möchten.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/28.webp`,
         link: "https://villacheralpenarena.at",
       },
@@ -109,35 +109,35 @@ export const categories: { id: string; title: string; icon: string; services: Se
       {
         id: "familypark",
         name: "Familypark Ossiacher See",
-        desc: "Familywald Ossiacher See Abenteuer, Bewegung und Spaß in der Natur für die ganze Familie.",
+        desc: "Familywald Ossiacher See: Abenteuer, Bewegung und Spaß in der Natur für die ganze Familie.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/9.webp`,
         link: "https://www.familypark.at",
       },
       {
         id: "affenberg",
         name: "Abenteuer Affenberg",
-        desc: "Freilebende Japanmakaken aus nächster Nähe erleben - ein besonderes Erlebnis für Groß und Klein.",
+        desc: "Freilebende Japanmakaken aus nächster Nähe erleben – ein besonderes Erlebnis für Groß und Klein.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/10.webp`,
         link: "https://www.affenberg.com",
       },
       {
         id: "kletterwald",
         name: "Kletterwald Ossiacher See",
-        desc: "Abwechslungsreiche Kletterparcours für Kinder und Erwachsene - mit herrlichem Blick auf den Ossiacher See.",
+        desc: "Abwechslungsreiche Kletterparcours für Kinder und Erwachsene – mit herrlichem Blick auf den Ossiacher See.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/11.webp`,
         link: "https://www.kletterwald.at",
       },
       {
         id: "adler",
         name: "Adlerarena Burg Landskron",
-        desc: "Beeindruckende Greifvögel hautnah erleben - vor der historischen Kulisse der Burg Landskron.",
+        desc: "Beeindruckende Greifvögel hautnah erleben – vor der historischen Kulisse der Burg Landskron.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/12.webp`,
         link: "https://www.adlerarena.com",
       },
       {
         id: "rosegg",
         name: "Tierpark Rosegg",
-        desc: "Ein naturnaher Tierpark mit heimischen und exotischen Tieren - ein schönes Ausflugsziel für die ganze Familie.",
+        desc: "Ein naturnaher Tierpark mit heimischen und exotischen Tieren – ein schönes Ausflugsziel für die ganze Familie.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/14.webp`,
         link: "https://www.tierpark-rosegg.at",
       },
@@ -164,8 +164,8 @@ export const categories: { id: string; title: string; icon: string; services: Se
     services: [
       {
         id: "therme",
-        name: "Kärnten Therme",
-        desc: "Thermalwasser, Wellness und Badespaß - perfekt für entspannte Stunden bei jedem Wetter.",
+        name: "KärntenTherme",
+        desc: "Thermalwasser, Wellness und Badespaß – perfekt für entspannte Stunden bei jedem Wetter.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/5.webp`,
         link: "https://www.kaerntentherme.com",
       },
@@ -200,7 +200,7 @@ export const categories: { id: string; title: string; icon: string; services: Se
       {
         id: "granatium",
         name: "Granatium Radenthein",
-        desc: "Die faszinierende Welt des Kärntner Granats entdecken - inklusive Erlebnisbereich rund um den Edelstein.",
+        desc: "Die faszinierende Welt des Kärntner Granats entdecken – inklusive Erlebnisbereich rund um den Edelstein.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/21.webp`,
         link: "https://www.granatium.at",
       },
@@ -214,14 +214,14 @@ export const categories: { id: string; title: string; icon: string; services: Se
       {
         id: "kart",
         name: "Indoor Kartbahn Rosental",
-        desc: "Kartspaß und Action - unabhängig von Wetter und Jahreszeit.",
+        desc: "Kartspaß und Action – unabhängig von Wetter und Jahreszeit.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/23.webp`,
         link: "https://www.kartbahn-rosental.at",
       },
       {
         id: "kletterhalle",
         name: "Kletterhalle Villach",
-        desc: "Klettern und Bouldern für Anfänger und Fortgeschrittene - wetterunabhängig und für die ganze Familie.",
+        desc: "Klettern und Bouldern für Anfänger und Fortgeschrittene – wetterunabhängig und für die ganze Familie.",
         image: `${process.env.PUBLIC_URL}/Wilena/Freizeit/Kärnten/24.webp`,
         link: "https://kletterhallevillach.at/",
       },

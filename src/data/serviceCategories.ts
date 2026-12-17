@@ -17,7 +17,7 @@ export const categories: ServiceCategory[] = [
     icon: "🚐",
     services: [
       { id: "airport", name: "Flughafentransfers", desc: "Transfer vom und zum Flughafen Klagenfurt oder Ljubljana auf Anfrage." },
-      { id: "station", name: "Bahnhoftransfers", desc: "Abholung vom Villach Hauptbahnhof oder Bahnhof Villach Warmbad auf Anfrage." },
+      { id: "station", name: "Bahnhofstransfers", desc: "Auf Anfrage holen wir Sie am Hauptbahnhof Villach oder am Bahnhof Villach Warmbad ab." },
       { id: "pickup", name: "Individuelle Abholung", desc: "Persönliche Abholung nach Vereinbarung und zu Ihrer gewünschten Uhrzeit." },
     ],
   },
@@ -33,7 +33,7 @@ export const categories: ServiceCategory[] = [
   },
   {
     id: "laundry",
-    title: "Wäsche & Bügelservice",
+    title: "Wäsche- und Bügelservice",
     icon: "🧺",
     services: [
       { id: "laundry", name: "Wäscheservice", desc: "Waschen und Bügeln Ihrer Wäsche auf Wunsch und gegen Aufpreis." },
@@ -68,7 +68,7 @@ export const categories: ServiceCategory[] = [
   },
   {
     id: "car",
-    title: "Automieten",
+    title: "Mietwagen",
     icon: "🚗",
     services: [
       { id: "rental", name: "Mietwagenservice", desc: "Gerne unterstützen wir Sie bei der Suche und Reservierung eines passenden Mietwagens." },
@@ -87,7 +87,7 @@ export const categories: ServiceCategory[] = [
     title: "Termine & persönliche Organisation",
     icon: "📅",
     services: [
-      { id: "doctor", name: "Arzt & Rehabilitation", desc: "Auf Wunsch unterstützen wir Sie bei der Organisation von Arztterminen sowie medizinischen und rehabilitativen Anwendungen in der Umgebung." },
+      { id: "doctor", name: "Arzttermine & Rehabilitation", desc: "Auf Wunsch unterstützen wir Sie bei der Organisation von Arztterminen sowie medizinischen und rehabilitativen Anwendungen in der Umgebung." },
       { id: "beauty", name: "Beauty & Wellness", desc: "Gerne unterstützen wir Sie bei der Auswahl und Terminvereinbarung für Beauty-, Wellness- und Kosmetikanwendungen." },
       { id: "garage", name: "Autowerkstatt", desc: "Bei Bedarf helfen wir Ihnen bei der Suche nach einer geeigneten Werkstatt in der Umgebung." },
     ],

@@ -40,8 +40,8 @@ export const stornoDocEn: LegalDocEn = {
           'You can cancel free of charge 30 days or more before arrival.',
           'If you cancel 14–29 days before arrival, you will be charged 50% of the total price.',
           'If you cancel 7–13 days before arrival, you will be charged 70% of the total price.',
-          'If you cancel six days or fewer before arrival, or if you fail to arrive, you will be charged 100% of the total price.',
-          'In case of early departure, there is no refund for nights not used.',
+          'If you cancel 6 days or fewer before arrival, or if you fail to arrive, you will be charged 100% of the total price.',
+          'If you leave early, unused nights will not be refunded.',
         ] },
       ],
     },
@@ -62,9 +62,9 @@ export const stornoDocEn: LegalDocEn = {
     {
       heading: 'Non-refundable rate: save 10%',
       blocks: [
-        { type: 'p', text: 'Plan safely & save. Book at the lower non-refundable rate and save 10% on the regular nightly price.' },
+        { type: 'p', text: 'Plan ahead and save. Book at the lower non-refundable rate and save 10% on the regular nightly price.' },
         { type: 'list', items: [
-          '10 % price advantage',
+          '10% price advantage',
           'Payment at booking',
           'Non-cancellable and non-refundable',
         ] },
@@ -136,15 +136,15 @@ export const datenschutzDocEn: LegalDocEn = {
       ],
     },
     { heading: 'Protection of your personal data', blocks: [{ type: 'p', text: 'The protection of your personal data is important to us. Personal data that you send us in the course of an enquiry, contact or booking is treated confidentially and in accordance with the applicable data protection regulations.' }] },
-    { heading: 'Contacting us', blocks: [{ type: 'p', text: 'If you contact us via the contact form, e-mail or telephone, we process the data you provide solely to handle your enquiry and for further communication with you.' }] },
+    { heading: 'Contacting us', blocks: [{ type: 'p', text: 'If you contact us via the contact form, email or phone, we process the data you provide solely to handle your enquiry and for further communication with you.' }] },
     { heading: 'Booking data', blocks: [
       { type: 'p', text: 'When you enquire about or make a booking, we process the personal data needed to handle it, including your name, contact details and information about your stay.' },
       { type: 'p', text: 'Your personal data is used solely to process your enquiry, handle your booking and carry out your stay, and to comply with legal obligations.' },
     ] },
     { heading: 'Disclosure of data', blocks: [{ type: 'p', text: 'Personal data is only passed on to third parties where this is necessary to process the booking or to comply with legal obligations, or where you have given your consent.' }] },
-    { heading: 'Storage period', blocks: [{ type: 'p', text: 'Personal data is only stored for as long as is necessary for the respective purposes or statutory retention obligations apply.' }] },
+    { heading: 'Storage period', blocks: [{ type: 'p', text: 'Personal data is only stored for as long as necessary for the relevant purpose or as required by statutory retention obligations.' }] },
     { heading: 'Your rights', blocks: [
-      { type: 'p', text: 'Within the framework of the statutory provisions, you have in particular the right of access, rectification, erasure, restriction of processing and data portability and, where applicable, a right to object.' },
+      { type: 'p', text: 'Subject to the statutory provisions, you have the right of access, rectification, erasure, restriction of processing and data portability and, where applicable, the right to object.' },
       { type: 'p', text: 'If you have any questions about data protection, you can contact us at any time: wilena@speed.at' },
     ] },
     {

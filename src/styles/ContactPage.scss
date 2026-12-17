@@ -45,11 +45,11 @@
   }
 
   &__title {
-    font-family: 'Brush', cursive;
-    font-size: clamp(48px, 8vw, 96px);
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: clamp(36px, 6vw, 68px);
+    font-weight: 700;
     color: #f5f0e8;
     margin-bottom: 14px;
-    line-height: 1;
   }
 
   &__subtitle {

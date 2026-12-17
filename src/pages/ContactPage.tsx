@@ -16,10 +16,7 @@ export const ContactPage: React.FC = () => {
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
-  const [website, setWebsite] = useState(""); // Honeypot gegen Spam-Bots
-
-  // "Nachricht gesendet" erscheint erst, wenn der Server den Versand bestätigt hat.
-  // Bei einem Fehler bleiben alle Eingaben erhalten.
+  const [website, setWebsite] = useState("");
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (sending) return;
