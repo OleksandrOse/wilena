@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useTranslation, Trans } from "react-i18next";
-import { WISHES_MAX } from "../data/roomPageConstans";
+import { WISHES_MAX } from "../data/roomPageConstants";
 
 // Besondere Wünsche (optional)
 export default function WishesField({ value, onChange }: { value: string; onChange: (v: string) => void }) {

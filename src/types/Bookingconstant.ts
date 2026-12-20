@@ -1,4 +1,5 @@
 export const PET_FEE = 20;
+export const COT_FEE = 10;
 
 export type Salutation = "" | "frau" | "herr";
 

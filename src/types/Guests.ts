@@ -3,4 +3,5 @@ export interface Guests {
   children: number;
   childrenAges: number[];
   hasDog: boolean;
+  hasCot?: boolean;
 }

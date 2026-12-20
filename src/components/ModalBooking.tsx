@@ -8,8 +8,9 @@ import { buildNightlyPrices, fetchRoomPricing, fmtDate, groupPriceSegments, Pric
 import { ServerRoom } from "../services/serverRoomService";
 import { createBooking, NewBooking } from "../services/bookingService";
 
-const PET_FEE = 20; // € одноразово за бронювання, якщо є домашня тварина
-const NR_DISCOUNT_RATE = 0.1; // Non-Refundable: −10 % від ціни за ночі
+const PET_FEE = 20;
+const COT_FEE = 10;
+const NR_DISCOUNT_RATE = 0.1;
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 const eur = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
@@ -30,6 +31,7 @@ export type BookingSummary = {
   roomTotal: number;
   kurtaxTotal: number;
   petFee?: number;
+  cotFee?: number;
   rateType?: "flexible" | "nonrefundable";
   rateDiscount?: number;
   wishes?: string;
@@ -140,7 +142,6 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
     [priceSegments]
   );
 
-  // −10 % рахуємо від актуальної ціни за ночі (liveRoomTotal), а не від RoomPage
   const liveRateDiscount = useMemo(
     () => (summary?.rateType === "nonrefundable" ? round2(liveRoomTotal * NR_DISCOUNT_RATE) : 0),
     [summary?.rateType, liveRoomTotal]
@@ -149,11 +150,11 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
   const liveGrandTotal = useMemo(() => {
     if (!summary) return 0;
     const discount = summary.discountAmount ?? 0;
-    // Доплата за домашню тварину (summary.petFee, якщо прийшла з RoomPage) —
-    // а якщо його нема, рахуємо напряму з guests.hasDog, щоб +€20 завжди
-    // потрапляло в підсумок, незалежно від того, звідки відкрита модалка.
+
     const petFee = summary.petFee ?? (summary.guests.hasDog ? PET_FEE : 0);
-    return round2(liveRoomTotal + summary.kurtaxTotal + petFee - discount - liveRateDiscount);
+    const cotFee = summary.cotFee ?? (summary.guests.hasCot ? COT_FEE : 0);
+
+    return round2(liveRoomTotal + summary.kurtaxTotal + petFee + cotFee - discount - liveRateDiscount);
   }, [summary, liveRoomTotal, liveRateDiscount]);
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -185,9 +186,7 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
       adults: summary.guests.adults,
       children: summary.guests.children,
       childrenAges: summary.guests.childrenAges,
-      // Booking/NewBooking зберігають це поле як `hasDog`, а не `pets` —
-      // раніше тут був невірний ключ `pets`, через що значення губилось і
-      // доплата за тварину не долітала до бекенду.
+
       hasDog: summary.guests.hasDog,
       dateFrom: summary.dateFrom,
       dateTo: summary.dateTo,
@@ -204,9 +203,8 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
     };
 
     try {
-      // Sprache der Seite → Gästemails (Bestätigung, Zahlung, Absage) kommen in DE oder EN
       const lang = i18n.resolvedLanguage?.startsWith("en") ? "en" : "de";
-      await createBooking({ ...payload, lang } as NewBooking);
+      await createBooking({ ...payload, lang, hasCot: !!summary.guests.hasCot } as NewBooking);
       resetForm();
       setIsOpen(false);
       onSuccess?.();
@@ -280,6 +278,12 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
                 <div className="modal__summary-row">
                   <span>🐕 {t("modalBooking.pet")}</span>
                   <span>€{summary.petFee ?? PET_FEE}</span>
+                </div>
+              )}
+              {summary.guests.hasCot && (
+                <div className="modal__summary-row">
+                  <span>🛏️ {t("roomPage.cot", { defaultValue: "Gitterbett" })}</span>
+                  <span>€{summary.cotFee ?? COT_FEE}</span>
                 </div>
               )}
               {liveRateDiscount > 0 && (

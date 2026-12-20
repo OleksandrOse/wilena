@@ -3,13 +3,11 @@ export const GOOD_TO_KNOW_KEYS = ["know1", "know2", "know3", "know4", "know5"] a
 export type AvailabilityStatus = "idle" | "available" | "unavailable" | "invalid";
 export type RateType = "flexible" | "nonrefundable";
 
-// Aufenthaltsabgabe inkl. Mobilitätsbeitrag (Kärnten, ab 01.11.2026): 4,50 € pro abgabepflichtigem Gast und Nacht
 export const KURTAX_RATE_PER_NIGHT = 4.5;
-// Befreiung bis Ende des Jahres, in dem der Gast 16 wird. Im Widget ist nur das Alter bekannt:
-// Alter ≥ 17 zahlt sicher; Alter 16 ist vom Geburtsdatum abhängig (hier: befreit, final bei Bestätigung prüfen).
-export const KURTAX_MIN_AGE = 17;
+export const KURTAX_MIN_AGE = 16;
 export const PET_FEE = 20;
-export const NR_DISCOUNT_RATE = 0.1; // Non-Refundable: 10 % auf den Übernachtungspreis
+export const COT_FEE = 10;
+export const NR_DISCOUNT_RATE = 0.1;
 export const WISHES_MAX = 1000;
 
 export const round2 = (n: number) => Math.round(n * 100) / 100;

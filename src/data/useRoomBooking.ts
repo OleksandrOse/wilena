@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { ROOMS } from "./rooms";
+import { ROOMS } from "../data/rooms";
 import { Guests } from "../types/Guests";
 import { BookingSummary } from "../components/ModalBooking";
-import { discounts, packages } from "./discounts";
+import { discounts, packages } from "../data/discounts";
 import { checkDiscountEligibility, checkPackageEligibility, computeDiscountAmount } from "../utils/discountUtils";
 import { Discount } from "../types/Discount";
 import { Package } from "../types/Package";
@@ -15,6 +15,7 @@ import {
   KURTAX_RATE_PER_NIGHT,
   KURTAX_MIN_AGE,
   PET_FEE,
+  COT_FEE,
   NR_DISCOUNT_RATE,
   round2,
 } from "./roomPageConstants";
@@ -104,12 +105,12 @@ export function useRoomBooking(id: string, room: Room) {
   }, [selectedPackage, nights]);
 
   const petFee = guests.hasDog ? PET_FEE : 0;
+  const cotFee = guests.hasCot ? COT_FEE : 0;
 
   const isNonRefundable = rateType === "nonrefundable";
-
   const rateDiscount = isNonRefundable ? round2(totalPrice * NR_DISCOUNT_RATE) : 0;
 
-  const grandTotal = round2(totalPrice + kurtaxTotal + petFee - discountAmount - rateDiscount);
+  const grandTotal = round2(totalPrice + kurtaxTotal + petFee + cotFee - discountAmount - rateDiscount);
 
   const handleRateChange = (r: RateType) => {
     setRateType(r);
@@ -148,6 +149,25 @@ export function useRoomBooking(id: string, room: Room) {
     setBookingOpen(true);
   };
 
+  // Nach erfolgreicher Buchung: Eingaben auf der Seite zurücksetzen und Dankeschön-Fenster öffnen
+  const resetBooking = () => {
+    setFrom("");
+    setTo("");
+    setSelectingFrom(true);
+    setCalOpen(false);
+    setStatus("idle");
+    setGuests({ adults: 2, children: 0, childrenAges: [], hasDog: false, hasCot: false });
+    setSelectedDiscount(null);
+    setSelectedPackage(null);
+    setRateType("flexible");
+    setWishes("");
+  };
+
+  const handleBookingSuccess = () => {
+    resetBooking();
+    setThankYouOpen(true);
+  };
+
   const bookingSummary: BookingSummary | null = useMemo(() => {
     if (status !== "available" || !from || !to || nights <= 0) return null;
     return {
@@ -161,6 +181,7 @@ export function useRoomBooking(id: string, room: Room) {
       roomTotal: totalPrice,
       kurtaxTotal,
       petFee,
+      cotFee,
       rateType,
       rateDiscount: rateDiscount > 0 ? rateDiscount : undefined,
       discountTitle: selectedDiscount?.title,
@@ -169,9 +190,8 @@ export function useRoomBooking(id: string, room: Room) {
       wishes: wishes.trim() || undefined,
       grandTotal,
     };
-  }, [status, from, to, nights, id, room.name, guests, effectiveRoom.pricePerNight, totalPrice, kurtaxTotal, petFee, rateType, rateDiscount, wishes, selectedDiscount, discountAmount, discountEligibility, grandTotal]);
+  }, [status, from, to, nights, id, room.name, guests, effectiveRoom.pricePerNight, totalPrice, kurtaxTotal, petFee, cotFee, rateType, rateDiscount, wishes, selectedDiscount, discountAmount, discountEligibility, grandTotal]);
 
-  // Vorbelegung aus URL-Parametern (Schnellbuchung / Angebote)
   useEffect(() => {
     const qFrom = searchParams.get("from");
     const qTo = searchParams.get("to");
@@ -220,10 +240,11 @@ export function useRoomBooking(id: string, room: Room) {
     rateType, isNonRefundable, handleRateChange,
     selectedDiscount, setSelectedDiscount, selectedPackage, setSelectedPackage,
     calOpen, selectingFrom, openCal, closeCal, handleCalSelect,
-    nights, totalPrice, kurtaxPayers, kurtaxTotal, petFee, rateDiscount,
+    nights, totalPrice, kurtaxPayers, kurtaxTotal, petFee, cotFee, rateDiscount,
     discountEligibility, discountAmount, packageEligibility, grandTotal,
     status, handleBookClick, bookingSummary,
     bookingOpen, setBookingOpen, thankYouOpen, setThankYouOpen,
+    handleBookingSuccess, resetBooking,
   };
 }
 

@@ -198,17 +198,17 @@ export const HomePage: FC = () => {
             />
             <img
               className="home-intro__img home-intro__img--accent"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/2.webp`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/10.webp`}
               alt="Villach"
             />
             <img
               className="home-intro__img home-intro__img--third"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/3.webp`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/8.webp`}
               alt="Villach"
             />
             <img
               className="home-intro__img home-intro__img--fourth"
-              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/5.webp`}
+              src={`${process.env.PUBLIC_URL}/Wilena/Rezidenz/7.webp`}
               alt="Villach"
             />
           </motion.div>

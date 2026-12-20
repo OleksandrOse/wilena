@@ -26,6 +26,12 @@ export default function PriceSummary({ b }: { b: RoomBooking }) {
           <span>€{b.petFee}</span>
         </div>
       )}
+      {b.guests.hasCot && (
+        <div className="rp-card__summary-row">
+          <span>🛏️ {t("roomPage.cot", { defaultValue: "Gitterbett" })}</span>
+          <span>€{b.cotFee}</span>
+        </div>
+      )}
       {b.isNonRefundable && b.rateDiscount > 0 && (
         <div className="rp-card__summary-row">
           <span>{t("modalBooking.nrDiscount")}</span>

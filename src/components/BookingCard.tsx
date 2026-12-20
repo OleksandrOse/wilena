@@ -19,18 +19,6 @@ export default function BookingCard({ b }: { b: RoomBooking }) {
         initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
       >
-        <div className="rp-card__price">
-          <span className="rp-card__price-num">
-            {b.priceLoading ? "…" : t("roomPage.fromPrice", { price: b.effectiveRoom.pricePerNight })}
-          </span>
-          <span className="rp-card__price-label">{t("roomPage.perNightSlash")}</span>
-        </div>
-        {b.priceError && (
-          <p className="rp-card__price-note">
-            {t("roomPage.priceError")}
-          </p>
-        )}
-
         <div className="rp-card__dates">
           <div className="rp-card__date-field" onClick={() => b.openCal(true)}>
             <span className="rp-card__date-label">{t("quickBooking.arrival")}</span>

@@ -1,6 +1,6 @@
 import { Booking } from "../services/bookingService";
 import { fmtDate } from "../utils/pricing";
-import { PET_FEE, RATE_LABELS, STATUS_LABELS } from "../types/Bookingconstant";
+import { PET_FEE, COT_FEE, RATE_LABELS, STATUS_LABELS } from "../types/Bookingconstant";
 
 type Props = { booking: Booking };
 
@@ -27,6 +27,7 @@ const BookingInfo: React.FC<Props> = ({ booking: b }) => {
         {fmtDate(b.dateFrom)} – {fmtDate(b.dateTo)} ({b.nights} Nacht{b.nights !== 1 ? "e" : ""}) ·{" "}
         {b.adults} Erw.{b.children > 0 ? `, ${b.children} Kind${b.children !== 1 ? "er" : ""}` : ""}
         {b.hasDog ? ` · 🐕 Hund (+€${PET_FEE})` : ""}
+        {b.hasCot ? ` · 🛏️ Gitterbett (+€${COT_FEE})` : ""}
       </p>
       <p className="admin-list__review-text">
         Aufenthaltsabgabe: €{b.kurtaxTotal}

@@ -5,7 +5,7 @@ import { FloorPlan166 } from "./FloorPlan166";
 import { FloorPlan172 } from "./FloorPlan172";
 import { fadeUp, stagger } from "../utils/animations";
 import type { ROOMS } from "../data/rooms";
-import { GOOD_TO_KNOW_KEYS } from "../data/roomPageConstans";
+import { GOOD_TO_KNOW_KEYS } from "../data/roomPageConstants";
 
 type Room = (typeof ROOMS)[string];
 

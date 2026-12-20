@@ -13,6 +13,7 @@ export interface Booking {
   children: number;
   childrenAges: number[] | null;
   hasDog: boolean;
+  hasCot?: boolean;
   pricePerNight: number;
   roomTotal: number;
   kurtaxTotal: number;
@@ -20,10 +21,10 @@ export interface Booking {
   discountAmount: number | null;
   packageTitle: string | null;
   rateType: RateType | null;
-  rateDiscount: number | string | null; // DECIMAL з Postgres може прийти рядком
+  rateDiscount: number | string | null;
   wishes: string | null;
   status: BookingStatus | null;
-  paymentDeadline: string | null; // YYYY-MM-DD
+  paymentDeadline: string | null;
   salutation: Salutation | null;
   grandTotal: number;
   firstName: string;

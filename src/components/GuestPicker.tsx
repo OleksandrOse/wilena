@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
-import { Guests } from "../../types/Guests";
+import { Guests } from "../types/Guests";
 
 export default function GuestPicker({ guests, onChange }: { guests: Guests; onChange: (g: Guests) => void }) {
   const { t } = useTranslation();
@@ -49,6 +49,7 @@ export default function GuestPicker({ guests, onChange }: { guests: Guests; onCh
           <div className="rp-guests__trigger-val">
             👥 {t("roomPage.guestCount", { count: total })} · {t("roomPage.adultsShort", { count: guests.adults })}{guests.children > 0 ? `, ${t("roomPage.childCount", { count: guests.children })}` : t("roomPage.abbrevDot")}
             {guests.hasDog ? ` · 🐕 ${t("roomPage.dogShort")}` : ""}
+            {guests.hasCot ? ` · 🛏️ ${t("roomPage.cotShort", { defaultValue: "Gitterbett" })}` : ""}
           </div>
         </div>
         <span>{open ? "▲" : "▼"}</span>
@@ -91,6 +92,20 @@ export default function GuestPicker({ guests, onChange }: { guests: Guests; onCh
                 className={`rp-guests__toggle ${guests.hasDog ? "is-on" : ""}`}
                 onClick={() => onChange({ ...guests, hasDog: !guests.hasDog })}
                 aria-pressed={guests.hasDog}
+              >
+                <span className="rp-guests__toggle-thumb" />
+              </button>
+            </div>
+            <div className="rp-guests__row rp-guests__row--dog">
+              <div>
+                <div className="rp-guests__label">🛏️ {t("roomPage.cot", { defaultValue: "Gitterbett" })}</div>
+                <div className="rp-guests__sub">{t("roomPage.cotSub", { defaultValue: "Für Babys und Kleinkinder (+10 €)" })}</div>
+              </div>
+              <button
+                type="button"
+                className={`rp-guests__toggle ${guests.hasCot ? "is-on" : ""}`}
+                onClick={() => onChange({ ...guests, hasCot: !guests.hasCot })}
+                aria-pressed={!!guests.hasCot}
               >
                 <span className="rp-guests__toggle-thumb" />
               </button>
