@@ -7,6 +7,7 @@ import type { RoomBooking } from "../data/useRoomBooking";
 export default function PriceSummary({ b }: { b: RoomBooking }) {
   const { t } = useTranslation();
   const offerText = useOfferText();
+  const onRequest = t("discountPicker.onRequest", { defaultValue: "nach Anfrage" });
 
   return (
     <motion.div className="rp-card__summary"
@@ -34,20 +35,24 @@ export default function PriceSummary({ b }: { b: RoomBooking }) {
       )}
       {b.isNonRefundable && b.rateDiscount > 0 && (
         <div className="rp-card__summary-row">
-          <span>{t("modalBooking.nrDiscount")}</span>
+          <span>
+            {b.rateType === "early"
+              ? t("roomPage.rateEarly", { defaultValue: "Frühbucher-Tarif" })
+              : t("modalBooking.nrDiscount")}
+          </span>
           <span>–€{eur(b.rateDiscount)}</span>
         </div>
       )}
-      {b.selectedDiscount && b.discountEligibility?.eligible && (
+      {b.selectedDiscount && (
         <div className="rp-card__summary-row">
           <span>{b.selectedDiscount.icon} {offerText.discount(b.selectedDiscount).title}</span>
-          <span>{b.discountAmount > 0 ? `–€${b.discountAmount}` : t("roomPage.underReview")}</span>
+          <span>{onRequest}</span>
         </div>
       )}
       {b.selectedPackage && (
         <div className="rp-card__summary-row">
           <span>{offerText.pkg(b.selectedPackage).tag}</span>
-          <span>{t("roomPage.included")}</span>
+          <span>{onRequest}</span>
         </div>
       )}
       <div className="rp-card__summary-total">

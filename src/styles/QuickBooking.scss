@@ -1,0 +1,23 @@
+.qb-content {
+  max-height: 92vh;
+  overflow-y: auto;
+}
+
+.qb-card {
+  margin-top: 12px;
+
+  .rp-right {
+    position: static;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .rp-card {
+    box-shadow: none;
+    border: 0;
+    padding: 0;
+    background: transparent;
+  }
+}

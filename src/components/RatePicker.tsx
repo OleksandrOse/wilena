@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { RateType } from "../data/roomPageConstants";
 
-export default function RatePicker({ value, onChange }: { value: RateType; onChange: (r: RateType) => void }) {
+export default function RatePicker({ value, onChange, earlyEligible = true }: { value: RateType; onChange: (r: RateType) => void; earlyEligible?: boolean }) {
   const { t } = useTranslation();
   return (
     <div className="rp-rate">
@@ -39,6 +39,28 @@ export default function RatePicker({ value, onChange }: { value: RateType; onCha
             <span className="rp-rate__sub">{t("roomPage.nrSub")}</span>
           </span>
         </button>
+
+        <button
+          type="button"
+          role="radio"
+          aria-checked={value === "early"}
+          disabled={!earlyEligible}
+          className={`rp-rate__option ${value === "early" ? "is-active" : ""} ${!earlyEligible ? "is-disabled" : ""}`}
+          onClick={() => earlyEligible && onChange("early")}
+        >
+          <span className="rp-rate__radio" />
+          <span className="rp-rate__text">
+            <span className="rp-rate__title">
+              {t("roomPage.rateEarly", { defaultValue: "Frühbucher-Tarif" })}
+              <span className="rp-rate__badge">–10 %</span>
+            </span>
+            <span className="rp-rate__sub">
+              {earlyEligible
+                ? t("roomPage.earlySub", { defaultValue: "Bei Buchung mind. 30 Tage vor Anreise" })
+                : t("roomPage.earlyUnavailable", { defaultValue: "Nur bei Anreise in mind. 30 Tagen" })}
+            </span>
+          </span>
+        </button>
       </div>
 
       <div className="rp-rate__terms">
@@ -48,6 +70,14 @@ export default function RatePicker({ value, onChange }: { value: RateType; onCha
             <p>{t("roomPage.flexTermsText")}</p>
             <Link to="/stornobedingungen" target="_blank" rel="noopener noreferrer">
               {t("roomPage.flexTermsLink")}
+            </Link>
+          </>
+        ) : value === "early" ? (
+          <>
+            <strong>{t("roomPage.earlyTermsTitle", { defaultValue: "Frühbucher-Tarif" })}</strong>
+            <p>{t("roomPage.earlyTermsText", { defaultValue: "10 % Rabatt bei Buchung mindestens 30 Tage vor Anreise. Zahlung im Voraus, keine kostenlose Stornierung oder Umbuchung." })}</p>
+            <Link to="/stornobedingungen" target="_blank" rel="noopener noreferrer">
+              {t("roomPage.nrTermsLink")}
             </Link>
           </>
         ) : (

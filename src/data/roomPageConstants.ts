@@ -1,7 +1,8 @@
 export const GOOD_TO_KNOW_KEYS = ["know1", "know2", "know3", "know4", "know5"] as const;
 
 export type AvailabilityStatus = "idle" | "available" | "unavailable" | "invalid";
-export type RateType = "flexible" | "nonrefundable";
+export type RateType = "flexible" | "nonrefundable" | "early";
+export const EARLY_BOOKING_DAYS = 30;
 
 export const KURTAX_RATE_PER_NIGHT = 4.5;
 export const KURTAX_MIN_AGE = 16;

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import QuickBookingModal from "./QuickBookingModal";
 import '../styles/Header.scss';
 
 type Lang = "de" | "en";
@@ -12,6 +13,7 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [apartmentsOpen, setApartmentsOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  const [bookingOpen, setBookingOpen] = useState(false);
   const { t, i18n } = useTranslation();
   const lang: Lang = i18n.resolvedLanguage?.startsWith("en") ? "en" : "de";
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -29,6 +31,19 @@ export default function Header() {
     document.addEventListener("mousedown", handler);
     return () => document.removeEventListener("mousedown", handler);
   }, []);
+
+  // Beim geöffneten Menü: Seite nicht scrollen / kein horizontaler Scroll
+  useEffect(() => {
+    if (!menuOpen) return;
+    const prevBody = document.body.style.overflow;
+    const prevHtml = document.documentElement.style.overflowX;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflowX = "hidden";
+    return () => {
+      document.body.style.overflow = prevBody;
+      document.documentElement.style.overflowX = prevHtml;
+    };
+  }, [menuOpen]);
 
   const changeLang = (l: Lang) => {
     i18n.changeLanguage(l);
@@ -213,12 +228,18 @@ export default function Header() {
               </button>
             </div>
 
-            <a href="#booking" className="header-place__cta" onClick={() => setMenuOpen(false)}>
+            <button
+              type="button"
+              className="header-place__cta"
+              onClick={() => { setMenuOpen(false); setBookingOpen(true); }}
+            >
               {t("common.bookNow")}
-            </a>
+            </button>
           </motion.nav>
         )}
       </AnimatePresence>
+
+      <QuickBookingModal isOpen={bookingOpen} setIsOpen={setBookingOpen} />
     </header>
   );
 }

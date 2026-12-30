@@ -5,7 +5,6 @@ import { useTranslation } from "react-i18next";
 import { Discount } from "../types/Discount";
 import { Package } from "../types/Package";
 import { useOfferText } from "../data/useOfferText";
-import { checkDiscountEligibility, checkPackageEligibility } from "../utils/discountUtils";
 
 type Props = {
   discounts: Discount[];
@@ -21,7 +20,6 @@ type Props = {
 const DiscountPicker: React.FC<Props> = ({
   discounts, selected, onChange,
   packages, selectedPackage, onPackageChange,
-  from, nights,
 }) => {
   const { t } = useTranslation();
   const text = useOfferText();
@@ -71,8 +69,7 @@ const DiscountPicker: React.FC<Props> = ({
             transition={{ duration: 0.15 }}
           >
             <div className="rp-discount__group-label">{t("discountPicker.discounts")}</div>
-            {discounts.map((d) => {
-              const eligibility = checkDiscountEligibility(d, { from, nights });
+            {discounts.filter((d) => !/fr(ü|u|ue)hbucher|early/i.test(d.title)).map((d) => {
               const isChecked = selected?.title === d.title;
               return (
                 <label
@@ -80,7 +77,6 @@ const DiscountPicker: React.FC<Props> = ({
                   className={[
                     "rp-discount__option",
                     isChecked ? "is-active" : "",
-                    !eligibility.eligible ? "is-disabled" : "",
                   ].filter(Boolean).join(" ")}
                 >
                   <input
@@ -90,13 +86,13 @@ const DiscountPicker: React.FC<Props> = ({
                     onChange={() => toggleDiscount(d)}
                   />
                   <span className="rp-discount__option-title">{text.discount(d).title}</span>
+                  <span className="rp-discount__request">{t("discountPicker.onRequest", { defaultValue: "nach Anfrage" })}</span>
                 </label>
               );
             })}
 
             <div className="rp-discount__group-label">{t("discountPicker.packages")}</div>
             {packages.map((p) => {
-              const eligibility = checkPackageEligibility(p, nights);
               const isChecked = selectedPackage?.title === p.title;
               return (
                 <label
@@ -104,7 +100,6 @@ const DiscountPicker: React.FC<Props> = ({
                   className={[
                     "rp-discount__option",
                     isChecked ? "is-active" : "",
-                    !eligibility.eligible ? "is-disabled" : "",
                   ].filter(Boolean).join(" ")}
                 >
                   <input
@@ -114,6 +109,7 @@ const DiscountPicker: React.FC<Props> = ({
                     onChange={() => togglePackage(p)}
                   />
                   <span className="rp-discount__option-title">{text.pkg(p).title}</span>
+                  <span className="rp-discount__request">{t("discountPicker.onRequest", { defaultValue: "nach Anfrage" })}</span>
                 </label>
               );
             })}

@@ -435,3 +435,16 @@ $header-height: 60px;
     }
   }
 }
+
+.header-place__mobile {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  left: 0;
+  right: 0;
+  overflow-x: hidden;
+}
+
+html, body {
+  overflow-x: hidden;
+}

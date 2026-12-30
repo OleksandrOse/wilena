@@ -4,7 +4,7 @@ import { ROOMS } from "../data/rooms";
 import { Guests } from "../types/Guests";
 import { BookingSummary } from "../components/ModalBooking";
 import { discounts, packages } from "../data/discounts";
-import { checkDiscountEligibility, checkPackageEligibility, computeDiscountAmount } from "../utils/discountUtils";
+import { checkDiscountEligibility, checkPackageEligibility } from "../utils/discountUtils";
 import { Discount } from "../types/Discount";
 import { Package } from "../types/Package";
 import { isoDate, addDays, nightsBetween, rangesOverlap, fetchRoomPricing } from "../utils/pricing";
@@ -16,6 +16,7 @@ import {
   KURTAX_MIN_AGE,
   PET_FEE,
   COT_FEE,
+  EARLY_BOOKING_DAYS,
   NR_DISCOUNT_RATE,
   round2,
 } from "./roomPageConstants";
@@ -95,9 +96,9 @@ export function useRoomBooking(id: string, room: Room) {
   }, [selectedDiscount, from, nights]);
 
   const discountAmount = useMemo(() => {
-    if (!selectedDiscount || !discountEligibility?.eligible) return 0;
-    return computeDiscountAmount(selectedDiscount, totalPrice, nights);
-  }, [selectedDiscount, discountEligibility, totalPrice, nights]);
+    // Weitere Rabatte werden nur auf Anfrage gewährt – der Preis ändert sich nicht automatisch.
+    return 0;
+  }, []);
 
   const packageEligibility = useMemo(() => {
     if (!selectedPackage) return null;
@@ -107,14 +108,27 @@ export function useRoomBooking(id: string, room: Room) {
   const petFee = guests.hasDog ? PET_FEE : 0;
   const cotFee = guests.hasCot ? COT_FEE : 0;
 
-  const isNonRefundable = rateType === "nonrefundable";
+  // "Frühbucher-Tarif": wie "Nicht erstattbar" (–10 %, keine Stornierung), aber nur bei Buchung >= 30 Tage vor Anreise
+  const daysUntilArrival = useMemo(() => {
+    if (!from) return null;
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const [y, m, d] = from.split("-").map(Number);
+    return Math.round((new Date(y, m - 1, d).getTime() - today.getTime()) / 86400000);
+  }, [from]);
+  const earlyEligible = daysUntilArrival === null || daysUntilArrival >= EARLY_BOOKING_DAYS;
+
+  useEffect(() => {
+    if (rateType === "early" && !earlyEligible) setRateType("flexible");
+  }, [rateType, earlyEligible]);
+
+  const isNonRefundable = rateType === "nonrefundable" || rateType === "early";
   const rateDiscount = isNonRefundable ? round2(totalPrice * NR_DISCOUNT_RATE) : 0;
 
   const grandTotal = round2(totalPrice + kurtaxTotal + petFee + cotFee - discountAmount - rateDiscount);
 
   const handleRateChange = (r: RateType) => {
     setRateType(r);
-    if (r === "nonrefundable") {
+    if (r === "nonrefundable" || r === "early") {
       setSelectedDiscount(null);
       setSelectedPackage(null);
     }
@@ -186,7 +200,7 @@ export function useRoomBooking(id: string, room: Room) {
       rateDiscount: rateDiscount > 0 ? rateDiscount : undefined,
       discountTitle: selectedDiscount?.title,
       discountAmount: discountAmount > 0 ? discountAmount : undefined,
-      discountManualReview: discountEligibility?.manualReview,
+      discountManualReview: selectedDiscount ? true : undefined,
       wishes: wishes.trim() || undefined,
       grandTotal,
     };
@@ -202,8 +216,8 @@ export function useRoomBooking(id: string, room: Room) {
     const qDiscount = searchParams.get("discount");
     const qPackage = searchParams.get("package");
     const qRate = searchParams.get("rate");
-    const nonRefundableFromUrl = qRate === "nonrefundable";
-    if (nonRefundableFromUrl) setRateType("nonrefundable");
+    const nonRefundableFromUrl = qRate === "nonrefundable" || qRate === "early";
+    if (nonRefundableFromUrl) setRateType(qRate === "early" ? "early" : "nonrefundable");
 
     if (qFrom) setFrom(qFrom);
     if (qTo) setTo(qTo);
@@ -242,6 +256,7 @@ export function useRoomBooking(id: string, room: Room) {
     calOpen, selectingFrom, openCal, closeCal, handleCalSelect,
     nights, totalPrice, kurtaxPayers, kurtaxTotal, petFee, cotFee, rateDiscount,
     discountEligibility, discountAmount, packageEligibility, grandTotal,
+    earlyEligible, daysUntilArrival,
     status, handleBookClick, bookingSummary,
     bookingOpen, setBookingOpen, thankYouOpen, setThankYouOpen,
     handleBookingSuccess, resetBooking,

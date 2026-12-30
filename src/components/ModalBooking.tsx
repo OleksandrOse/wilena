@@ -18,6 +18,7 @@ const eur = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
 const RATE_LABELS = {
   flexible: "Flexible Rate",
   nonrefundable: "Non-Refundable Rate",
+  early: "Early Bird Rate (Non-Refundable)",
 } as const;
 
 export type BookingSummary = {
@@ -32,7 +33,7 @@ export type BookingSummary = {
   kurtaxTotal: number;
   petFee?: number;
   cotFee?: number;
-  rateType?: "flexible" | "nonrefundable";
+  rateType?: "flexible" | "nonrefundable" | "early";
   rateDiscount?: number;
   wishes?: string;
   discountTitle?: string;
@@ -143,7 +144,7 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
   );
 
   const liveRateDiscount = useMemo(
-    () => (summary?.rateType === "nonrefundable" ? round2(liveRoomTotal * NR_DISCOUNT_RATE) : 0),
+    () => ((summary?.rateType === "nonrefundable" || summary?.rateType === "early") ? round2(liveRoomTotal * NR_DISCOUNT_RATE) : 0),
     [summary?.rateType, liveRoomTotal]
   );
 
@@ -194,9 +195,10 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
       pricePerNight: effectivePricePerNight,
       roomTotal: liveRoomTotal,
       kurtaxTotal: summary.kurtaxTotal,
-      discountTitle: summary.discountTitle,
+      discountTitle: summary.rateType === "early" ? "Frühbucherrabatt" : summary.discountTitle,
       discountAmount: summary.discountAmount,
-      rateType: summary.rateType ?? "flexible",
+      // Früh-Tarif wird als "nonrefundable" gespeichert (gleiche Stornobedingungen)
+      rateType: summary.rateType === "early" ? "nonrefundable" : (summary.rateType ?? "flexible"),
       rateDiscount: liveRateDiscount > 0 ? liveRateDiscount : undefined,
       wishes: summary.wishes,
       grandTotal: liveGrandTotal,
