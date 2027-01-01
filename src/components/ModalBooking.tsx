@@ -197,7 +197,6 @@ const ModalBooking: React.FC<Props> = ({ isOpen, setIsOpen, summary, onSuccess }
       kurtaxTotal: summary.kurtaxTotal,
       discountTitle: summary.rateType === "early" ? "Frühbucherrabatt" : summary.discountTitle,
       discountAmount: summary.discountAmount,
-      // Früh-Tarif wird als "nonrefundable" gespeichert (gleiche Stornobedingungen)
       rateType: summary.rateType === "early" ? "nonrefundable" : (summary.rateType ?? "flexible"),
       rateDiscount: liveRateDiscount > 0 ? liveRateDiscount : undefined,
       wishes: summary.wishes,

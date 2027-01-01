@@ -7,8 +7,8 @@ export const categories: ServiceCategory[] = [
     title: "Flexible An- und Abreise",
     icon: "🕓",
     services: [
-      { id: "early", name: "Early Check-in", desc: "Nach Verfügbarkeit und vorheriger Absprache möglich." },
-      { id: "late", name: "Late Check-out", desc: "Nach Verfügbarkeit und vorheriger Absprache möglich." },
+      { id: "early", name: "Frühere Check-in", desc: "Nach Verfügbarkeit und vorheriger Absprache möglich." },
+      { id: "late", name: "Spätere Check-out", desc: "Nach Verfügbarkeit und vorheriger Absprache möglich." },
     ],
   },
   {

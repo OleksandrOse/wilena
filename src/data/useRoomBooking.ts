@@ -96,7 +96,6 @@ export function useRoomBooking(id: string, room: Room) {
   }, [selectedDiscount, from, nights]);
 
   const discountAmount = useMemo(() => {
-    // Weitere Rabatte werden nur auf Anfrage gewährt – der Preis ändert sich nicht automatisch.
     return 0;
   }, []);
 
@@ -108,7 +107,6 @@ export function useRoomBooking(id: string, room: Room) {
   const petFee = guests.hasDog ? PET_FEE : 0;
   const cotFee = guests.hasCot ? COT_FEE : 0;
 
-  // "Frühbucher-Tarif": wie "Nicht erstattbar" (–10 %, keine Stornierung), aber nur bei Buchung >= 30 Tage vor Anreise
   const daysUntilArrival = useMemo(() => {
     if (!from) return null;
     const today = new Date(); today.setHours(0, 0, 0, 0);

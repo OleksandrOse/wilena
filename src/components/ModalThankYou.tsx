@@ -7,7 +7,7 @@ type Props = {
   setIsOpen: Dispatch<SetStateAction<boolean>>;
 };
 
-const AUTO_CLOSE_MS = 3000;
+const AUTO_CLOSE_MS = 10000;
 
 const ModalThankYou: React.FC<Props> = ({ isOpen, setIsOpen }) => {
   const { t } = useTranslation();

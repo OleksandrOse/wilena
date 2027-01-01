@@ -27,11 +27,11 @@
   },
   "footer": {
     "tagline1": "Ankommen. Durchatmen. Wohlfühlen.",
-    "tagline2": "Ihr Zuhause auf Zeit in Warmbad Villach.",
+    "tagline2": "Ihr Zuhause in Warmbad Villach.",
     "discover": "Entdecken",
     "navAria": "Navigation",
-    "legalAria": "Rechtliches",
-    "legalHeading": "Rechtliches & Informationen",
+    "legalAria": "Rechtslinien",
+    "legalHeading": "Rechtslinien & Informationen",
     "terms": "Buchungs- & Stornobedingungen",
     "houseRules": "Hausordnung",
     "imprint": "Impressum",
@@ -51,7 +51,7 @@
     "service": "Service",
     "angebote": "Angebote",
     "contact": "Kontakt",
-    "stornobedingungen": "Buchungs- & Stornobedingungen",
+    "stornobedingungen": "Buchungs- und Stornobedingungen",
     "hausordnung": "Hausordnung",
     "impressum": "Impressum",
     "datenschutz": "Datenschutz",
@@ -91,7 +91,7 @@
     "email": "E-Mail",
     "phone": "Telefonnummer",
     "consent": "Ich habe die <terms>Buchungs- & Stornobedingungen</terms> sowie die <rules>Hausordnung</rules> gelesen und akzeptiere diese.",
-    "privacy": "Ihre persönlichen Daten werden vertraulich behandelt und ausschließlich zur Bearbeitung Ihrer Anfrage und Buchung verwendet. Weitere Informationen finden Sie in unserer <privacy>Datenschutzerklärung</privacy>.",
+    "privacy": "Ihre persönlichen Daten werden vertraulich behandelt und ausschließlich zur Bearbeitung verwendet. Weitere Informationen finden Sie in unserer <privacy>Datenschutzerklärung</privacy>.",
     "sending": "Wird gesendet…",
     "submit": "Buchungsanfrage senden",
     "errFields": "Bitte füllen Sie alle Felder aus.",
@@ -117,7 +117,7 @@
     "title": "Nicht erstattbarer Tarif: <hl>10 % sparen</hl>",
     "text": "Sie kennen Ihre Reisedaten bereits? Buchen Sie zum günstigeren nicht erstattbaren Tarif und sparen Sie 10 % auf den regulären Übernachtungspreis.",
     "benefit1": "10 % Preisvorteil",
-    "benefit2": "Zahlung bei Buchung",
+    "benefit2": "Vorauszahlung",
     "benefit3": "Keine Rückerstattung bei Stornierung, Änderung oder Nichtanreise",
     "note": "Dieses Angebot ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar."
   },
@@ -311,9 +311,9 @@
         "badge": "–10%"
       },
       "winter7": {
-        "title": "Winterurlaub – 7 Nächte zum Preis von 6",
+        "title": "Winterurlaub – 7 Nächte zum Preis von 6 Nächte",
         "desc": "Buchen Sie 7 Nächte und bezahlen Sie nur 6. Gültig vom 1. November bis 31. März, ausgenommen Weihnachts- und Osterferien.",
-        "badge": "7 Nächte zum Preis von 6",
+        "badge": "7 Nächte zum Preis von 6 Nächte",
         "note": "Ausgenommen: 24. Dezember bis 6. Januar sowie 20. März bis 29. März."
       },
       "twoApartments": {
@@ -341,18 +341,18 @@
       "romantik": {
         "tag": "💑 Romantik-Paket",
         "title": "Romantik-Paket",
-        "desc": "Ab zwei Nächten buchbar.",
+        "desc": "Ab zwei Nächten.",
         "includes": [
           "Flasche Prosecco",
           "Obstkorb",
-          "Zusätzliche Handtücher",
-          "Saunapeeling"
+          "SPA Handtüche für Kärnten Therme Besuch",
+          "Körper Pflege Produkte für Kärnten Therme Besuch"
         ]
       },
       "ski": {
         "tag": "⛷️ Ski-Paket",
         "title": "Skiurlaub im Herzen Kärntens",
-        "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher – mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten erhalten Sie zusätzlich 3 Stunden freien Eintritt in die KärntenTherme sowie eine kostenlose Zwischenreinigung.",
+        "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher – mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments mit dem Auto bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten schenken wir zusätzlich 3 Stunden freien Eintritt in die KärntenTherme sowie eine kostenlose Zwischenreinigung.",
         "badge": "ab 6 Nächten",
         "includes": [
           "3 Stunden Eintritt in die KärntenTherme inklusive",
@@ -363,12 +363,12 @@
       "birthday": {
         "tag": "🎂 Geburtstags-Paket",
         "title": "Geburtstag bei Wilena",
-        "desc": "Feiern Sie Ihren besonderen Tag bei uns – wir sorgen für kleine Extras, die Ihren Aufenthalt noch schöner machen.",
+        "desc": "Feiern Sie Ihren besonderen Tag bei uns – wir sorgen für kleine Extras, die Ihren Aufenthalt noch schöner machen würden.",
         "includes": [
           "Eine Flasche Prosecco oder alkoholfreier Sekt",
           "Kleine Geburtstagsüberraschung",
           "Süßigkeiten",
-          "Late Check-out nach Verfügbarkeit"
+          "Spätere Abreise nach Verfügbarkeit"
         ]
       }
     }
@@ -425,7 +425,7 @@
   "home": {
     "eyebrow": "HERZLICH WILLKOMMEN!",
     "tagline": "Ankommen. Durchatmen. Wohlfühlen.",
-    "heroSub": "Ihr Zuhause auf Zeit in Warmbad Villach, zwischen Thermen, Seen und Bergen. Entdecken Sie Kärnten und machen Sie Ausflüge nach Italien und Slowenien.",
+    "heroSub": "Ihr Zuhause in Warmbad Villach, zwischen Thermen, Seen und Bergen. Entdecken Sie Kärnten und machen Sie Ausflüge nach Italien und Slowenien.",
     "stats": {
       "support": "Rund um die Uhr für Sie erreichbar"
     },
@@ -554,7 +554,7 @@
     "perNightSlash": "/ Nacht",
     "priceError": "Aktueller Preis konnte nicht geladen werden – es wird ein Richtpreis angezeigt.",
     "nrNoDiscount": "Der nicht erstattbare Tarif ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar.",
-    "taxRow": "Aufenthaltsabgabe inkl. Mobilitätsbeitrag · {{persons}} Pers. × {{nightsText}}",
+    "taxRow": "Aufenthaltsabgabe · {{persons}} Pers. × {{nightsText}}",
     "underReview": "wird geprüft",
     "included": "inklusive",
     "errInvalid": "Bitte wählen Sie gültige Daten aus.",
@@ -566,7 +566,7 @@
     "know2": "Ruhezeiten von 22:00 bis 07:00 Uhr",
     "know3": "Keine Partys oder Veranstaltungen",
     "know4": "Haustiere nur nach vorheriger Anfrage",
-    "know5": "Check-in & Check-out je nach Saison",
+    "know5": "Check-in und Check-out je nach Saison",
     "houseRulesLink": "Hausordnung ansehen →",
     "floorplan": "Grundriss",
     "contactTitle": " diesem Apartment",
@@ -578,11 +578,11 @@
     "flex": {
       "title": "Flexible An- und Abreise",
       "early": {
-        "name": "Early Check-in",
+        "name": "Frühere Check-in",
         "desc": "Nach Verfügbarkeit und vorheriger Absprache möglich."
       },
       "late": {
-        "name": "Late Check-out",
+        "name": "Spätere Check-out",
         "desc": "Nach Verfügbarkeit und vorheriger Absprache möglich."
       }
     },

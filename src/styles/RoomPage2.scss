@@ -7,14 +7,13 @@
   overflow-x: hidden;
 }
 
-// ─── HERO (перше фото, cover) ────────────────────────────────────────────────
 .rp-hero {
   position: relative;
   width: 100%;
   height: 75vh;
   min-height: 420px;
   overflow: hidden;
-  margin-top: -60px; // під хедер
+  margin-top: -60px; 
   padding-top: 60px;
   box-sizing: border-box;
 
@@ -100,13 +99,12 @@
 
   &__breadcrumbs {
     position: absolute;
-    top: 64px; // під кнопкою "Zurück" і хедером
+    top: 64px;
     left: 0;
     right: 0;
     z-index: 9;
     padding: 0 24px;
 
-    // перевизначаємо стилі самого компонента Breadcrumbs для світлого варіанту на фото
     .breadcrumbs {
       padding: 0;
       max-width: none;
@@ -132,7 +130,6 @@
   }
 }
 
-// ─── CAROUSEL — в межах ширини сторінки (max-width: 1200px, ті самі відступи) ──
 .rp-carousel {
   position: relative;
   width: 100%;
@@ -157,7 +154,6 @@
     }
   }
 
-  // розмитий, збільшений шар того самого фото замість чорних полів по краях
   &__bg {
     position: absolute;
     inset: -60px;
@@ -168,7 +164,6 @@
     animation: rp-bg-fade 0.5s ease;
   }
 
-  // м'яка віньєтка поверх розмитого фону для глибини й акуратних країв
   &__scrim {
     position: absolute;
     inset: 0;
@@ -272,7 +267,6 @@
   to   { opacity: 1; }
 }
 
-// ─── CONTENT LAYOUT ───────────────────────────────────────────────────────────
 .rp-content {
   max-width: 1200px;
   margin: 0 auto;
@@ -282,26 +276,21 @@
   gap: 40px;
 }
 
-// верхній блок — назва + опис (повна ширина)
 .rp-top {}
 
-// середній блок — карусель (в межах ширини сторінки) + картка справа (коли активна)
 .rp-middle {
   display: flex;
   flex-direction: column;
   gap: 32px;
 
-  // якщо повернете rp-right (картку бронювання) поруч із каруселлю:
   display: grid; grid-template-columns: 1fr 400px; align-items: start;
   @media (max-width: 1024px) { grid-template-columns: 1fr; }
 }
 
-// нижній блок — ausstattung (повна ширина)
 .rp-full {
   padding-top: 8px;
 }
 
-// ─── LEFT ─────────────────────────────────────────────────────────────────────
 .rp-tag {
   display: inline-block;
   font-size: 11px;
@@ -432,7 +421,6 @@
   &__label { font-size: 14px; font-weight: 600; color: #1a1612; }
 }
 
-// ─── RIGHT — CARD ─────────────────────────────────────────────────────────────
 .rp-right {
   position: sticky;
   top: 80px;
@@ -576,7 +564,6 @@
   }
 }
 
-// ─── CALENDAR POPUP ───────────────────────────────────────────────────────────
 .rp-cal-popup {
   position: absolute;
   top: 0;
@@ -682,7 +669,7 @@
   &__booked { font-size: 9px; color: #c0392b; line-height: 1; }
 }
 
-// ─── GUESTS ───────────────────────────────────────────────────────────────────
+
 .rp-guests {
   position: relative;
   margin-bottom: 16px;
@@ -817,7 +804,6 @@
   }
 }
 
-// ─── FLOOR PLAN (GRUNDRISS) ───────────────────────────────────────────────────
 .rp-floorplan {
   background: #fff;
   border: 1px solid rgba(26,22,18,0.08);
@@ -872,7 +858,6 @@
   }
 }
 
-// ─── DISCOUNT PICKER ──────────────────────────────────────────────────────────
 .rp-discount {
   position: relative;
   margin-bottom: 16px;
@@ -917,7 +902,6 @@
     gap: 6px;
   }
 
-  // ↓↓↓ ОСЬ ЦЕЙ БЛОК ВИ ВСТАВЛЯЄТЕ САМЕ ТУТ ↓↓↓
   &__option {
     display: flex;
     align-items: center;
@@ -948,7 +932,14 @@
     font-weight: 600;
     color: #1a1612;
   }
-  // ↑↑↑ КІНЕЦЬ БЛОКУ ↑↑↑
+
+  &__request {
+    margin-left: auto;
+    font-size: 12px;
+    color: rgba(26,22,18,0.5);
+    white-space: nowrap;
+  }
+ 
 
   &__link {
     display: block;
@@ -971,8 +962,6 @@
   margin: -6px 0 12px;
 }
 
-
-// ─── RATE PICKER (Flexible / Non-Refundable) ──────────────────────────────────
 .rp-rate {
   margin-bottom: 16px;
 
@@ -1007,6 +996,12 @@
     &.is-active {
       border-color: #c9a24d;
       background: rgba(201,162,77,0.08);
+    }
+    &.is-disabled,
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      &:hover { border-color: rgba(26,22,18,0.1); }
     }
   }
 
@@ -1092,6 +1087,7 @@
   border-radius: 16px;
   padding: 24px 28px;
   box-shadow: 0 4px 20px rgba(26,22,18,0.05);
+  text-align: left;
 
   &__list {
     list-style: none;
@@ -1105,6 +1101,7 @@
     li {
       position: relative;
       padding-left: 22px;
+      text-align: left;
       font-size: 15px;
       line-height: 1.6;
       color: rgba(26,22,18,0.75);
@@ -1140,8 +1137,6 @@
   }
 }
 
-
-// ─── BESONDERE WÜNSCHE (optional) ─────────────────────────────────────────────
 .rp-wishes {
   margin-bottom: 16px;
 

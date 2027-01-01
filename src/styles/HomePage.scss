@@ -912,3 +912,18 @@
     line-height: 1.6;
   }
 }
+
+.home-intro__img--accent {
+  width: 48%;
+  height: auto;
+  aspect-ratio: 27 / 40;
+  object-fit: cover;
+  object-position: 0% center;
+
+  @media (max-width: 900px) {
+    width: 42%;
+  }
+  @media (max-width: 520px) {
+    width: 38%;
+  }
+}

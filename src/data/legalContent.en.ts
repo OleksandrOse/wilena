@@ -7,11 +7,11 @@ export interface LegalDocEn extends LegalDoc {
 const NOTE = 'This English translation is provided for reference. Only the German version is legally binding.';
 
 const CHECK_TIMES: LegalSection = {
-  heading: 'Check-in & Check-out',
+  heading: 'Check-in and Check-out',
   blocks: [
-    { type: 'p', text: 'Summer season – May to end of September' },
+    { type: 'p', text: 'Summer season – from May to end of September' },
     { type: 'lines', items: ['Check-in from 16:00', 'Check-out by 10:00'] },
-    { type: 'p', text: 'Winter season – October to end of April' },
+    { type: 'p', text: 'Winter season – from October to end of April' },
     { type: 'lines', items: ['Check-in from 15:00', 'Check-out by 11:00'] },
     { type: 'p', text: 'Early check-in and late check-out are possible subject to availability and prior agreement.' },
   ],

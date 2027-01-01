@@ -59,7 +59,7 @@ export default function PriceSummary({ b }: { b: RoomBooking }) {
         <span>{t("modalBooking.total")}</span>
         <strong>€{eur(b.grandTotal)}</strong>
       </div>
-      <p className="rp-card__note">{t("roomPage.taxNote")}</p>
+      {/* <p className="rp-card__note">{t("roomPage.taxNote")}</p> */}
     </motion.div>
   );
 }

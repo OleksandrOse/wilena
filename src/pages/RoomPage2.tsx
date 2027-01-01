@@ -39,7 +39,7 @@ const RoomPage2: React.FC<RoomPage2Props> = ({ apartmentId }) => {
         <div className="rp-middle">
           <RoomCarousel room={room} roomKey={id} />
           <BookingCard b={booking} />
-        </div>{/* end rp-middle */}
+        </div>
 
         <RoomAmenities roomKey={id} />
         <RoomGoodToKnow />

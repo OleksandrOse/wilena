@@ -115,6 +115,7 @@ export default function Header() {
             </AnimatePresence>
           </div>
 
+          <Link to="/" className="header-place__nav-item">{t("nav.home", { defaultValue: "Startseite" })}</Link>
           <Link to="/freizeit" className="header-place__nav-item">{t("nav.freizeit")}</Link>
           <Link to="/umgebung" className="header-place__nav-item">{t("nav.umgebung")}</Link>
           <Link to="/service" className="header-place__nav-item">{t("nav.service")}</Link>
@@ -205,6 +206,7 @@ export default function Header() {
               </Link>
             </div>
 
+            <Link to="/" onClick={() => setMenuOpen(false)}>{t("nav.home", { defaultValue: "Startseite" })}</Link>
             <Link to="/freizeit" onClick={() => setMenuOpen(false)}>{t("nav.freizeit")}</Link>
             <Link to="/umgebung" onClick={() => setMenuOpen(false)}>{t("nav.umgebung")}</Link>
             <Link to="/service" onClick={() => setMenuOpen(false)}>{t("nav.service")}</Link>

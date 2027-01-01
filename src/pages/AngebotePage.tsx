@@ -79,16 +79,15 @@ export const AngebotePage: React.FC = () => {
                         </div>
                         <h3 className="discount-card__title">{dt.title}</h3>
                         <p className="discount-card__desc">{dt.desc}</p>
-                        {dt.note && (
+                        {/* {dt.note && (
                           <p className="discount-card__note">🗓 {dt.note}</p>
-                        )}
+                        )} */}
                       </motion.div>
                     );
                   })}
                 </div>
               </motion.div>
 
-              {/* ─── PAUSCHALANGEBOTE ───────────────────── */}
               <motion.div
                 className="angebote-section"
                 initial="hidden"

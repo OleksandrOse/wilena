@@ -18,13 +18,13 @@ export interface LegalDoc {
 }
 
 const CHECK_TIMES: LegalSection = {
-  heading: 'Check-in & Check-out',
+  heading: 'Check-in und Check-out',
   blocks: [
-    { type: 'p', text: 'Sommersaison – Mai bis Ende September' },
+    { type: 'p', text: 'Sommersaison – ab Mai bis Ende September' },
     { type: 'lines', items: ['Check-in ab 16:00 Uhr', 'Check-out bis 10:00 Uhr'] },
-    { type: 'p', text: 'Wintersaison – Oktober bis Ende April' },
+    { type: 'p', text: 'Wintersaison – ab Oktober bis Ende April' },
     { type: 'lines', items: ['Check-in ab 15:00 Uhr', 'Check-out bis 11:00 Uhr'] },
-    { type: 'p', text: 'Early Check-in und Late Check-out sind nach Verfügbarkeit und vorheriger Absprache möglich.' },
+    { type: 'p', text: 'Anreise/Abreise, frühere/spätere sind nach Verfügbarkeit und vorheriger Absprache möglich.' },
   ],
 };
 
@@ -63,7 +63,7 @@ export const stornoDoc: LegalDoc = {
     GUEST_COUNT,
     {
       heading: 'Preise & Zusatzleistungen',
-      blocks: [{ type: 'p', text: 'Es gelten die zum Zeitpunkt der Buchung angegebenen Preise. Zusätzliche Leistungen und Services können je nach Verfügbarkeit und gegebenenfalls gegen Aufpreis angeboten werden.' }],
+      blocks: [{ type: 'p', text: 'Es gelten die zum Zeitpunkt der Buchung angegebenen Preise. Zusätzliche Leistungen und Services können je nach Verfügbarkeit und Aufpreis angeboten werden.' }],
     },
     {
       heading: 'Rabatte & Sonderangebote',
@@ -75,7 +75,7 @@ export const stornoDoc: LegalDoc = {
         { type: 'p', text: 'Sicher planen & sparen. Buchen Sie zum günstigeren nicht erstattbaren Tarif und sparen Sie 10 % auf den regulären Übernachtungspreis.' },
         { type: 'list', items: [
           '10 % Preisvorteil',
-          'Zahlung bei Buchung',
+          'Vorauszahlung',
           'Nicht stornierbar und nicht erstattungsfähig',
         ] },
         { type: 'p', text: 'Der Gesamtbetrag ist bei der Buchung fällig. Bei Stornierung, Änderung oder Nichtanreise erfolgt keine Rückerstattung. Der nicht erstattbare Tarif ist nicht mit anderen Rabatten oder Sonderangeboten kombinierbar.' },
@@ -92,10 +92,10 @@ export const hausordnungDoc: LegalDoc = {
     CHECK_TIMES,
     { heading: 'Ruhezeiten', blocks: [{ type: 'p', text: 'Bitte nehmen Sie Rücksicht auf andere Gäste und Bewohner. Die Nachtruhe gilt von 22:00 bis 07:00 Uhr. Während dieser Zeit bitten wir darum, Lärm in den Apartments sowie in den Gemeinschaftsbereichen zu vermeiden.' }] },
     { heading: 'Rauchen', blocks: [{ type: 'p', text: 'Das Rauchen ist in den Apartments nicht gestattet. Bitte nutzen Sie hierfür ausschließlich geeignete Außenbereiche.' }] },
-    { heading: 'Partys & Veranstaltungen', blocks: [{ type: 'p', text: 'Partys, Veranstaltungen und größere Zusammenkünfte sind in den Apartments nicht gestattet.' }] },
+    { heading: 'Partys & Veranstaltungen', blocks: [{ type: 'p', text: 'Partys, Veranstaltungen sind in den Apartments nicht gestattet.' }] },
     GUEST_COUNT,
-    { heading: 'Haustiere', blocks: [{ type: 'p', text: 'Haustiere sind ausschließlich nach vorheriger Anfrage und Bestätigung gestattet. Eventuelle Zusatzkosten werden vor der Anreise vereinbart.' }] },
-    { heading: 'Sauberkeit & Müll', blocks: [{ type: 'p', text: 'Bitte hinterlassen Sie das Apartment ordentlich und entsorgen Sie Ihren Abfall getrennt in den dafür vorgesehenen Behältern.' }] },
+    { heading: 'Haustiere', blocks: [{ type: 'p', text: 'Haustiere sind ausschließlich nach vorheriger Anfrage und Bestätigung gestattet. Es fallen zusätzliche Kosten an.' }] },
+    { heading: 'Sauberkeit & Müll', blocks: [{ type: 'p', text: 'Bitte hinterlassen Sie das Apartment ordentlich und entsorgen Sie Ihren Abfall getrennt in den dafür vorgesehenen Container auf der Müllinsel.' }] },
     { heading: 'Inventar & Schäden', blocks: [{ type: 'p', text: 'Bitte geben Sie uns so bald wie möglich Bescheid, wenn während Ihres Aufenthalts etwas beschädigt wird oder nicht funktioniert.' }] },
     { heading: 'Schlüssel', blocks: [
       { type: 'p', text: 'Bitte legen Sie den Schlüssel bei der Abreise in die Schlüsselbox zurück, die wir Ihnen mitgeteilt haben.' },
