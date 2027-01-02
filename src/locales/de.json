@@ -71,7 +71,8 @@
     "none": "Keine Auswahl",
     "discounts": "Rabatte",
     "packages": "Pakete",
-    "allOffers": "Alle Angebote ansehen →"
+    "allOffers": "Alle Angebote ansehen →",
+    "onRequest": "nach Anfrage"
   },
   "modalBooking": {
     "title": "Buchungsanfrage",
@@ -332,7 +333,7 @@
         "badge": "–20%"
       },
       "long15": {
-        "title": "Langzeitaufenthalt – ab 15 Nächten",
+        "title": "Langzeitaufenthalt – ab 15 Nächte",
         "desc": "Ab 15 Nächten: 30 % Rabatt.",
         "badge": "–30%"
       }
@@ -341,7 +342,7 @@
       "romantik": {
         "tag": "💑 Romantik-Paket",
         "title": "Romantik-Paket",
-        "desc": "Ab zwei Nächten.",
+        "desc": "Ab zwei Nächte.",
         "includes": [
           "Flasche Prosecco",
           "Obstkorb",
@@ -353,7 +354,7 @@
         "tag": "⛷️ Ski-Paket",
         "title": "Skiurlaub im Herzen Kärntens",
         "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher – mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments mit dem Auto bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten schenken wir zusätzlich 3 Stunden freien Eintritt in die Kärnten Therme sowie eine kostenlose Zwischenreinigung.",
-        "badge": "ab 6 Nächten",
+        "badge": "ab 6 Nächte",
         "includes": [
           "3 Stunden Eintritt in die Kärnten Therme inklusive",
           "Kostenlose Zwischenreinigung",
@@ -377,13 +378,14 @@
     "eyebrow": "SONDERANGEBOTE",
     "title": "Angebote",
     "subtitle": "Besondere Angebote für Ihren Aufenthalt in Warmbad Villach",
-    "discounts": "Rabatte",
-    "packages": "Unsere Urlaubspakete",
+    "discounts": "Unsere Rabatte nach Anfrage",
+    "packages": "Unsere Urlaubspakete nach Anfrage",
     "request": "Jetzt anfragen",
     "contactTitle": " unseren Angeboten",
     "emptyTitle": "Aktuell keine Sonderangebote",
     "emptyText": "Im Moment haben wir keine aktiven Angebote. Schauen Sie bald wieder vorbei – wir arbeiten an exklusiven Deals für Ihren nächsten Urlaub in Villach.",
-    "emptyTip": "Für exklusive Frühbucher-Deals kontaktieren Sie uns direkt:"
+    "emptyTip": "Für exklusive Frühbucher-Deals kontaktieren Sie uns direkt:",
+    "onRequest": "nach Anfrage"
   },
   "contactPage": {
     "subtitle": "Wir freuen uns auf Ihre Nachricht und sind gerne für Sie da.",
@@ -392,7 +394,7 @@
     "sentTitle": "Nachricht gesendet!",
     "sentText": "Wir melden uns so schnell wie möglich bei Ihnen.",
     "newMessage": "Neue Nachricht",
-    "name": "Vor- und Nachname *",
+    "name": "Vorname und Nachname *",
     "namePh": "Max Mustermann",
     "email": "E-Mail *",
     "phone": "Telefonnummer",
@@ -572,17 +574,25 @@
     "contactTitle": " diesem Apartment",
     "rateFlexible": "Flexibler Tarif",
     "rateNonRefundable": "Nicht erstattbarer Tarif",
-    "taxNote": "Aufenthaltsabgabe inkl. Mobilitätsbeitrag: 4,50 € pro abgabepflichtigem Gast und Nacht."
+    "taxNote": "Aufenthaltsabgabe inkl. Mobilitätsbeitrag: 4,50 € pro abgabepflichtigem Gast und Nacht.",
+    "rateEarly": "Frühbucher-Tarif",
+    "earlySub": "10 % sparen bei Buchung ab 30 Tage vor Anreise",
+    "earlyUnavailable": "Nur bei Anreise in mindestens 30 Tagen verfügbar.",
+    "earlyTermsTitle": "Frühbucher-Tarif",
+    "earlyTermsText": "Buchbar bis 30 Tage vor Anreise. Der Gesamtbetrag ist bei der Buchung fällig. Bei Stornierung, Änderung oder Nichtanreise erfolgt keine Rückerstattung.",
+    "cotShort": "Gitterbett",
+    "guestsWord": "Gäste",
+    "cotAvailable": "Gitterbett verfügbar"
   },
   "service": {
     "flex": {
-      "title": "Flexible An- und Abreise",
+      "title": "Flexible Anreise und Abreise",
       "early": {
-        "name": "Frühere Check-in",
+        "name": "Frühere Anreise",
         "desc": "Nach Verfügbarkeit und vorheriger Absprache möglich."
       },
       "late": {
-        "name": "Spätere Check-out",
+        "name": "Spätere Abreise",
         "desc": "Nach Verfügbarkeit und vorheriger Absprache möglich."
       }
     },
@@ -871,5 +881,13 @@
       "therme": "5 Gehminuten zur KärntenTherme",
       "gardenView": "Gartenblick"
     }
+  },
+  "earlyOffer": {
+    "eyebrow": "UNSERE DIREKTBUCHUNGSTARIFE",
+    "title": "Frühbucher-Tarif: <hl>10 % sparen</hl>",
+    "text": "Sie planen rechtzeitig? Buchen Sie mindestens 30 Tage vor Anreise und sparen Sie 10 % auf den regulären Übernachtungspreis.",
+    "benefit1": "10 % Preisvorteil",
+    "benefit2": "Buchung mindestens 30 Tage vor Anreise",
+    "benefit3": "Keine Rückerstattung bei Stornierung, Änderung oder Nichtanreise"
   }
 }

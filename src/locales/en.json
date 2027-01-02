@@ -71,7 +71,8 @@
     "none": "None selected",
     "discounts": "Discounts",
     "packages": "Packages",
-    "allOffers": "View all offers →"
+    "allOffers": "View all offers →",
+    "onRequest": "on request"
   },
   "modalBooking": {
     "title": "Booking request",
@@ -377,13 +378,14 @@
     "eyebrow": "SPECIAL OFFERS",
     "title": "Offers",
     "subtitle": "Special offers for your stay in Warmbad Villach",
-    "discounts": "Discounts",
-    "packages": "Our holiday packages",
+    "discounts": "Our discounts on request",
+    "packages": "Our holiday packages on request",
     "request": "Enquire now",
     "contactTitle": "our offers",
     "emptyTitle": "No special offers at the moment",
     "emptyText": "We currently have no active offers. Please check back soon – we are working on exclusive deals for your next holiday in Villach.",
-    "emptyTip": "For exclusive early-bird deals, please contact us directly:"
+    "emptyTip": "For exclusive early-bird deals, please contact us directly:",
+    "onRequest": "on request"
   },
   "contactPage": {
     "subtitle": "We look forward to hearing from you and are happy to help.",
@@ -572,7 +574,15 @@
     "contactTitle": "this apartment",
     "rateFlexible": "Flexible rate",
     "rateNonRefundable": "Non-refundable rate",
-    "taxNote": "Tourist levy including mobility contribution: €4.50 per guest per night, unless exempt."
+    "taxNote": "Tourist levy including mobility contribution: €4.50 per guest per night, unless exempt.",
+    "rateEarly": "Early-bird rate",
+    "earlySub": "Save 10% when booking 30+ days ahead",
+    "earlyUnavailable": "Only available for arrivals at least 30 days away.",
+    "earlyTermsTitle": "Early-bird rate",
+    "earlyTermsText": "Bookable up to 30 days before arrival. Full payment is due at the time of booking. No refund is available if you cancel, change your booking or fail to arrive.",
+    "cotShort": "Cot",
+    "guestsWord": "guests",
+    "cotAvailable": "Cot available"
   },
   "service": {
     "flex": {
@@ -871,5 +881,13 @@
       "therme": "Five-minute walk to KärntenTherme",
       "gardenView": "Garden view"
     }
+  },
+  "earlyOffer": {
+    "eyebrow": "DIRECT BOOKING RATES",
+    "title": "Early-bird rate: <hl>save 10%</hl>",
+    "text": "Planning ahead? Book at least 30 days before arrival and save 10% on the regular nightly price.",
+    "benefit1": "10% price advantage",
+    "benefit2": "Book at least 30 days before arrival",
+    "benefit3": "No refund if you cancel, change or fail to arrive"
   }
 }

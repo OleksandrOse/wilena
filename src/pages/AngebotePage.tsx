@@ -9,6 +9,7 @@ import { fadeUp, stagger } from "../utils/animations";
 import "../styles/AngebotePage.scss";
 import Contact from "../components/Contact";
 import NonRefundableOffer from "../components/NonRefundableOffer";
+import EarlyBirdOffer from "../components/EarlyBirdOffer";
 
 const HAS_OFFERS = true;
 
@@ -49,6 +50,7 @@ export const AngebotePage: React.FC = () => {
       <section className="angebote-body">
         <div className="angebote-body__container">
           <NonRefundableOffer />
+          <EarlyBirdOffer />
 
           {HAS_OFFERS ? (
             <>
@@ -64,7 +66,9 @@ export const AngebotePage: React.FC = () => {
                 </motion.h2>
 
                 <div className="discount-grid">
-                  {discounts.map((d) => {
+                  {discounts
+                    .filter((d) => !/fr(ü|u|ue)hbucher|early/i.test(`${d.id} ${d.title}`))
+                    .map((d) => {
                     const dt = text.discount(d);
                     return (
                       <motion.div
@@ -77,7 +81,10 @@ export const AngebotePage: React.FC = () => {
                           <span className="discount-card__icon">{d.icon}</span>
                           <span className="discount-card__badge">{dt.badge}</span>
                         </div>
-                        <h3 className="discount-card__title">{dt.title}</h3>
+                        <h3 className="discount-card__title">
+                          {dt.title}{" "}
+                          <span className="discount-card__req">({t("angebote.onRequest", { defaultValue: "nach Anfrage" })})</span>
+                        </h3>
                         <p className="discount-card__desc">{dt.desc}</p>
                         {/* {dt.note && (
                           <p className="discount-card__note">🗓 {dt.note}</p>
@@ -116,7 +123,10 @@ export const AngebotePage: React.FC = () => {
                           )}
                         </div>
 
-                        <h3 className="angebot-card__title">{pt.title}</h3>
+                        <h3 className="angebot-card__title">
+                          {pt.title}{" "}
+                          <span className="angebot-card__req">({t("angebote.onRequest", { defaultValue: "nach Anfrage" })})</span>
+                        </h3>
                         <p className="angebot-card__desc">{pt.desc}</p>
 
                         <ul className="angebot-card__includes">

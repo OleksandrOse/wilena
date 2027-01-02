@@ -46,8 +46,13 @@
 
   &__title {
     font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: clamp(36px, 6vw, 68px);
+    font-size: clamp(20px, 6.2vw, 56px); // спільний розмір заголовка на всіх сторінках
+    line-height: 1.15;
     font-weight: 700;
+
+    @media (max-width: 600px) {
+      white-space: nowrap;
+    }
     color: #f5f0e8;
     margin-bottom: 14px;
   }
@@ -55,7 +60,13 @@
   &__subtitle {
     font-size: 16px;
     color: rgba(245, 240, 232, 0.55);
-    line-height: 1.6;
+    line-height: 1.6;  text-wrap: balance;
+
+    @media (max-width: 600px) {
+      max-width: 19em;
+      margin-left: auto;
+      margin-right: auto;
+    }
   }
 }
 
