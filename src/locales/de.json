@@ -181,10 +181,10 @@
   },
   "freizeit": {
     "therme": {
-      "title": "KärntenTherme",
+      "title": "Kärnten Therme",
       "walk": {
         "name": "Bequem zu Fuß erreichbar",
-        "desc": "Die KärntenTherme ist etwa fünf Gehminuten von den Wilena Apartments entfernt."
+        "desc": "Die Kärnten Therme ist etwa fünf Gehminuten von den Wilena Apartments entfernt."
       },
       "fun": {
         "name": "Badespaß & Wellness",
@@ -352,10 +352,10 @@
       "ski": {
         "tag": "⛷️ Ski-Paket",
         "title": "Skiurlaub im Herzen Kärntens",
-        "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher – mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments mit dem Auto bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten schenken wir zusätzlich 3 Stunden freien Eintritt in die KärntenTherme sowie eine kostenlose Zwischenreinigung.",
+        "desc": "Gerlitzen Alpe, Nassfeld, Katschberg, Heiligenblut und Mölltaler Gletscher – mehrere der schönsten Skigebiete Kärntens sind von den Wilena Apartments mit dem Auto bequem erreichbar. Bei einem Aufenthalt ab 6 Nächten schenken wir zusätzlich 3 Stunden freien Eintritt in die Kärnten Therme sowie eine kostenlose Zwischenreinigung.",
         "badge": "ab 6 Nächten",
         "includes": [
-          "3 Stunden Eintritt in die KärntenTherme inklusive",
+          "3 Stunden Eintritt in die Kärnten Therme inklusive",
           "Kostenlose Zwischenreinigung",
           "Angebot für 2 Erwachsene + max. 3 Kinder oder bis zu 4 Erwachsene"
         ]

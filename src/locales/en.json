@@ -181,10 +181,10 @@
   },
   "freizeit": {
     "therme": {
-      "title": "KärntenTherme",
+      "title": "Kärnten Therme",
       "walk": {
         "name": "Within easy walking distance",
-        "desc": "KärntenTherme is about a five-minute walk from Wilena Apartments."
+        "desc": "Kärnten Therme is about a five-minute walk from Wilena Apartments."
       },
       "fun": {
         "name": "Bathing fun & wellness",
@@ -192,7 +192,7 @@
       },
       "towels": {
         "name": "Towels included",
-        "desc": "We provide a bag and extra towels for your visit to KärntenTherme."
+        "desc": "We provide a bag and extra towels for your visit to Kärnten Therme."
       }
     },
     "bike": {

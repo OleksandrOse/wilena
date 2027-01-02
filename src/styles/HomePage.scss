@@ -951,5 +951,12 @@
 }
 
 .home-cta__text {
-  text-align: left;
+  text-align: center;        // на всіх екранах по центру
+  text-wrap: balance;        // рядки переносяться рівно: «…direkt» / «bei Wilena Apartments.»
+
+  @media (max-width: 600px) {
+    font-size: 15px;         // трохи менші літери на телефоні
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
 }

@@ -39,7 +39,6 @@ export const stornoDocEn: LegalDocEn = {
         { type: 'list', items: [
           'You can cancel free of charge 14 days or more before arrival.',
           'If you cancel 13–7 days before arrival, you will be charged 50% of the total price.',
-          // 'If you cancel 7–13 days before arrival, you will be charged 70% of the total price.',
           'If you cancel 6 days or fewer before arrival, or if you fail to arrive, you will be charged 100% of the total price.',
           'If you leave early, unused nights will not be refunded.',
         ] },

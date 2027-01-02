@@ -18,12 +18,12 @@ export interface LegalDoc {
 }
 
 const CHECK_TIMES: LegalSection = {
-  heading: 'Check-in und Check-out',
+  heading: 'Anreise und Abreise',
   blocks: [
     { type: 'p', text: 'Sommersaison – ab Mai bis Ende September' },
-    { type: 'lines', items: ['Check-in ab 16:00 Uhr', 'Check-out bis 10:00 Uhr'] },
+    { type: 'lines', items: ['Anreise ab 16:00 Uhr', 'Abreise bis 10:00 Uhr'] },
     { type: 'p', text: 'Wintersaison – ab Oktober bis Ende April' },
-    { type: 'lines', items: ['Check-in ab 15:00 Uhr', 'Check-out bis 11:00 Uhr'] },
+    { type: 'lines', items: ['Anreise ab 15:00 Uhr', 'Abreise bis 11:00 Uhr'] },
     { type: 'p', text: 'Anreise/Abreise, frühere/spätere sind nach Verfügbarkeit und vorheriger Absprache möglich.' },
   ],
 };
@@ -49,7 +49,6 @@ export const stornoDoc: LegalDoc = {
         { type: 'list', items: [
           'Bei einer Stornierung mindestens 14 Tage vor Anreise fallen keine Stornogebühren an.',
           'Bei einer Stornierung von 13 bis 7 Tage vor Anreise werden 50 % des Gesamtpreises berechnet.',
-          // 'Bei einer Stornierung 13 bis 7 Tage vor Anreise werden 70 % des Gesamtpreises berechnet.',
           'Bei einer Stornierung ab sechs Tagen vor Anreise oder bei Nichtanreise werden 100 % des Gesamtpreises berechnet.',
           'Bei vorzeitiger Abreise erfolgt keine Rückerstattung für nicht in Anspruch genommene Übernachtungen.',
         ] },
