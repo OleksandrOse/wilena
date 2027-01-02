@@ -16,7 +16,11 @@ export default function RoomIntro({ room, roomKey }: { room: Room; roomKey: stri
         <motion.p className="rp-tagline" variants={fadeUp}>{t("roomData.tagline")}</motion.p>
         <motion.div className="rp-stats" variants={fadeUp}>
           <div className="rp-stat"><span>🏠</span><strong>{room.size} m²</strong><span>{t("roomPage.area")}</span></div>
-          <div className="rp-stat"><span>👥</span><strong><strong>{t("roomPage.upTo")}</strong> {room.capacity}</strong><span>{t("roomPage.guestsCot")}</span></div>
+          <div className="rp-stat">
+            <span>👥</span>
+            <strong>{t("roomPage.upTo")} {room.capacity} {t("roomPage.guestsWord", { defaultValue: "Gäste" })}</strong>
+            <span>{t("roomPage.cotAvailable", { defaultValue: "Gitterbett verfügbar" })}</span>
+          </div>
           <div className="rp-stat"><span>🛏️</span><strong>{room.bedrooms}</strong><span>{t("roomPage.rooms")}</span></div>
           <div className="rp-stat"><span>🅿️</span><strong>&nbsp;</strong><span>{t("roomPage.parking")}</span></div>
         </motion.div>

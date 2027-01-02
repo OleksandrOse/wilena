@@ -82,7 +82,7 @@ Das Badezimmer verfügt über eine Dusche und eine eigene Waschmaschine. Handtü
 Auch an unsere kleinen Gäste haben wir gedacht: Spielzeug und Brettspiele für Kinder stehen im Apartment zur Verfügung.
 Für einen entspannten Besuch in der KärntenTherme stellen wir Ihnen außerdem eine Badetasche und zusätzliche Handtücher zur Verfügung.
 Bei uns müssen Sie nicht an jedes kleine Detail denken – einfach ankommen, auspacken und sich wohlfühlen.`,
-    size: 59, capacity: 5, bedrooms: 2, pricePerNight: 190,
+    size: 60, capacity: 5, bedrooms: 2, pricePerNight: 190,
     dayPrices: [
       { date: "2026-08-01", price: 140 }, { date: "2026-08-02", price: 140 },
       { date: "2026-08-15", price: 150 }, { date: "2026-08-16", price: 150 },
@@ -151,7 +151,7 @@ Das Badezimmer verfügt über eine Dusche und eine eigene Waschmaschine. Handtü
 Auch an Familien mit Kindern haben wir gedacht: Spielzeug und Brettspiele sorgen für Unterhaltung bei unseren kleinen Gästen.
 Für Ihren Besuch in der KärntenTherme stellen wir Ihnen außerdem eine Badetasche und zusätzliche Handtücher zur Verfügung.
 Viel Platz zum Ankommen, Entspannen und gemeinsamen Wohlfühlen – fast wie zu Hause, nur mitten im Urlaub.`,
-    size: 59, capacity: 5, bedrooms: 2, pricePerNight: 160,
+    size: 60, capacity: 6, bedrooms: 2, pricePerNight: 160,
     dayPrices: [
       { date: "2026-08-01", price: 180 }, { date: "2026-08-02", price: 180 },
       { date: "2026-08-15", price: 195 }, { date: "2026-08-16", price: 195 },
