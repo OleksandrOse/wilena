@@ -25,7 +25,11 @@
     line-height: 1.8;
     color: rgba(26, 22, 18, 0.7);
     margin-bottom: 36px;
-    text-align: left;
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
   }
 
   &__section {
@@ -49,8 +53,13 @@
     line-height: 1.8;
     color: rgba(26, 22, 18, 0.7);
     margin-bottom: 12px;
-    text-align: left;
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 
+    &--lines { text-align: left; hyphens: none; }
     &--lines span { display: block; text-align: left; }
   }
 
@@ -67,7 +76,11 @@
       font-size: 16px;
       line-height: 1.7;
       color: rgba(26, 22, 18, 0.7);
-      text-align: left;
+      text-align: justify;
+      text-align-last: left;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
 
       &::before {
         content: '';
@@ -89,7 +102,11 @@
     font-style: italic;
     font-size: 17px;
     line-height: 1.7;
-    text-align: left;
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
   }
 
   a { color: #c9a24d; }

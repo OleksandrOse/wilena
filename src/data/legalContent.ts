@@ -47,10 +47,10 @@ export const stornoDoc: LegalDoc = {
       heading: 'Stornobedingungen',
       blocks: [
         { type: 'list', items: [
-          'Bei einer Stornierung mindestens 30 Tage vor Anreise fallen keine Stornogebühren an.',
-          'Bei einer Stornierung 29 bis 14 Tage vor Anreise werden 50 % des Gesamtpreises berechnet.',
-          'Bei einer Stornierung 13 bis 7 Tage vor Anreise werden 70 % des Gesamtpreises berechnet.',
-          'Bei einer Stornierung ab sechs Tagen vor Anreise oder bei Nichtanreise werden 100 % des Gesamtpreises berechnet.',
+          'Bei einer Stornierung mindestens 14 Tage vor Anreise fallen keine Stornogebühren an.',
+          'Bei einer Stornierung von 14 bis 7 Tage vor Anreise werden 50 % des Gesamtpreises berechnet.',
+          // 'Bei einer Stornierung 13 bis 7 Tage vor Anreise werden 70 % des Gesamtpreises berechnet.',
+          // 'Bei einer Stornierung ab sechs Tagen vor Anreise oder bei Nichtanreise werden 100 % des Gesamtpreises berechnet.',
           'Bei vorzeitiger Abreise erfolgt keine Rückerstattung für nicht in Anspruch genommene Übernachtungen.',
         ] },
       ],
